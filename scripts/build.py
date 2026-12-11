@@ -56,6 +56,7 @@ SITE_URL   = 'https://www.thetechbrief.net'
 GA_TAG     = 'G-YCJEGDPW7G'
 
 RSS_ARTICLES_OUT = os.path.join(SITE_OUT, 'articles')
+RSS_PAGES = os.environ.get('RSS_PAGES', '0') == '1'
 
 # ── Groq config ────────────────────────────────────────────────────────────
 GROQ_API_KEY         = os.environ.get('GROQ_API_KEY', '')
@@ -547,9 +548,32 @@ def today_str():
     return datetime.now(timezone.utc).strftime('%Y-%m-%d')
 
 def load_editorial_articles() -> list:
-    if not os.path.exists(GEN_FILE): return []
-    try: return json.loads(_read(GEN_FILE))
-    except Exception: return []
+    try: items = json.loads(_read(GEN_FILE)) if os.path.exists(GEN_FILE) else []
+    except Exception: items = []
+    return items or _scan_static_articles()
+
+
+def _scan_static_articles() -> list:
+    import html as _h
+    d = os.path.join(SITE_SRC, 'articles')
+    if not os.path.isdir(d): return []
+    out = []
+    for fn in os.listdir(d):
+        if not fn.endswith('.html') or fn.startswith('rss-'): continue
+        s = _read(os.path.join(d, fn))
+        g = lambda pat: (re.search(pat, s) or [None, ''])[1]
+        title = _h.unescape(g(r'<title>([^<|]+)').strip())
+        date = g(r'"datePublished"\s*:\s*"([0-9-]{10})') or today_str()
+        img = g(r'property="og:image" content="([^"]+)"')
+        cat_slug = 'how-to' if fn.startswith('how-to') else 'enterprise-tech'
+        try: fmt = datetime.strptime(date, '%Y-%m-%d').strftime('%B %d, %Y')
+        except Exception: fmt = date
+        out.append({'title': title, 'summary': _h.unescape(g(r'name="description" content="([^"]+)"')),
+                    'url': f'articles/{fn}', 'internal_url': f'articles/{fn}', 'image': img, 'image_url': img,
+                    'pub_date': date, 'pub_date_fmt': fmt, 'date': fmt, 'category': cat_slug.replace('-', ' ').title(),
+                    'cat_slug': cat_slug, 'read_time': '6 min read', 'ts': 0})
+    out.sort(key=lambda a: a['pub_date'], reverse=True)
+    return out
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -842,7 +866,7 @@ def build_internal_article_page(title, editorial_summary, category, cat_slug, ca
 
 def build_category(category: str, urls: list, editorial_articles: list, cache: dict, rewrites_done: list) -> list:
     raw_items = []
-    for url in urls:
+    for url in (urls if RSS_PAGES else []):
         try:
             feed = feedparser.parse(url)
             for e in feed.entries[:10]:
@@ -974,7 +998,7 @@ def build_home(editorial_articles: list, all_category_cards: dict):
 
     html = HOME_TPL.render(
         meta=meta,
-        articles=all_cards[:3],
+        articles=all_cards[:3] or editorial_articles[:3],
         ai_articles=all_category_cards.get('AI News', [])[:3],
         cyber_articles=all_category_cards.get('Cybersecurity Updates', [])[:4],
         enterprise_articles=all_category_cards.get('Enterprise Tech', [])[:2],
@@ -1064,8 +1088,9 @@ def main():
     sync_static_assets()
     os.makedirs(RSS_ARTICLES_OUT, exist_ok=True)
 
-    print('Building trending section…')
-    build_trending()
+    if RSS_PAGES:
+        print('Building trending section…')
+        build_trending()
 
     print(f'Building {len(FEEDS)} category pages…')
     all_category_cards = {}
