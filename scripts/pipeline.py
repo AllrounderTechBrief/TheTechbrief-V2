@@ -93,6 +93,22 @@ covering: What is happening / Why it matters / What you need to know / Our asses
 faq (list of 2-3 {q, a}). Total body 900-1300 words."""
 
 
+def pick_model():
+    global MODEL
+    try:
+        ids = [m['id'] for m in requests.get('https://api.groq.com/openai/v1/models', timeout=20,
+               headers={'Authorization': f'Bearer {KEY}'}).json().get('data', [])]
+    except Exception as ex:
+        print('  model list failed', ex); return
+    print('  groq models:', ', '.join(sorted(ids)), flush=True)
+    if MODEL in ids: return
+    prefs = ['openai/gpt-oss-120b', 'moonshotai/kimi-k2-instruct', 'meta-llama/llama-4-maverick-17b-128e-instruct',
+             'qwen/qwen3-32b', 'openai/gpt-oss-20b', 'meta-llama/llama-4-scout-17b-16e-instruct']
+    chat = [i for i in ids if not re.search(r'whisper|tts|guard|embed|prompt-guard|orpheus', i)]
+    MODEL = next((m for m in prefs if m in ids), None) or next((i for i in chat if '120b' in i or '70b' in i), chat[0] if chat else MODEL)
+    print('  using model', MODEL, flush=True)
+
+
 def groq(system, user):
     for attempt in range(3):
         try:
@@ -186,6 +202,7 @@ def render(d, it, words):
 
 def main():
     if not KEY: sys.exit('GROQ_API_KEY missing')
+    pick_model()
     seen = load_seen()
     items = [i for i in discover() if hashlib.md5(i['link'].encode()).hexdigest() not in seen]
     items.sort(key=score, reverse=True)
