@@ -97,7 +97,7 @@ def groq(system, user):
     for attempt in range(3):
         try:
             r = requests.post('https://api.groq.com/openai/v1/chat/completions',
-                              headers={'Authorization': f'Bearer {KEY}'}, timeout=90,
+                              headers={'Authorization': f'Bearer {KEY}'}, timeout=60,
                               json={'model': MODEL, 'temperature': 0.4, 'max_tokens': 4000,
                                     'response_format': {'type': 'json_object'},
                                     'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]})
@@ -189,18 +189,19 @@ def main():
     seen = load_seen()
     items = [i for i in discover() if hashlib.md5(i['link'].encode()).hexdigest() not in seen]
     items.sort(key=score, reverse=True)
-    print(f'{len(items)} candidates', flush=True); report, made, used_cats = [], 0, set()
+    print(f'{len(items)} candidates', flush=True); report, made, used_cats, tries = [], 0, set(), 0
     for it in items:
-        if made >= COUNT: break
+        if made >= COUNT or tries >= COUNT * 4: break
         if it['cat'] in used_cats: continue
         print('->', it['title'], flush=True)
+        tries += 1
         src = fetch_text(it['link']) or it['summary']
         if len(src) < 800: print('  source too thin'); continue
         d = groq(SYSTEM, f"TITLE: {it['title']}\nURL: {it['link']}\nCATEGORY: {CAT_NAME[it['cat']]}\n\nSOURCE TEXT:\n{src}")
         seen.add(hashlib.md5(it['link'].encode()).hexdigest())
         if not d or not d.get('sections'): continue
         words, problems = check(d, src)
-        if problems: print('  rejected:', problems); continue
+        if problems: print('  rejected:', problems, flush=True); continue
         slug, page = render(d, it, words)
         open(os.path.join(ART, f'{slug}.html'), 'w', encoding='utf-8').write(page)
         report.append(f'- [ ] **{d["title"]}** ({words} words, {CAT_NAME[it["cat"]]}) — `site/articles/{slug}.html` — source: {it["link"]}')
