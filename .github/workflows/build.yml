@@ -1,11 +1,6 @@
 name: 🤖 The Tech Brief V3 — Intelligence Build
 
 on:
-  schedule:
-    # Deep-dive article generation: daily 05:00 UTC
-    - cron: "0 5 * * *"
-    # RSS rebuild + intelligence rewrites: every 6 hours
-    - cron: "0 */6 * * *"
   push:
     branches: [ main ]
     paths-ignore:
