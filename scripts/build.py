@@ -61,7 +61,7 @@ RSS_PAGES = os.environ.get('RSS_PAGES', '0') == '1'
 # ── Groq config ────────────────────────────────────────────────────────────
 GROQ_API_KEY         = os.environ.get('GROQ_API_KEY', '')
 GROQ_URL             = 'https://api.groq.com/openai/v1/chat/completions'
-MODEL                = 'llama3-70b-8192'
+MODEL                = os.environ.get('GROQ_MODEL', 'llama-3.3-70b-versatile')
 MAX_REWRITES_PER_RUN = 40
 CACHE_MAX_AGE_DAYS   = 60
 
@@ -553,6 +553,9 @@ def load_editorial_articles() -> list:
     return items or _scan_static_articles()
 
 
+CAT_LABEL = {'ai-news': 'AI News', 'cybersecurity-updates': 'Cybersecurity', 'mobile-gadgets': 'Mobile & Gadgets', 'enterprise-tech': 'Enterprise Tech', 'consumer-tech': 'Consumer Tech', 'how-to': 'How-To'}
+
+
 def _scan_static_articles() -> list:
     import html as _h
     d = os.path.join(SITE_SRC, 'articles')
@@ -565,12 +568,12 @@ def _scan_static_articles() -> list:
         title = _h.unescape(g(r'<title>([^<|]+)').strip())
         date = g(r'"datePublished"\s*:\s*"([0-9-]{10})') or today_str()
         img = g(r'property="og:image" content="([^"]+)"')
-        cat_slug = 'how-to' if fn.startswith('how-to') else 'enterprise-tech'
+        cat_slug = g(r'name="tb-category" content="([^"]+)"') or ('how-to' if fn.startswith('how-to') else 'enterprise-tech')
         try: fmt = datetime.strptime(date, '%Y-%m-%d').strftime('%B %d, %Y')
         except Exception: fmt = date
         out.append({'title': title, 'summary': _h.unescape(g(r'name="description" content="([^"]+)"')),
                     'url': f'articles/{fn}', 'internal_url': f'articles/{fn}', 'image': img, 'image_url': img,
-                    'pub_date': date, 'pub_date_fmt': fmt, 'date': fmt, 'category': cat_slug.replace('-', ' ').title(),
+                    'pub_date': date, 'pub_date_fmt': fmt, 'date': fmt, 'category': CAT_LABEL.get(cat_slug, cat_slug.replace('-', ' ').title()),
                     'cat_slug': cat_slug, 'read_time': '6 min read', 'ts': 0})
     out.sort(key=lambda a: a['pub_date'], reverse=True)
     return out
