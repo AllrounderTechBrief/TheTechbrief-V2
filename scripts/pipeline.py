@@ -5,7 +5,8 @@ Drafts land in site/articles/ on a branch; a pull request is the human review ga
 """
 import os, re, json, html, time, hashlib, sys
 from datetime import datetime, timezone
-import requests, feedparser
+import socket, requests, feedparser
+socket.setdefaulttimeout(20)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 ART = os.path.join(ROOT, 'site', 'articles')
@@ -47,8 +48,10 @@ def discover():
     items, now = [], time.time()
     for cat, urls in FEEDS.items():
         for u in urls:
-            try: feed = feedparser.parse(u, request_headers=UA)
-            except Exception: continue
+            try:
+                r = requests.get(u, headers=UA, timeout=15); feed = feedparser.parse(r.content)
+            except Exception as ex:
+                print('  feed failed', u, ex); continue
             for e in feed.entries[:8]:
                 t, l = (e.get('title') or '').strip(), (e.get('link') or '').strip()
                 ts = e.get('published_parsed') or e.get('updated_parsed')
@@ -186,11 +189,11 @@ def main():
     seen = load_seen()
     items = [i for i in discover() if hashlib.md5(i['link'].encode()).hexdigest() not in seen]
     items.sort(key=score, reverse=True)
-    print(f'{len(items)} candidates'); report, made, used_cats = [], 0, set()
+    print(f'{len(items)} candidates', flush=True); report, made, used_cats = [], 0, set()
     for it in items:
         if made >= COUNT: break
         if it['cat'] in used_cats: continue
-        print('->', it['title'])
+        print('->', it['title'], flush=True)
         src = fetch_text(it['link']) or it['summary']
         if len(src) < 800: print('  source too thin'); continue
         d = groq(SYSTEM, f"TITLE: {it['title']}\nURL: {it['link']}\nCATEGORY: {CAT_NAME[it['cat']]}\n\nSOURCE TEXT:\n{src}")
