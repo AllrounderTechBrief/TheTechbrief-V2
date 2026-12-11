@@ -67,6 +67,7 @@ def score(it):
     s = 40 - (time.time() - it['ts']) / 3600 / 3          # freshness
     s += sum(v for k, v in BOOST.items() if k in t)
     if len(t) < 25: s -= 15
+    if re.search(r'wallpaper|celebrat|award|podcast|webinar|event|recap|year in review|hiring|partner(ship)? with', t): s -= 40
     return s
 
 
