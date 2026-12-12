@@ -222,7 +222,10 @@ def main():
         if problems: print('  rejected:', problems, flush=True); continue
         slug, page = render(d, it, words)
         open(os.path.join(ART, f'{slug}.html'), 'w', encoding='utf-8').write(page)
-        report.append(f'- [ ] **{d["title"]}** ({words} words, {CAT_NAME[it["cat"]]}) — `site/articles/{slug}.html` — source: {it["link"]}')
+        n = len(report) + 1
+        report.append(f'### {n}. {d["title"]}\n{CAT_NAME[it["cat"]]} · {words} words\n\n'
+                      f'👉 **[Read preview](https://raw.githack.com/__REPO__/__BRANCH__/site/articles/{slug}.html)** · '
+                      f'[Original source]({it["link"]})\n<!-- file:site/articles/{slug}.html -->\n')
         made += 1; used_cats.add(it['cat'])
     json.dump(sorted(seen), open(SEEN, 'w'))
     open(os.path.join(ROOT, 'data', 'pipeline_report.md'), 'w').write('\n'.join(report))

@@ -38,5 +38,6 @@ jobs:
           git add site/articles data/pipeline_seen.json
           git commit -m "Draft articles for review $(date -u +%F)"
           git push origin "$BR"
-          BODY=$(printf "New drafts for editor review. Nothing is live until this is merged.\n\n%s\n\n**Before merging:** open each file, check every fact against its source link, add your own view or example, fix anything wrong. Close the PR to reject.\n" "$(cat data/pipeline_report.md)")
+          sed -i "s#__REPO__#${{ github.repository }}#g; s#__BRANCH__#$BR#g" data/pipeline_report.md
+          BODY=$(printf "## New drafts to review\n\nTap **Read preview** to read each one as it will appear on the site. Nothing goes live until you approve.\n\n%s\n---\n### Reply with one word\n- **approve** - publish all drafts here\n- **reject** - throw them all away\n- **remove 2** - drop draft 2, keep the rest (then reply approve)\n" "$(cat data/pipeline_report.md)")
           gh api repos/${{ github.repository }}/pulls -f title="Drafts for review — $(date -u +%F)" -f head="$BR" -f base=main -f body="$BODY" || gh api repos/${{ github.repository }}/issues -f title="Drafts ready for review — $(date -u +%F)" -f body="$(printf "Open a pull request to review: https://github.com/${{ github.repository }}/compare/main...$BR\n\n%s" "$BODY")"
