@@ -287,54 +287,26 @@
   <div class="section">
     <div class="section-head">
       <h2>📝 Original <span class="accent">Analysis</span></h2>
-      <span class="section-sub">Written by The Tech Brief editorial team</span>
+      <span class="section-sub">Researched with AI · edited and approved by Prerak Mehta</span>
     </div>
     <div class="grid">
+      {% for article in editorial_articles[:6] %}
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&q=80" alt="AI agents transforming enterprise workflows" class="card-img" loading="lazy">
+        <img src="{{ article.image_url or 'assets/fallback.jpg' }}" alt="{{ article.title }}" class="card-img" loading="lazy">
         <div class="card-body">
           <div class="card-meta">
-            <span class="card-cat card-cat-enterprise">Enterprise</span>
-            <time>Mar 2025</time>
+            <span class="card-cat card-cat-{{ article.cat_slug | replace('-','') }}">{{ article.category }}</span>
+            <time datetime="{{ article.pub_date }}">{{ article.pub_date_fmt }}</time>
           </div>
-          <h3><a href="articles/ai-agents-enterprise-2025.html">AI Agents Are Reshaping Enterprise Workflows — Here's the Strategic Playbook</a></h3>
-          <p class="card-desc">Autonomous AI agents are moving from pilot programmes into production deployment across Fortune 500 firms. This is what the operational shift looks like in practice.</p>
+          <h3><a href="{{ article.url }}">{{ article.title }}</a></h3>
+          <p class="card-desc">{{ article.summary[:160] }}{% if article.summary|length > 160 %}…{% endif %}</p>
         </div>
         <div class="card-footer">
-          <span class="card-date">8 min read</span>
-          <a href="articles/ai-agents-enterprise-2025.html" class="card-read">Read analysis</a>
+          <span>{{ article.read_time }}</span>
+          <a href="{{ article.url }}" class="card-link">Read analysis →</a>
         </div>
       </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&q=80" alt="Ransomware defence playbook" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-cyber">Cybersecurity</span>
-            <time>Feb 2025</time>
-          </div>
-          <h3><a href="articles/ransomware-playbook-2025.html">The 2025 Ransomware Playbook: What Attackers Exploit and How to Stop Them</a></h3>
-          <p class="card-desc">Double-extortion, supply-chain pivots, and AI-powered reconnaissance define the current threat landscape. Here is the technical breakdown organisations need to act on.</p>
-        </div>
-        <div class="card-footer">
-          <span class="card-date">10 min read</span>
-          <a href="articles/ransomware-playbook-2025.html" class="card-read">Read analysis</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80" alt="Android vs iPhone 2025" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-mobile">Mobile</span>
-            <time>Jan 2025</time>
-          </div>
-          <h3><a href="articles/android-vs-iphone-2025.html">Android vs iPhone in 2025: A Technical Comparison Beyond the Marketing</a></h3>
-          <p class="card-desc">Beyond benchmarks and camera samples, what do the architectural differences between Android and iOS mean for developers, businesses, and power users in 2025?</p>
-        </div>
-        <div class="card-footer">
-          <span class="card-date">7 min read</span>
-          <a href="articles/android-vs-iphone-2025.html" class="card-read">Read analysis</a>
-        </div>
-      </article>
+      {% endfor %}
     </div>
   </div>
 
@@ -372,7 +344,7 @@
   <!-- ===== EDITORIAL TRANSPARENCY ===== -->
   <div class="section" style="padding-top: 0;">
     <div class="info-box">
-      <p><strong>About The Tech Brief:</strong> We are an independent technology publication. All editorial content is written by our team — original analysis, not aggregated feeds. We cover AI, cybersecurity, enterprise technology, mobile, EVs, gaming, startups, broadcast tech, and consumer technology with expert-level depth. <a href="about.html">Learn about our editorial process →</a></p>
+      <p><strong>About The Tech Brief:</strong> We are an independent technology publication. Every article is researched with the help of AI tools, then fact-checked, edited and approved by Prerak Mehta before publication. We cover AI, cybersecurity, enterprise technology, mobile, EVs, gaming, startups, broadcast tech, and consumer technology with expert-level depth. <a href="about.html">Learn about our editorial process →</a></p>
     </div>
   </div>
 
@@ -485,7 +457,7 @@
         <a href="articles/ai-agents-enterprise-2025.html">
           <span class="qa-icon">✍️</span>Read Original Analysis
         </a>
-        <p>In-depth articles written by our editorial team on key technology trends shaping 2025 and beyond.</p>
+        <p>In-depth, fact-checked articles on the technology trends that matter now.</p>
       </div>
       <div class="qa-item">
         <a href="contact.html">
