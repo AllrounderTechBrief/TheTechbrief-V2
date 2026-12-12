@@ -13,7 +13,7 @@ if(a)a.addEventListener('click',function(){ev('vista_promo_click',{utm_content:p
 
 if('IntersectionObserver' in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){var m=e.target;if(e.isIntersecting){if(!m.dataset.l){m.dataset.l=1;m.load()}m.play&&m.play().catch(function(){})}else m.pause()})},{threshold:.35});document.querySelectorAll('.vad-screen video').forEach(function(m){m.removeAttribute('autoplay');vo.observe(m)})}
 document.querySelectorAll('[data-vad-demo]').forEach(function(d){var r=d.querySelector('input');r.addEventListener('input',function(){d.style.setProperty('--pos',r.value+'%')});var t=0,n=0;(function a(){if(d.dataset.used)return;n=(n+.03)%6.283;var x=50+Math.sin(n)*18;d.style.setProperty('--pos',x+'%');r.value=x;t=requestAnimationFrame(a)})();['pointerdown','touchstart','keydown'].forEach(function(e){r.addEventListener(e,function(){d.dataset.used=1;cancelAnimationFrame(t)},{once:true})})});
-(function(){var K='vad_bar_x';try{if(Date.now()-(+localStorage.getItem(K)||0)<864e5)return}catch(e){}
+(function(){return;var K='vad_bar_x';try{if(Date.now()-(+localStorage.getItem(K)||0)<864e5)return}catch(e){}
 if(document.querySelector('.vad-bar'))return;
 var u='https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&utm_medium=owned_media&utm_campaign=vista_launch&utm_content=sticky_bar&utm_term='+v;
 var b=document.createElement('div');b.className='vad-bar';b.setAttribute('data-vista-promo','sticky_bar');b.setAttribute('data-dest','https://vistaimagestudio.thestreamic.in/');b.setAttribute('role','complementary');

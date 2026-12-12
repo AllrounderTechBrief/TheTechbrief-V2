@@ -83,7 +83,7 @@ def fetch_text(url):
 
 SYSTEM = """You are a senior technology journalist writing for The Tech Brief, an independent publication for tech enthusiasts and IT professionals. Write in clear British English for a smart reader who is not an engineer.
 Rules:
-- Use ONLY facts found in the SOURCE TEXT. Never invent numbers, quotes, dates, prices, benchmarks or features. If something is unclear, say it is not yet confirmed.
+- Use ONLY facts found in the SOURCE TEXT. Copy CVE IDs, product names, version numbers and figures exactly as written there; if the source does not give one, do not mention it. Never invent numbers, quotes, dates, prices, benchmarks or features. If something is unclear, say it is not yet confirmed.
 - Never claim you tested or used the product.
 - Explain every acronym once. Short paragraphs (2-4 sentences). No hype, no filler, no cliches.
 - Give genuine analysis: who is affected, what changes for them, what they should do.
@@ -137,6 +137,10 @@ def check(d, src):
     for i in range(0, max(0, len(toks) - 12), 6):
         if ' '.join(toks[i:i + 12]) in s_low: problems.append('copied passage'); break
     if re.search(r'\b(we|i) (tested|tried|used)\b', body.lower()): problems.append('claims hands-on testing')
+    # every CVE ID and every multi-digit figure must appear in the source text
+    src_n = src.replace(',', '')
+    for tok in set(re.findall(r'CVE-\d{4}-\d{4,7}|\b\d{3,}(?:\.\d+)?%?|\b\d+(?:\.\d+)?%', body)):
+        if tok.replace(',', '') not in src_n: problems.append(f'unsourced figure {tok}'); break
     return words, problems
 
 
