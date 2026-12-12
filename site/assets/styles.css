@@ -883,3 +883,19 @@ main { max-width: var(--max-w); margin: 0 auto; padding: 0 24px 48px; }
 .hero-spot-disc{margin-top:12px;font-size:11px;color:rgba(255,255,255,.45)}
 @media(max-width:980px){.hero-split{grid-template-columns:1fr;gap:32px}.hero-spot{max-width:560px}}
 @media(max-width:480px){.hero-spot{padding:18px}.hero-spot-cta{width:100%;justify-content:center}}
+
+/* Compact publisher promos (50% height) */
+.vad{min-height:0;padding:16px 22px;gap:18px;margin:16px auto;grid-template-columns:1.4fr .6fr}
+.vad h2,.vad h3{margin:6px 0 4px;font-size:clamp(18px,2vw,24px)}
+.vad p{margin:0 0 8px;font-size:14px;line-height:1.4}
+.vad-chips,.vad-trust{display:none}
+.vad-cta{padding:9px 18px;font-size:14px}
+.vad-screen,.vad-demo{max-height:150px}
+.vad-feed{margin:20px auto}
+.hero-spot{padding:12px}
+.hero-spot-shot{max-height:110px;margin-bottom:8px}
+.hero-spot-list{display:none}
+.vad-bar{padding-top:6px;padding-bottom:6px}
+.vad-bar-ico{flex-basis:28px;height:28px}
+.vad-bar .vad-cta{padding:7px 14px;font-size:13px}
+@media(max-width:760px){.vad{grid-template-columns:1fr}.vad-screen,.vad-demo{display:none}}

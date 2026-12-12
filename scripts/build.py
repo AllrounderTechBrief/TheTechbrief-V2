@@ -566,7 +566,7 @@ def _scan_static_articles() -> list:
         s = _read(os.path.join(d, fn))
         g = lambda pat: (re.search(pat, s) or [None, ''])[1]
         title = _h.unescape(g(r'<title>([^<|]+)').strip())
-        date = g(r'"datePublished"\s*:\s*"([0-9-]{10})') or today_str()
+        date = g(r'"datePublished"\s*:\s*"([0-9-]{10})') or g(r'"dateModified"\s*:\s*"([0-9-]{10})') or '2025-06-01'
         img = g(r'property="og:image" content="([^"]+)"')
         cat_slug = g(r'name="tb-category" content="([^"]+)"') or ('how-to' if fn.startswith('how-to') else 'enterprise-tech')
         try: fmt = datetime.strptime(date, '%Y-%m-%d').strftime('%B %d, %Y')
