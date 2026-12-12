@@ -1,0 +1,48 @@
+name: ✅ Approve or reject drafts
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  review:
+    if: >-
+      github.event.issue.pull_request &&
+      startsWith(github.event.issue.title, 'Drafts for review') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.issue.number }}
+      CMD: ${{ github.event.comment.body }}
+    steps:
+      - name: Act on reply
+        run: |
+          cmd=$(echo "$CMD" | tr '[:upper:]' '[:lower:]' | head -1 | xargs)
+          say() { gh api repos/$REPO/issues/$PR/comments -f body="$1" >/dev/null; }
+          case "$cmd" in
+            approve*|yes*|publish*|ok)
+              BR=$(gh api repos/$REPO/pulls/$PR --jq .head.ref)
+              gh api -X PUT repos/$REPO/pulls/$PR/merge -f merge_method=squash >/dev/null
+              gh api -X DELETE repos/$REPO/git/refs/heads/$BR >/dev/null || true
+              gh api -X POST repos/$REPO/actions/workflows/build.yml/dispatches -f ref=main -f 'inputs[skip_generate]=true' >/dev/null
+              say "✅ Approved. The articles will be live on https://www.thetechbrief.net in about 3 minutes." ;;
+            reject*|no*|delete*)
+              gh api -X PATCH repos/$REPO/pulls/$PR -f state=closed >/dev/null
+              say "🗑️ Rejected. Nothing was published." ;;
+            remove*|drop*)
+              n=$(echo "$cmd" | grep -oE '[0-9]+' | head -1)
+              BODY=$(gh api repos/$REPO/pulls/$PR --jq .body)
+              FILE=$(echo "$BODY" | grep -oE 'file:site/articles/[^ ]+\.html' | sed -n "${n}p" | cut -d: -f2)
+              [ -z "$FILE" ] && { say "Couldn't find draft $n."; exit 0; }
+              BR=$(gh api repos/$REPO/pulls/$PR --jq .head.ref)
+              SHA=$(gh api "repos/$REPO/contents/$FILE?ref=$BR" --jq .sha)
+              gh api -X DELETE repos/$REPO/contents/$FILE -f message="Remove draft $n" -f sha="$SHA" -f branch="$BR" >/dev/null
+              say "Removed draft $n. Reply **approve** to publish the rest, or **reject**." ;;
+          esac
