@@ -24,7 +24,8 @@ UA = {'User-Agent': 'TheTechBrief/1.0 (+https://www.thetechbrief.net/about.html)
 SECTIONS = {  # feed category -> section on the front page
     'AI News': 'ai', 'Cybersecurity Updates': 'security', 'Mobile & Gadgets': 'gadgets', 'Consumer Tech': 'gadgets', 'Gaming': 'gaming',
     'EVs & Automotive': 'cars', 'Startups & Business': 'business', 'Enterprise Tech': 'enterprise', 'Broadcast Tech': 'broadcast'}
-EXTRA = {'space': ['https://www.nasa.gov/feeds/iotd-feed/'], 'ai': ['https://blog.google/technology/ai/rss/']}
+EXTRA = {'space': ['https://www.nasa.gov/feeds/iotd-feed/'], 'ai': ['https://blog.google/technology/ai/rss/', 'https://www.wired.com/feed/tag/ai/latest/rss', 'https://arstechnica.com/ai/feed/', 'https://www.technologyreview.com/feed/', 'https://techcrunch.com/category/artificial-intelligence/feed/'],
+         'security': ['https://www.bleepingcomputer.com/feed/', 'https://krebsonsecurity.com/feed/']}
 LABEL = {'ai': 'AI', 'security': 'Security', 'gadgets': 'Gadgets', 'gaming': 'Gaming', 'cars': 'Cars', 'business': 'Business',
          'enterprise': 'Work tech', 'broadcast': 'Broadcast', 'space': 'Space'}
 NAMES = {'techcrunch.com': 'TechCrunch', 'wired.com': 'WIRED', 'technologyreview.com': 'MIT Technology Review', 'venturebeat.com': 'VentureBeat',
@@ -35,12 +36,19 @@ NAMES = {'techcrunch.com': 'TechCrunch', 'wired.com': 'WIRED', 'technologyreview
          'kotaku.com': 'Kotaku', 'eurogamer.net': 'Eurogamer', 'pcgamer.com': 'PC Gamer', 'polygon.com': 'Polygon', 'rockpapershotgun.com': 'Rock Paper Shotgun',
          'ign.com': 'IGN', 'electrek.co': 'Electrek', 'insideevs.com': 'InsideEVs', 'caranddriver.com': 'Car and Driver', 'motortrend.com': 'MotorTrend',
          'mashable.com': 'Mashable', 'fortune.com': 'Fortune', 'businessinsider.com': 'Business Insider', 'crunchbase.com': 'Crunchbase News',
-         'nasa.gov': 'NASA', 'blog.google': 'Google', 'nytimes.com': 'Wirecutter'}
+         'nasa.gov': 'NASA', 'arstechnica.com': 'Ars Technica', 'bleepingcomputer.com': 'BleepingComputer', 'krebsonsecurity.com': 'Krebs on Security', 'blog.google': 'Google blog', 'nytimes.com': 'Wirecutter'}
 OPEN_SOURCES = {'nasa.gov': ('Image: NASA', 'https://www.nasa.gov/nasa-brand-center/images-and-media/')}
 NOT_OURS = re.compile(r'getty|shutterstock|reuters|associated press|\bAP\b|\bESA\b|courtesy|spacex|©|copyright', re.I)
 SKIP = re.compile(r"\b(deals?|coupons?|promo codes?|% off|discount|on sale|gift guide|gift ideas|black friday|cyber monday|prime day|wordle|connections (hint|answer)s?|"
-                  r"strands|crossword|horoscope|sponsored|how to watch|live ?stream|lowest price|best .{0,40}(deals?|of 20\d\d)|review)\b|\$\d+ off|save \$", re.I)
+                  r"strands|crossword|horoscope|sponsored|how to watch|live ?stream|hints?( and answers)?|quiz|test your knowledge|lowest price|best .{0,40}(deals?|of 20\d\d)|review)\b|\$\d+ off|save \$", re.I)
 SENSITIVE = re.compile(r'\b(dead|dies|died|deaths?|kill(ed|s|ing)?|murder|suicide|self-harm|rape|porn\w*|sex(ual|ually)?|nude|shooting|stabb\w+|assault|abus\w+|molest\w*)\b', re.I)
+# Politics, show business, shopping and prize draws are not what readers come here for.
+NOISE = re.compile(r"\b(trump|biden|epstein|senat(e|or)s?|election|republicans?|democrats?|kimmel|celebrit\w+|movies?|films?|trailer|box office|episode|season \d+|voic(es|ing)|star wars|marvel|anime|"
+                   r"giveaway|giving away|how to enter|lifetime|ornaments?|quordle|testimony)\b|(for|under|to|at) (just )?\$\d{1,3}\b(?![.,]?\d*\s?(m|b|million|billion|k))", re.I)
+GENERAL = {'mashable.com', 'gizmodo.com', 'fortune.com', 'businessinsider.com', 'polygon.com', 'cnet.com', 'zdnet.com', 'nytimes.com', 'tomsguide.com', 'techradar.com'}  # publishers that also write about other things
+TECH = re.compile(r"\b(ai|a\.i\.|chatbots?|chatgpt|gpt\S*|gemini|claude|copilot|muse|apps?|software|smart\w*|i?phones?|android|ios|ipad|pixel|galaxy|laptops?|pcs?|gpus?|chips?|windows|macs?|macbook|apple|google|microsoft|"
+                  r"meta|amazon|openai|anthropic|nvidia|intel|amd|samsung|sony|tesla|evs?|robots?|robotaxi|drones?|cameras?|headphones|earbuds|wi-?fi|batter(y|ies)|data|cyber\w*|hack\w*|malware|privacy|passwords?|startups?|raises|"
+                  r"funding|valuation|ipo|cloud|browser|tiktok|youtube|instagram|whatsapp|reddit|video ?games?|xbox|playstation|nintendo|steam|console|satellites?|space\w*|tech\w*|digital|online|internet|algorithm|quantum|vr|ar)\b", re.I)
 STOP = set('a an the and or of to in on for with from by at as is are was were be its it this that how why what when who your you our new now just after before over into more than can will has have not no up out about first all get gets'.split())
 
 
@@ -85,22 +93,27 @@ def collect(feeds):
         except Exception as ex:
             print(f'    feed skipped {url}: {ex}')
             continue
+        n0 = len(items)
         for e in entries:
             title, link = _text(e.get('title')), (e.get('link') or '').strip()
             t = e.get('published_parsed') or e.get('updated_parsed')
             ts = calendar.timegm(t) if t else 0
             desc = _text(e.get('summary') or e.get('description'))[:700]
             if not title or not link.startswith('http') or not ts or ts > now + 3600: continue
-            if now - ts > (10 if sec in ('space', 'broadcast') else 4) * 86400: continue
+            if now - ts > (10 if sec in ('space', 'broadcast', 'ai') else 4) * 86400: continue
             if SKIP.search(title) or SENSITIVE.search(title + ' ' + desc[:200]): continue
-            it = {'title': title, 'url': link, 'ts': ts, 'section': sec, 'site': _site(link), 'text': desc}
+            if NOISE.search(title) or (_site(link) in GENERAL and not TECH.search(title)): continue
+            where = 'gadgets' if _site(link) == 'mashable.com' else sec
+            it = {'title': title, 'url': link, 'ts': ts, 'section': where, 'site': _site(link), 'text': desc}
             lic, img = open_licence(e), _image_url(e)
             if img and it['site'] in OPEN_SOURCES and not NOT_OURS.search(desc):
                 it['image_src'], it['credit'], it['credit_url'] = img, *OPEN_SOURCES[it['site']]
             elif img and lic:
                 who = _text(e.get('author')) or NAMES.get(it['site'], it['site'])
                 it['image_src'], it['credit'], it['credit_url'] = img, f'Image: {who}, {lic[0]}', lic[1]
+            if sec == 'ai' and it['site'] == 'technologyreview.com' and not re.search(r'\bAI\b|chatbot|LLM|model', title): continue
             items.append(it)
+        print(f'    {len(items) - n0:>2} of {len(entries):>2} from {url}')
     return items
 
 
@@ -129,6 +142,7 @@ def cluster(items):
     for c in out:
         age = (now - c['ts']) / 3600
         c['score'] = 4 * len(c['also']) + max(0, 4 - age / 9) + (1 if c['section'] in ('ai', 'gadgets', 'security') else 0)
+        c['score'] += 2 if c['site'] in ('techcrunch.com', 'crunchbase.com', 'wired.com', 'theverge.com', 'technologyreview.com') else -2 if c['site'] == 'blog.google' else 0
         c['name'] = NAMES.get(c['site'], c['site'])
         del c['_w']
     return sorted(out, key=lambda c: -c['score'])
@@ -161,6 +175,29 @@ def good_summary(text, source):
     return text if nums(text) <= nums(source) else None
 
 
+def pick_model(key):
+    """The AI company retires model names every few months, so the list is asked for, not assumed."""
+    want = [os.environ.get('GROQ_MODEL', ''), 'openai/gpt-oss-120b', 'openai/gpt-oss-20b']
+    try:
+        have = [m['id'] for m in requests.get('https://api.groq.com/openai/v1/models', headers={'Authorization': f'Bearer {key}'}, timeout=30).json()['data'] if m.get('active', True)]
+    except Exception: return want[1]
+    found = [w for w in want if w in have] or [m for m in have if re.search(r'gpt-oss|qwen|llama-\d', m) and not re.search(r'guard|safeguard|whisper|tts', m)]
+    print(f'    summaries by {found[0] if found else "nothing suitable"}')
+    return found[0] if found else want[1]
+
+
+def ask_ai(key, model, ask):
+    body = {'model': model, 'temperature': .2, 'max_completion_tokens': 3000, 'messages': [{'role': 'system', 'content': PROMPT}, {'role': 'user', 'content': ask}]}
+    if 'gpt-oss' in model: body['reasoning_effort'] = 'low'
+    for attempt in range(3):
+        r = requests.post('https://api.groq.com/openai/v1/chat/completions', timeout=90, headers={'Authorization': f'Bearer {key}'}, json=body)
+        if getattr(r, 'status_code', 200) == 429: time.sleep(min(60, float(r.headers.get('retry-after', 30)) + 1)); continue
+        break
+    r.raise_for_status()
+    t = r.json()['choices'][0]['message']['content']
+    return {int(b['id']): str(b.get('text') or '') for b in json.loads(t[t.index('{'):t.rindex('}') + 1])['briefs']}
+
+
 def summarise(stories):
     key = os.environ.get('GROQ_API_KEY', '')
     cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
@@ -170,22 +207,18 @@ def summarise(stories):
         hit = cache.get(s['url'])
         if hit: s['summary'] = hit['t'] or None
         elif len(s.get('text', '')) > 60: todo.append(s)
-    for i in range(0, len(todo) if key else 0, 10):
-        part = todo[i:i + 10]
+    model = pick_model(key) if key and todo else ''
+    for i in range(0, len(todo) if key else 0, 8):
+        part = todo[i:i + 8]
         ask = '\n'.join(json.dumps({'id': n, 'headline': s['title'], 'description': s['text']}, ensure_ascii=False) for n, s in enumerate(part))
-        try:
-            r = requests.post('https://api.groq.com/openai/v1/chat/completions', timeout=60, headers={'Authorization': f'Bearer {key}'},
-                              json={'model': os.environ.get('GROQ_MODEL', 'llama-3.3-70b-versatile'), 'temperature': .2, 'response_format': {'type': 'json_object'},
-                                    'messages': [{'role': 'system', 'content': PROMPT}, {'role': 'user', 'content': ask}]})
-            r.raise_for_status()
-            got = {int(b['id']): b['text'] for b in json.loads(r.json()['choices'][0]['message']['content'])['briefs']}
+        try: got = ask_ai(key, model, ask)
         except Exception as ex:
             print(f'    summaries skipped: {ex}')
             break
         for n, s in enumerate(part):
             s['summary'] = good_summary(got.get(n, ''), s['title'] + ' ' + s['text'])
             cache[s['url']] = {'t': s['summary'] or '', 'ts': int(time.time())}
-        time.sleep(2)
+        time.sleep(20)  # stays inside the free plan's limit per minute
     keep = {k: v for k, v in cache.items() if time.time() - v['ts'] < 14 * 86400}
     json.dump(keep, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False)
 
@@ -267,11 +300,11 @@ def build_data(feeds=None, seed=None):
     used, d = set(), {}
     d['lead'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars'}, 1, used)
     d['top'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars', 'gaming', 'enterprise'}, 3, used, 1)
-    d['ai'] = pick(stories, {'ai'}, 6, used, 3)
-    d['gadgets'] = pick(stories, {'gadgets'}, 8, used, 3)
-    d['security'] = pick(stories, {'security'}, 5, used, 4)
+    d['ai'] = pick(stories, {'ai'}, 8, used, 3)
+    d['gadgets'] = pick(stories, {'gadgets'}, 8, used, 2)
+    d['security'] = pick(stories, {'security'}, 5, used, 2)
     d['space'] = pick(stories, {'space'}, 2, used, 2)
-    for k in ('cars', 'gaming', 'business'): d[k] = pick(stories, {k}, 4, used, 4)
+    for k in ('cars', 'gaming', 'business'): d[k] = pick(stories, {k}, 4, used, 2)
     d['enterprise'] = pick(stories, {'enterprise', 'broadcast'}, 4, used, 2)
     up = {s['url'] for s in d['lead'] + d['top']}
     d['stream'] = sorted([s for s in stories if s['url'] not in up], key=lambda s: -s['ts'])[:7]

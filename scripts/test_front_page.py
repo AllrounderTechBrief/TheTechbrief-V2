@@ -47,8 +47,11 @@ class R:
     def raise_for_status(s): pass
     def json(s): return {'choices': [{'message': {'content': json.dumps({'briefs': [{'id': 0, 'text': 'Acme has sold 5,000 household robots to people in Dublin since spring, the company says.'}, {'id': 1, 'text': 'Acme has sold 7 million robots everywhere in the world this year, it says today.'}]})}}]}
 f.CACHE = os.path.join(f.OUT, 'c.json'); os.environ['GROQ_API_KEY'] = 'x'; real = f.requests.post; f.requests.post = lambda *a, **k: R(); f.time.sleep = lambda n: None
+f.pick_model = lambda k: 'm'
 a, b = ({'url': u, 'title': 'Acme sells robots', 'text': src} for u in 'ab'); f.summarise([a, b]); assert a['summary'] and not b['summary']
 def down(*a, **k): raise OSError('down')
 f.requests.post = down; x = {'url': 'z', 'title': 'Acme', 'text': src}; f.summarise([x]); assert not x.get('summary')
 assert '<script' not in f.cover({'title': '<script>Evil', 'section': 'ai'}).lower()
+for bad in ('Jimmy Kimmel reacts to the new bill deadline', 'Get lifetime licenses for Office for $44', 'Adam Scott Is Voicing a Key Droid in Star Wars'): assert f.NOISE.search(bad), bad
+for ok in ('Cyera raises $1 billion for AI security', 'Playdate is getting a $30 price cut', 'Google settles for $1B over school tracking', 'Startup raises money at $7 billion valuation'): assert not f.NOISE.search(ok), ok
 print('all front page tests passed')
