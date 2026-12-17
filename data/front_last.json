@@ -28,7 +28,7 @@
 "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/"
 }
 ],
-"score": 21.13283950617284,
+"score": 21.124598765432097,
 "name": "TechCrunch",
 "summary": "Following a $1 billion FTC settlement, Google will allow schools to disable AI features in Search without losing search access."
 }
@@ -52,9 +52,31 @@
 "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
 }
 ],
-"score": 13.22564814814815,
+"score": 13.217407407407407,
 "name": "The Verge",
-"summary": null
+"summary": "Meta begins US beta of Muse on AI glasses, allowing users to wake the device by name and set sale reminders while shopping."
+},
+{
+"title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+"url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+"ts": 1797429600,
+"section": "ai",
+"site": "techcrunch.com",
+"also": [
+{
+"site": "cnet.com",
+"name": "CNET",
+"url": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/"
+},
+{
+"site": "techradar.com",
+"name": "TechRadar",
+"url": "https://www.techradar.com/pro/adobe-will-allow-photoshop-and-lightroom-users-to-turn-off-generative-ai-if-they-want"
+}
+],
+"score": 12.717407407407407,
+"name": "TechCrunch",
+"summary": "Adobe adds a setting that disables generative AI tools like Generative Fill after photographers complained about image authenticity."
 },
 {
 "title": "Google Takes on Meta’s Muse With Gemini Agent",
@@ -77,7 +99,9 @@
 "score": 11,
 "name": "WIRED",
 "summary": "Google’s Gemini Agent, offered for free, operates in a continuous thread and proactively prompts users before they ask a question."
-},
+}
+],
+"ai": [
 {
 "title": "Advancing frontier cyber defense with Gemini Titanium",
 "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -96,27 +120,8 @@
 "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
 }
 ],
-"score": 8.94787037037037,
+"score": 8.93962962962963,
 "name": "Google blog"
-}
-],
-"ai": [
-{
-"title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-"url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-"ts": 1797429600,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [
-{
-"site": "cnet.com",
-"name": "CNET",
-"url": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/"
-}
-],
-"score": 8.725648148148148,
-"name": "TechCrunch",
-"summary": null
 },
 {
 "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -131,7 +136,7 @@
 "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
 }
 ],
-"score": 7.149135802469136,
+"score": 7.140895061728395,
 "name": "TechCrunch",
 "summary": "Allstate says a massive tech outage was caused by AI‑driven cyberattacks, is still investigating, and does not expect material financial impact."
 },
@@ -142,7 +147,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.947870370370371,
+"score": 6.93962962962963,
 "name": "WIRED",
 "summary": "A growing number of couples therapists are incorporating AI tools to help clients work through relationship conflicts, though the practice remains controversial."
 },
@@ -153,7 +158,7 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 6.911111111111111,
+"score": 6.902870370370371,
 "name": "MIT Technology Review",
 "summary": "2026 AI charts show increased use in cyberattacks, breakthroughs in mathematics, self‑improvement, and growing concentration of power among a few countries and firms, with China rapidly catching up."
 },
@@ -164,20 +169,20 @@
 "section": "ai",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.965216049382716,
+"score": 5.956975308641975,
 "name": "TechCrunch",
 "summary": "Meta’s Muse agent now generates images and videos, allowing users to share the content across the company’s various social media platforms."
 },
 {
-"title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-"url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-"ts": 1797430200,
+"title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+"url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+"ts": 1797436498,
 "section": "ai",
-"site": "technologyreview.com",
+"site": "techcrunch.com",
 "also": [],
-"score": 4.744166666666667,
-"name": "MIT Technology Review",
-"summary": "Data shows bots have taken over the internet, making it busier yet feeling lonely, according to today's Download newsletter."
+"score": 4.930308641975309,
+"name": "TechCrunch",
+"summary": null
 },
 {
 "title": "Modernizing enterprise infrastructure for AI",
@@ -186,20 +191,20 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 4.670092592592592,
+"score": 4.661851851851852,
 "name": "MIT Technology Review",
 "summary": "Gartner has identified hybrid computing as the leading trend reshaping enterprise infrastructure as IT leaders reconsider cloud‑first strategies for critical systems."
 },
 {
-"title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-"url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-"ts": 1797446854,
+"title": "Making data security an advantage in the AI era",
+"url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+"ts": 1797426000,
 "section": "ai",
-"site": "arstechnica.com",
+"site": "technologyreview.com",
 "also": [],
-"score": 3.2581790123456793,
-"name": "Ars Technica",
-"summary": "US tech firms discovered Russian recruiters were using their AI and social‑media tools to lure foreigners to fight in Ukraine."
+"score": 4.606296296296296,
+"name": "MIT Technology Review",
+"summary": "Enterprises see AI boosting analytics and model training, but post‑quantum cryptography rules force them to protect data while expanding access."
 }
 ],
 "gadgets": [
@@ -216,7 +221,7 @@
 "url": "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero"
 }
 ],
-"score": 8.725648148148148,
+"score": 8.717407407407407,
 "name": "The Verge",
 "summary": "Panic announced the Playdate handheld price drops from $229 to $199 and the device is back in stock after months."
 },
@@ -227,7 +232,7 @@
 "section": "gadgets",
 "site": "theverge.com",
 "also": [],
-"score": 5.432932098765432,
+"score": 5.424691358024692,
 "name": "The Verge",
 "summary": "Bloomberg reports Vision Pro pickups have vanished from nearly all US Apple stores, suggesting Apple may be scaling back and eyeing smart glasses."
 },
@@ -238,7 +243,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 5.0,
+"score": 4.9917592592592595,
 "name": "Android Authority"
 },
 {
@@ -248,7 +253,7 @@
 "section": "gadgets",
 "site": "tomsguide.com",
 "also": [],
-"score": 4.994598765432099,
+"score": 4.9863580246913575,
 "name": "Tom's Guide",
 "summary": "iClever's kid‑friendly P550 headphones feature charming lights but exhibit flaws that prevent a strong recommendation."
 },
@@ -259,7 +264,7 @@
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.983117283950618,
+"score": 4.974876543209877,
 "name": "GSMArena",
 "summary": "Realme teases the 17 Ultra with a claimed 185 AceFPS display, marketing it as the world’s first despite existing 185Hz phones."
 },
@@ -270,9 +275,9 @@
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.965061728395062,
+"score": 4.956820987654321,
 "name": "TechRadar",
-"summary": null
+"summary": "AI will not replace accessibility expertise; it changes how that knowledge is scaled across digital experiences."
 },
 {
 "title": "YouTube Music finally lets you save a song to multiple playlists at once",
@@ -281,7 +286,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.961851851851852,
+"score": 4.953611111111111,
 "name": "Android Authority",
 "summary": "YouTube Music now allows users to add a single track to several playlists simultaneously."
 },
@@ -292,7 +297,7 @@
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.953333333333333,
+"score": 4.945092592592593,
 "name": "TechRadar",
 "summary": "Even though AI delivers signals within seconds, business responses remain delayed due to multiple hand‑off steps."
 }
@@ -311,7 +316,7 @@
 "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/"
 }
 ],
-"score": 8.011882716049383,
+"score": 8.003641975308643,
 "name": "BleepingComputer",
 "summary": "The Justice Department is investigating a breach where hackers exploited the NemesIIS flaw to compromise its emergency communications system using AI‑powered methods."
 },
@@ -322,7 +327,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.947870370370371,
+"score": 4.93962962962963,
 "name": "BleepingComputer",
 "summary": "GhostBroker, a new Android malware spread through a fake investment platform, contains over 100 exploits that can root infected devices."
 },
@@ -333,9 +338,9 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 4.503425925925926,
+"score": 4.495185185185186,
 "name": "Dark Reading",
-"summary": null
+"summary": "An unidentified threat group offering hire services is collecting Gulf policy and investment data for unknown clients."
 },
 {
 "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -344,9 +349,9 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 3.657654320987654,
+"score": 3.6494135802469136,
 "name": "Dark Reading",
-"summary": null
+"summary": "Insurers including Allstate and MetLife face increasing AI‑driven cyber attacks aimed at stealing large volumes of sensitive data."
 },
 {
 "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -355,7 +360,7 @@
 "section": "security",
 "site": "krebsonsecurity.com",
 "also": [],
-"score": 1.5043209876543209,
+"score": 1.4960802469135803,
 "name": "Krebs on Security",
 "summary": "Easy‑to‑use AI attack platforms are driving numerous data breaches and outages by quickly exploiting existing security weaknesses rather than novel zero‑day flaws."
 }
@@ -371,7 +376,7 @@
 "credit": "Image: NASA",
 "credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
-"score": 2.0515740740740744,
+"score": 2.0433333333333334,
 "name": "NASA",
 "summary": "NASA’s OSIRIS‑APEX spacecraft photographed Earth on 23 September 2025 while orbiting roughly 2,100 miles above the planet.",
 "image": "assets/front/b4e12a116b42d8.jpg"
@@ -400,9 +405,9 @@
 "section": "cars",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.671604938271605,
+"score": 4.663364197530864,
 "name": "TechCrunch",
-"summary": null
+"summary": "Tesla filed a driverless testing permit application, the second step toward launching a commercial robotaxi service in California."
 },
 {
 "title": "Candela raises another €25 million to scale its flying electric ferries around the world",
@@ -411,7 +416,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.9478703703703704,
+"score": 3.93962962962963,
 "name": "Electrek",
 "summary": "Candela raised €25 million to ramp up production of its P‑12 electric hydrofoil ferry as it moves toward commercial deployment."
 },
@@ -422,7 +427,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 2.8137962962962964,
+"score": 2.8055555555555554,
 "name": "InsideEVs",
 "summary": "Wawa opened a new site featuring more than 300 charging stations operated by Ionna."
 },
@@ -433,7 +438,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.798086419753086,
+"score": 2.7898456790123456,
 "name": "Electrek",
 "summary": "A year‑long study found Rosenbauer RT electric fire trucks reduce airport response times, emphasizing speed, quiet operation, and zero emissions."
 }
@@ -452,7 +457,7 @@
 "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008"
 }
 ],
-"score": 6.44,
+"score": 6.431759259259259,
 "name": "PC Gamer",
 "summary": "Marathon will release a free Starter Edition in March 2027 together with the major Evolved update."
 },
@@ -469,7 +474,7 @@
 "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment"
 }
 ],
-"score": 5.839845679012345,
+"score": 5.831604938271605,
 "name": "Eurogamer",
 "summary": "Saudi Arabia's Public Investment Fund announced plans to merge Savvy Games Group with EA, the publisher of Battlefield, The Sims, and Madden."
 },
@@ -480,19 +485,20 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.926574074074074,
+"score": 3.9183333333333334,
 "name": "Eurogamer",
 "summary": "Vampire Survivors announced a Final Update expansion, yet developers said new content will continue releasing throughout 2027."
 },
 {
-"title": "The Russo Brothers Are Definitely Not Mad About Avengers: Doomsday Reviews",
-"url": "https://kotaku.com/avengers-doomsday-russo-joe-anthony-brothers-reviews-reaction-response-2001010057",
-"ts": 1797474501,
+"title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+"url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+"ts": 1797472774,
 "section": "gaming",
-"site": "kotaku.com",
+"site": "pcgamer.com",
 "also": [],
-"score": 3.1114814814814813,
-"name": "Kotaku"
+"score": 3.049938271604938,
+"name": "PC Gamer",
+"summary": "Exodus, a space RPG created by former Mass Effect developers, features interstellar drama, Matthew McConaughey voice work, and romantic storylines."
 }
 ],
 "business": [
@@ -503,9 +509,9 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.380092592592593,
+"score": 5.371851851851852,
 "name": "TechCrunch",
-"summary": null
+"summary": "Higgsfield’s co‑founder describes the factors driving the AI video startup’s rapid expansion and outlines strategies intended to keep it ahead of rivals."
 },
 {
 "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -514,7 +520,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.877438271604938,
+"score": 4.869197530864198,
 "name": "TechCrunch",
 "summary": "Former OpenAI and Anthropic researchers allege that commercial pressures, employee incentives and competition may have led the firms to compromise AI safety standards."
 },
@@ -525,7 +531,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.4756481481481485,
+"score": 4.467407407407407,
 "name": "WIRED",
 "summary": "The author observes AI agents becoming increasingly capable and proactive, describing them as frighteningly smart and noting a competitive race to control them."
 },
@@ -536,7 +542,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.9226234567901233,
+"score": 3.9143827160493827,
 "name": "Fortune"
 }
 ],
@@ -548,7 +554,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.975648148148148,
+"score": 3.9674074074074075,
 "name": "The Register"
 },
 {
@@ -558,7 +564,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 3.9244753086419752,
+"score": 3.9162345679012347,
 "name": "TVBEurope",
 "summary": "Bitpress integration allows Rally users to add on‑demand automation across various production steps."
 },
@@ -569,7 +575,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.892314814814815,
+"score": 3.884074074074074,
 "name": "The Register",
 "summary": "A breach of the HyperJar payment processor exposed children’s prepaid card details, though the provider did not disclose the partner involved or the number of affected customers."
 },
@@ -580,7 +586,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 3.8565123456790125,
+"score": 3.8482716049382715,
 "name": "TVBEurope",
 "summary": "Framecastic launched a Compact SDI Codec desktop unit featuring eight SDI ports that can function as either an encoder or a decoder for remote production."
 }
@@ -593,7 +599,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 5.0,
+"score": 4.9917592592592595,
 "name": "Android Authority"
 },
 {
@@ -603,7 +609,7 @@
 "section": "gadgets",
 "site": "tomsguide.com",
 "also": [],
-"score": 4.994598765432099,
+"score": 4.9863580246913575,
 "name": "Tom's Guide",
 "summary": "iClever's kid‑friendly P550 headphones feature charming lights but exhibit flaws that prevent a strong recommendation."
 },
@@ -614,7 +620,7 @@
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.983117283950618,
+"score": 4.974876543209877,
 "name": "GSMArena",
 "summary": "Realme teases the 17 Ultra with a claimed 185 AceFPS display, marketing it as the world’s first despite existing 185Hz phones."
 },
@@ -625,7 +631,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.975648148148148,
+"score": 3.9674074074074075,
 "name": "The Register"
 },
 {
@@ -635,9 +641,9 @@
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.965061728395062,
+"score": 4.956820987654321,
 "name": "TechRadar",
-"summary": null
+"summary": "AI will not replace accessibility expertise; it changes how that knowledge is scaled across digital experiences."
 },
 {
 "title": "YouTube Music finally lets you save a song to multiple playlists at once",
@@ -646,7 +652,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.961851851851852,
+"score": 4.953611111111111,
 "name": "Android Authority",
 "summary": "YouTube Music now allows users to add a single track to several playlists simultaneously."
 },
@@ -657,7 +663,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.958086419753086,
+"score": 4.949845679012346,
 "name": "Android Authority"
 }
 ],
@@ -670,7 +676,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.947870370370371,
+"score": 6.93962962962963,
 "name": "WIRED",
 "summary": "A growing number of couples therapists are incorporating AI tools to help clients work through relationship conflicts, though the practice remains controversial."
 },
@@ -681,7 +687,7 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 6.911111111111111,
+"score": 6.902870370370371,
 "name": "MIT Technology Review",
 "summary": "2026 AI charts show increased use in cyberattacks, breakthroughs in mathematics, self‑improvement, and growing concentration of power among a few countries and firms, with China rapidly catching up."
 },
@@ -692,7 +698,7 @@
 "section": "ai",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.965216049382716,
+"score": 5.956975308641975,
 "name": "TechCrunch",
 "summary": "Meta’s Muse agent now generates images and videos, allowing users to share the content across the company’s various social media platforms."
 },
@@ -703,9 +709,8 @@
 "section": "ai",
 "site": "arstechnica.com",
 "also": [],
-"score": 3.2581790123456793,
-"name": "Ars Technica",
-"summary": "US tech firms discovered Russian recruiters were using their AI and social‑media tools to lure foreigners to fight in Ukraine."
+"score": 3.2499382716049383,
+"name": "Ars Technica"
 },
 {
 "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
@@ -714,7 +719,7 @@
 "section": "ai",
 "site": "arstechnica.com",
 "also": [],
-"score": 3.1500308641975305,
+"score": 3.14179012345679,
 "name": "Ars Technica"
 },
 {
@@ -745,7 +750,7 @@
 "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/"
 }
 ],
-"score": 21.13283950617284,
+"score": 21.124598765432097,
 "name": "TechCrunch",
 "summary": "Following a $1 billion FTC settlement, Google will allow schools to disable AI features in Search without losing search access."
 },
@@ -767,7 +772,7 @@
 "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
 }
 ],
-"score": 8.94787037037037,
+"score": 8.93962962962963,
 "name": "Google blog"
 },
 {
@@ -777,8 +782,9 @@
 "section": "ai",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.938549382716049,
-"name": "TechCrunch"
+"score": 4.930308641975309,
+"name": "TechCrunch",
+"summary": null
 },
 {
 "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -787,19 +793,8 @@
 "section": "ai",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.899845679012346,
+"score": 4.891604938271605,
 "name": "TechCrunch"
-},
-{
-"title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-"url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-"ts": 1797430200,
-"section": "ai",
-"site": "technologyreview.com",
-"also": [],
-"score": 4.744166666666667,
-"name": "MIT Technology Review",
-"summary": "Data shows bots have taken over the internet, making it busier yet feeling lonely, according to today's Download newsletter."
 },
 {
 "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
@@ -812,11 +807,16 @@
 "site": "cnet.com",
 "name": "CNET",
 "url": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/"
+},
+{
+"site": "techradar.com",
+"name": "TechRadar",
+"url": "https://www.techradar.com/pro/adobe-will-allow-photoshop-and-lightroom-users-to-turn-off-generative-ai-if-they-want"
 }
 ],
-"score": 8.725648148148148,
+"score": 12.717407407407407,
 "name": "TechCrunch",
-"summary": null
+"summary": "Adobe adds a setting that disables generative AI tools like Generative Fill after photographers complained about image authenticity."
 },
 {
 "title": "Modernizing enterprise infrastructure for AI",
@@ -825,7 +825,7 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 4.670092592592592,
+"score": 4.661851851851852,
 "name": "MIT Technology Review",
 "summary": "Gartner has identified hybrid computing as the leading trend reshaping enterprise infrastructure as IT leaders reconsider cloud‑first strategies for critical systems."
 },
@@ -836,8 +836,9 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 4.614537037037037,
-"name": "MIT Technology Review"
+"score": 4.606296296296296,
+"name": "MIT Technology Review",
+"summary": "Enterprises see AI boosting analytics and model training, but post‑quantum cryptography rules force them to protect data while expanding access."
 },
 {
 "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
@@ -846,8 +847,18 @@
 "section": "ai",
 "site": "arstechnica.com",
 "also": [],
-"score": 2.5328395061728397,
+"score": 2.5245987654320987,
 "name": "Ars Technica"
+},
+{
+"title": "Introducing AI @ Work",
+"url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+"ts": 1797415200,
+"section": "ai",
+"site": "technologyreview.com",
+"also": [],
+"score": 4.272962962962962,
+"name": "MIT Technology Review"
 }
 ],
 "security": [
@@ -858,7 +869,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.947870370370371,
+"score": 4.93962962962963,
 "name": "BleepingComputer",
 "summary": "GhostBroker, a new Android malware spread through a fake investment platform, contains over 100 exploits that can root infected devices."
 },
@@ -869,9 +880,9 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 4.503425925925926,
+"score": 4.495185185185186,
 "name": "Dark Reading",
-"summary": null
+"summary": "An unidentified threat group offering hire services is collecting Gulf policy and investment data for unknown clients."
 },
 {
 "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -886,7 +897,7 @@
 "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/"
 }
 ],
-"score": 8.011882716049383,
+"score": 8.003641975308643,
 "name": "BleepingComputer",
 "summary": "The Justice Department is investigating a breach where hackers exploited the NemesIIS flaw to compromise its emergency communications system using AI‑powered methods."
 },
@@ -897,7 +908,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.674444444444444,
+"score": 3.6662037037037036,
 "name": "BleepingComputer"
 },
 {
@@ -907,9 +918,9 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 3.657654320987654,
+"score": 3.6494135802469136,
 "name": "Dark Reading",
-"summary": null
+"summary": "Insurers including Allstate and MetLife face increasing AI‑driven cyber attacks aimed at stealing large volumes of sensitive data."
 },
 {
 "title": "Hostelworld data breach exposes guest bookings, contact details",
@@ -918,7 +929,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.573179012345679,
+"score": 3.5649382716049383,
 "name": "BleepingComputer"
 },
 {
@@ -928,7 +939,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.4775925925925923,
+"score": 3.469351851851852,
 "name": "BleepingComputer"
 },
 {
@@ -938,7 +949,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.471141975308642,
+"score": 3.462901234567901,
 "name": "BleepingComputer"
 },
 {
@@ -948,7 +959,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 3.4633024691358028,
+"score": 3.4550617283950618,
 "name": "Dark Reading"
 },
 {
@@ -958,7 +969,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.289722222222222,
+"score": 3.2814814814814817,
 "name": "BleepingComputer"
 },
 {
@@ -968,7 +979,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.198024691358025,
+"score": 3.189783950617284,
 "name": "BleepingComputer"
 },
 {
@@ -978,7 +989,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.0332716049382715,
+"score": 3.0250308641975305,
 "name": "BleepingComputer"
 },
 {
@@ -988,7 +999,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.9273456790123458,
+"score": 2.9191049382716048,
 "name": "Dark Reading"
 },
 {
@@ -998,7 +1009,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.890185185185185,
+"score": 2.8819444444444446,
 "name": "BleepingComputer"
 }
 ],
@@ -1010,7 +1021,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 5.0,
+"score": 4.9917592592592595,
 "name": "Android Authority"
 },
 {
@@ -1020,7 +1031,7 @@
 "section": "gadgets",
 "site": "tomsguide.com",
 "also": [],
-"score": 4.994598765432099,
+"score": 4.9863580246913575,
 "name": "Tom's Guide",
 "summary": "iClever's kid‑friendly P550 headphones feature charming lights but exhibit flaws that prevent a strong recommendation."
 },
@@ -1031,7 +1042,7 @@
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.983117283950618,
+"score": 4.974876543209877,
 "name": "GSMArena",
 "summary": "Realme teases the 17 Ultra with a claimed 185 AceFPS display, marketing it as the world’s first despite existing 185Hz phones."
 },
@@ -1042,9 +1053,9 @@
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.965061728395062,
+"score": 4.956820987654321,
 "name": "TechRadar",
-"summary": null
+"summary": "AI will not replace accessibility expertise; it changes how that knowledge is scaled across digital experiences."
 },
 {
 "title": "YouTube Music finally lets you save a song to multiple playlists at once",
@@ -1053,7 +1064,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.961851851851852,
+"score": 4.953611111111111,
 "name": "Android Authority",
 "summary": "YouTube Music now allows users to add a single track to several playlists simultaneously."
 },
@@ -1064,7 +1075,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.958086419753086,
+"score": 4.949845679012346,
 "name": "Android Authority"
 },
 {
@@ -1074,7 +1085,7 @@
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.953333333333333,
+"score": 4.945092592592593,
 "name": "TechRadar",
 "summary": "Even though AI delivers signals within seconds, business responses remain delayed due to multiple hand‑off steps."
 },
@@ -1085,7 +1096,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.949259259259259,
+"score": 4.9410185185185185,
 "name": "Android Authority"
 },
 {
@@ -1095,7 +1106,7 @@
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.949043209876543,
+"score": 4.940802469135802,
 "name": "Mashable"
 },
 {
@@ -1105,7 +1116,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.948888888888889,
+"score": 4.940648148148148,
 "name": "Android Authority"
 },
 {
@@ -1115,7 +1126,7 @@
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.947870370370371,
+"score": 4.93962962962963,
 "name": "Mashable"
 },
 {
@@ -1125,7 +1136,7 @@
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.947870370370371,
+"score": 4.93962962962963,
 "name": "Mashable"
 },
 {
@@ -1135,7 +1146,7 @@
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.947870370370371,
+"score": 4.93962962962963,
 "name": "Mashable"
 },
 {
@@ -1145,7 +1156,7 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.90070987654321,
+"score": 4.892469135802469,
 "name": "Android Authority"
 }
 ],
@@ -1157,19 +1168,9 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.926574074074074,
+"score": 3.9183333333333334,
 "name": "Eurogamer",
 "summary": "Vampire Survivors announced a Final Update expansion, yet developers said new content will continue releasing throughout 2027."
-},
-{
-"title": "The Russo Brothers Are Definitely Not Mad About Avengers: Doomsday Reviews",
-"url": "https://kotaku.com/avengers-doomsday-russo-joe-anthony-brothers-reviews-reaction-response-2001010057",
-"ts": 1797474501,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 3.1114814814814813,
-"name": "Kotaku"
 },
 {
 "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
@@ -1178,8 +1179,9 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.058179012345679,
-"name": "PC Gamer"
+"score": 3.049938271604938,
+"name": "PC Gamer",
+"summary": "Exodus, a space RPG created by former Mass Effect developers, features interstellar drama, Matthew McConaughey voice work, and romantic storylines."
 },
 {
 "title": "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
@@ -1188,7 +1190,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 2.7267592592592593,
+"score": 2.7185185185185183,
 "name": "Kotaku"
 },
 {
@@ -1198,18 +1200,8 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.682685185185185,
+"score": 2.674444444444444,
 "name": "PC Gamer"
-},
-{
-"title": "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
-"url": "https://kotaku.com/avengers-doomsday-secret-wars-russo-changes-rewrites-reshoots-2001010033",
-"ts": 1797460227,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 2.6709259259259257,
-"name": "Kotaku"
 },
 {
 "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
@@ -1218,7 +1210,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.6600925925925925,
+"score": 2.651851851851852,
 "name": "PC Gamer"
 },
 {
@@ -1228,7 +1220,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 2.6151851851851853,
+"score": 2.6069444444444443,
 "name": "Kotaku"
 },
 {
@@ -1238,7 +1230,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.5129012345679014,
+"score": 2.504660493827161,
 "name": "PC Gamer"
 },
 {
@@ -1248,7 +1240,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 2.4491358024691356,
+"score": 2.440895061728395,
 "name": "Kotaku"
 },
 {
@@ -1264,19 +1256,9 @@
 "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008"
 }
 ],
-"score": 6.44,
+"score": 6.431759259259259,
 "name": "PC Gamer",
 "summary": "Marathon will release a free Starter Edition in March 2027 together with the major Evolved update."
-},
-{
-"title": "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
-"url": "https://kotaku.com/avengers-doomsday-ian-mckellen-magneto-douchebag-line-2001009982",
-"ts": 1797450020,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 2.355895061728395,
-"name": "Kotaku"
 },
 {
 "title": "One Video Game Console Actually Got A Price Cut In 2026",
@@ -1285,7 +1267,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 2.2829938271604937,
+"score": 2.2747530864197527,
 "name": "Kotaku"
 },
 {
@@ -1295,8 +1277,38 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 2.2747222222222225,
+"score": 2.2664814814814815,
 "name": "Eurogamer"
+},
+{
+"title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+"url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+"ts": 1797445867,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 2.219475308641975,
+"name": "PC Gamer"
+},
+{
+"title": "The State Of PlayStation 5 In 2026",
+"url": "https://kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956",
+"ts": 1797445832,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 2.218395061728395,
+"name": "Kotaku"
+},
+{
+"title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+"url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
+"ts": 1797445718,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 2.2148765432098765,
+"name": "PC Gamer"
 }
 ],
 "cars": [
@@ -1307,7 +1319,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.9478703703703704,
+"score": 3.93962962962963,
 "name": "Electrek",
 "summary": "Candela raised €25 million to ramp up production of its P‑12 electric hydrofoil ferry as it moves toward commercial deployment."
 },
@@ -1318,7 +1330,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 2.8137962962962964,
+"score": 2.8055555555555554,
 "name": "InsideEVs",
 "summary": "Wawa opened a new site featuring more than 300 charging stations operated by Ionna."
 },
@@ -1329,7 +1341,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.798086419753086,
+"score": 2.7898456790123456,
 "name": "Electrek",
 "summary": "A year‑long study found Rosenbauer RT electric fire trucks reduce airport response times, emphasizing speed, quiet operation, and zero emissions."
 },
@@ -1340,7 +1352,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.781203703703704,
+"score": 2.7729629629629633,
 "name": "Car and Driver"
 },
 {
@@ -1350,7 +1362,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.744907407407408,
+"score": 2.736666666666667,
 "name": "Electrek"
 },
 {
@@ -1360,7 +1372,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 2.74391975308642,
+"score": 2.735679012345679,
 "name": "InsideEVs"
 },
 {
@@ -1370,7 +1382,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.679753086419753,
+"score": 2.6715123456790124,
 "name": "Electrek"
 },
 {
@@ -1380,9 +1392,9 @@
 "section": "cars",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.671604938271605,
+"score": 4.663364197530864,
 "name": "TechCrunch",
-"summary": null
+"summary": "Tesla filed a driverless testing permit application, the second step toward launching a commercial robotaxi service in California."
 },
 {
 "title": "The Microverdi Shrinks the SUV Form Factor into an Adorable EV",
@@ -1391,7 +1403,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.6700925925925927,
+"score": 2.6618518518518517,
 "name": "Car and Driver"
 },
 {
@@ -1401,7 +1413,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.5599999999999996,
+"score": 2.551759259259259,
 "name": "Car and Driver"
 },
 {
@@ -1411,7 +1423,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.4674074074074075,
+"score": 2.4591666666666665,
 "name": "Car and Driver"
 },
 {
@@ -1421,7 +1433,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.438549382716049,
+"score": 2.4303086419753086,
 "name": "Electrek"
 },
 {
@@ -1431,7 +1443,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 2.389506172839506,
+"score": 2.3812654320987656,
 "name": "InsideEVs"
 },
 {
@@ -1441,7 +1453,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.298395061728395,
+"score": 2.2901543209876545,
 "name": "Electrek"
 }
 ],
@@ -1453,7 +1465,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.9226234567901233,
+"score": 3.9143827160493827,
 "name": "Fortune"
 },
 {
@@ -1463,7 +1475,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.7626851851851852,
+"score": 3.7544444444444443,
 "name": "Fortune"
 },
 {
@@ -1473,7 +1485,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.7293518518518516,
+"score": 3.721111111111111,
 "name": "Fortune"
 },
 {
@@ -1483,7 +1495,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.725648148148148,
+"score": 3.7174074074074075,
 "name": "Fortune"
 },
 {
@@ -1493,9 +1505,9 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.380092592592593,
+"score": 5.371851851851852,
 "name": "TechCrunch",
-"summary": null
+"summary": "Higgsfield’s co‑founder describes the factors driving the AI video startup’s rapid expansion and outlines strategies intended to keep it ahead of rivals."
 },
 {
 "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -1504,7 +1516,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.877438271604938,
+"score": 4.869197530864198,
 "name": "TechCrunch",
 "summary": "Former OpenAI and Anthropic researchers allege that commercial pressures, employee incentives and competition may have led the firms to compromise AI safety standards."
 },
@@ -1515,7 +1527,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.688734567901235,
+"score": 4.680493827160494,
 "name": "TechCrunch"
 },
 {
@@ -1525,7 +1537,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.598487654320987,
+"score": 4.590246913580247,
 "name": "TechCrunch"
 },
 {
@@ -1535,7 +1547,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.48287037037037,
+"score": 4.4746296296296295,
 "name": "TechCrunch"
 },
 {
@@ -1545,7 +1557,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.4756481481481485,
+"score": 4.467407407407407,
 "name": "WIRED",
 "summary": "The author observes AI agents becoming increasingly capable and proactive, describing them as frighteningly smart and noting a competitive race to control them."
 },
@@ -1556,7 +1568,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.466635802469136,
+"score": 4.458395061728395,
 "name": "TechCrunch"
 },
 {
@@ -1566,7 +1578,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.466388888888889,
+"score": 4.458148148148148,
 "name": "TechCrunch"
 },
 {
@@ -1576,7 +1588,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.433055555555556,
+"score": 4.424814814814815,
 "name": "TechCrunch"
 },
 {
@@ -1586,7 +1598,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.306327160493828,
+"score": 4.298086419753086,
 "name": "TechCrunch"
 }
 ],
@@ -1598,7 +1610,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.975648148148148,
+"score": 3.9674074074074075,
 "name": "The Register"
 },
 {
@@ -1608,7 +1620,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.892314814814815,
+"score": 3.884074074074074,
 "name": "The Register",
 "summary": "A breach of the HyperJar payment processor exposed children’s prepaid card details, though the provider did not disclose the partner involved or the number of affected customers."
 },
@@ -1619,7 +1631,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.2739197530864197,
+"score": 3.265679012345679,
 "name": "The Register"
 },
 {
@@ -1629,7 +1641,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.017685185185185,
+"score": 3.0094444444444446,
 "name": "SiliconANGLE"
 },
 {
@@ -1639,7 +1651,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.8909567901234565,
+"score": 2.882716049382716,
 "name": "The Register"
 },
 {
@@ -1649,7 +1661,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.804506172839506,
+"score": 2.7962654320987657,
 "name": "SiliconANGLE"
 },
 {
@@ -1659,7 +1671,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.791666666666667,
+"score": 2.783425925925926,
 "name": "SiliconANGLE"
 },
 {
@@ -1669,7 +1681,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.6699382716049382,
+"score": 2.6616975308641972,
 "name": "SiliconANGLE"
 },
 {
@@ -1679,7 +1691,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.632932098765432,
+"score": 2.624691358024691,
 "name": "SiliconANGLE"
 },
 {
@@ -1689,7 +1701,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.627253086419753,
+"score": 2.619012345679012,
 "name": "The Register"
 },
 {
@@ -1699,7 +1711,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.560771604938272,
+"score": 2.552530864197531,
 "name": "SiliconANGLE"
 },
 {
@@ -1709,7 +1721,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.543179012345679,
+"score": 2.534938271604938,
 "name": "The Register"
 },
 {
@@ -1719,7 +1731,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.510030864197531,
+"score": 2.5017901234567903,
 "name": "The Register"
 },
 {
@@ -1729,7 +1741,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.4985493827160496,
+"score": 2.4903086419753087,
 "name": "SiliconANGLE"
 }
 ],
@@ -1741,7 +1753,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 3.9244753086419752,
+"score": 3.9162345679012347,
 "name": "TVBEurope",
 "summary": "Bitpress integration allows Rally users to add on‑demand automation across various production steps."
 },
@@ -1752,7 +1764,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 3.8565123456790125,
+"score": 3.8482716049382715,
 "name": "TVBEurope",
 "summary": "Framecastic launched a Compact SDI Codec desktop unit featuring eight SDI ports that can function as either an encoder or a decoder for remote production."
 },
@@ -1763,7 +1775,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 1.770864197530864,
+"score": 1.7626234567901236,
 "name": "TVBEurope"
 },
 {
@@ -1773,7 +1785,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 1.3653395061728393,
+"score": 1.3570987654320987,
 "name": "TVBEurope"
 },
 {
@@ -1783,7 +1795,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 1.250987654320988,
+"score": 1.242746913580247,
 "name": "TVBEurope"
 },
 {
@@ -1793,7 +1805,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 1.0895061728395063,
+"score": 1.0812654320987658,
 "name": "TVBEurope"
 },
 {
@@ -1888,7 +1900,7 @@
 "credit": "Image: NASA",
 "credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
-"score": 2.0515740740740744,
+"score": 2.0433333333333334,
 "name": "NASA",
 "summary": "NASA’s OSIRIS‑APEX spacecraft photographed Earth on 23 September 2025 while orbiting roughly 2,100 miles above the planet.",
 "image": "assets/front/b4e12a116b42d8.jpg"
