@@ -43,7 +43,7 @@ SKIP = re.compile(r"\b(deals?|coupons?|promo codes?|% off|discount|on sale|gift 
                   r"strands|crossword|horoscope|sponsored|how to watch|live ?stream|hints?( and answers)?|quiz|test your knowledge|lowest price|best .{0,40}(deals?|of 20\d\d)|review)\b|\$\d+ off|save \$", re.I)
 SENSITIVE = re.compile(r'\b(dead|dies|died|deaths?|kill(ed|s|ing)?|murder|suicide|self-harm|rape|porn\w*|sex(ual|ually)?|nude|shooting|stabb\w+|assault|abus\w+|molest\w*)\b', re.I)
 # Politics, show business, shopping and prize draws are not what readers come here for.
-NOISE = re.compile(r"\b(trump|biden|epstein|senat(e|or)s?|election|republicans?|democrats?|kimmel|celebrit\w+|movies?|films?|trailer|box office|episode|season \d+|voic(es|ing)|star wars|marvel|anime|"
+NOISE = re.compile(r"\b(trump|biden|epstein|senat(e|or)s?|election|republicans?|democrats?|kimmel|celebrit\w+|movies?|films?|trailer|box office|episode|season \d+|voic(es|ing)|star wars|marvel|avengers|russo|hollywood|actors?|actress|disney|netflix|anime|"
                    r"giveaway|giving away|how to enter|lifetime|ornaments?|quordle|testimony)\b|(for|under|to|at) (just )?\$\d{1,3}\b(?![.,]?\d*\s?(m|b|million|billion|k))", re.I)
 GENERAL = {'mashable.com', 'gizmodo.com', 'fortune.com', 'businessinsider.com', 'polygon.com', 'cnet.com', 'zdnet.com', 'nytimes.com', 'tomsguide.com', 'techradar.com'}  # publishers that also write about other things
 TECH = re.compile(r"\b(ai|a\.i\.|chatbots?|chatgpt|gpt\S*|gemini|claude|copilot|muse|apps?|software|smart\w*|i?phones?|android|ios|ipad|pixel|galaxy|laptops?|pcs?|gpus?|chips?|windows|macs?|macbook|apple|google|microsoft|"
@@ -102,7 +102,7 @@ def collect(feeds):
             if not title or not link.startswith('http') or not ts or ts > now + 3600: continue
             if now - ts > (10 if sec in ('space', 'broadcast', 'ai') else 4) * 86400: continue
             if SKIP.search(title) or SENSITIVE.search(title + ' ' + desc[:200]): continue
-            if NOISE.search(title) or (_site(link) in GENERAL and not TECH.search(title)): continue
+            if NOISE.search(title) or title.startswith('The Download') or re.search(r'sponsored|in (association|partnership) with|produced by insights', desc or '', re.I) or (_site(link) in GENERAL and not TECH.search(title)): continue
             where = 'gadgets' if _site(link) == 'mashable.com' else sec
             it = {'title': title, 'url': link, 'ts': ts, 'section': where, 'site': _site(link), 'text': desc}
             lic, img = open_licence(e), _image_url(e)
@@ -160,7 +160,7 @@ def pick(stories, sections, n, used, per_site=2):
 # ---------- summaries ----------
 PROMPT = ("You write one-line news briefs for a technology magazine read by ordinary people. For every item you get a headline and the publisher's own short description. "
           "Write ONE plain sentence of 12 to 28 words, entirely in your own words, using only facts stated in that item. No opinion, no advice, no guesses, no quotation marks. "
-          "If something is an allegation or a rumour, say so. If the item does not give enough facts, return an empty string. "
+          "If something is an allegation or a rumour, say so. Never repeat more than five words in a row from the item. If the description is thin, simply say the headline in other words. "
           'Answer as JSON: {"briefs": [{"id": <id>, "text": "..."}]}')
 
 
@@ -205,11 +205,12 @@ def summarise(stories):
     for s in stories:
         if s.get('summary'): continue
         hit = cache.get(s['url'])
-        if hit: s['summary'] = hit['t'] or None
+        if hit and (hit['t'] or hit.get('n', 1) > 1): s['summary'] = hit['t'] or None
         elif len(s.get('text', '')) > 60: todo.append(s)
     model = pick_model(key) if key and todo else ''
-    for i in range(0, len(todo) if key else 0, 8):
-        part = todo[i:i + 8]
+    again = set()
+    while key and todo:
+        part, todo = todo[:8], todo[8:]
         ask = '\n'.join(json.dumps({'id': n, 'headline': s['title'], 'description': s['text']}, ensure_ascii=False) for n, s in enumerate(part))
         try: got = ask_ai(key, model, ask)
         except Exception as ex:
@@ -217,7 +218,9 @@ def summarise(stories):
             break
         for n, s in enumerate(part):
             s['summary'] = good_summary(got.get(n, ''), s['title'] + ' ' + s['text'])
-            cache[s['url']] = {'t': s['summary'] or '', 'ts': int(time.time())}
+            cache[s['url']] = {'t': s['summary'] or '', 'ts': int(time.time()), 'n': 2}
+            if not s['summary'] and s['url'] not in again:  # one more try, then it stays a plain headline
+                again.add(s['url']); todo.append(s)
         time.sleep(20)  # stays inside the free plan's limit per minute
     keep = {k: v for k, v in cache.items() if time.time() - v['ts'] < 14 * 86400}
     json.dump(keep, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False)
