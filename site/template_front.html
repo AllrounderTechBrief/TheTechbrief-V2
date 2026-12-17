@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Tech Brief: today's tech and AI news, made short</title>
+<meta name="claude:search" content="Daily technology magazine front page. Visitors scan short AI and tech news briefs that link to the original publishers, get daily tips for using AI, and see the publisher's own apps. White page with bold flat colour blocks and drawn cover art, horizontal card rails and big headlines; a news magazine homepage.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Today's AI and technology news in short briefs, each with a link to the original publisher. Plus one useful thing to try with AI every day.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.thetechbrief.net/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Tech Brief">
+<meta property="og:title" content="The Tech Brief: today's tech and AI news, made short">
+<meta property="og:description" content="Short briefs with links to the original publishers, and one useful thing to try with AI every day.">
+<meta property="og:url" content="https://www.thetechbrief.net/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Person","name":"Prerak Mehta"}}</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/front.css">
+</head>
+<body>
+{% macro meta(s) -%}
+<p class="meta"><b class="dot {{ s.section }}">{{ label[s.section] }}</b> {{ s.name }} <time datetime="{{ iso(s.ts) }}">{{ ago(s.ts) }}</time></p>
+{%- endmacro %}
+{% macro art(s, wide=640) -%}
+{% if s.image %}<figure class="pic"><img src="{{ s.image }}" alt="" loading="lazy"><figcaption><a href="{{ s.credit_url }}" rel="noopener">{{ s.credit }}</a></figcaption></figure>{% else %}<div class="pic">{{ cover(s, wide)|safe }}</div>{% endif %}
+{%- endmacro %}
+{% macro card(s, h='h3', sum=true, pic=true, wide=640) -%}
+<article class="card">{% if pic %}{{ art(s, wide) }}{% endif %}<div class="txt">{{ meta(s) }}<{{ h }}><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></{{ h }}>{% if sum and s.summary %}<p class="sum">{{ s.summary }}</p>{% endif %}<p class="src">Read it at {{ s.name }}{% if s.also %}. Also at {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p></div></article>
+{%- endmacro %}
+<a class="skip" href="#main">Skip to the news</a>
+
+{% set beta = apps|selectattr('id','equalto','vault-studio')|first %}
+<aside class="beta" id="beta" aria-label="Beta testers wanted for Vault Studio, our own app"><div class="wrap">
+  <img src="assets/apps/vault-studio-phone.webp" width="540" height="960" alt="">
+  <p><b>Beta testers wanted: Vault Studio</b><span>Plug in your phone and this Windows app turns your trip videos into a rough cut. Free while in beta. <i>Our own app.</i></span></p>
+  <a class="go" href="{{ beta.url }}" rel="noopener">Join the beta</a>
+  <button type="button" id="beta-x" aria-label="Hide this message">×</button>
+</div></aside>
+
+<header class="mast"><div class="wrap">
+  <a class="brand" href="./">The Tech Brief</a>
+  <p>{{ today }}<br><span>Updated {{ built }} from {{ count }} publishers</span></p>
+</div>
+<nav class="wrap" aria-label="Sections"><a href="ai-news.html" class="dot ai">AI</a><a href="mobile-gadgets.html" class="dot gadgets">Gadgets</a><a href="cybersecurity-updates.html" class="dot security">Security</a><a href="evs-automotive.html" class="dot cars">Cars</a><a href="gaming.html" class="dot gaming">Gaming</a><a href="startups-business.html" class="dot business">Business</a><a href="enterprise-tech.html" class="dot enterprise">Work tech</a><a href="how-to.html">How-to</a><a href="#apps">Our apps</a><a href="about.html">About</a></nav>
+</header>
+
+<main id="main">
+<section class="wrap first">
+  <div class="lead">{% for s in d.lead %}{{ card(s, 'h1') }}{% endfor %}</div>
+  <div class="stream"><h2>Just in</h2><ol>{% for s in d.stream %}<li><time datetime="{{ iso(s.ts) }}">{{ ago(s.ts) }}</time><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a><span>{{ s.name }}</span></li>{% endfor %}</ol></div>
+</section>
+{% if d.top %}<section class="wrap three" aria-label="More top stories">{% for s in d.top %}{{ card(s, wide=440) }}{% endfor %}</section>{% endif %}
+
+<section class="aiband"><div class="wrap">
+  <div class="head"><h2>AI you can use today</h2><p>Three small ideas, new every day.</p></div>
+  <div class="tips">{% for t in tips %}<div class="tip"><h3>{{ t.t }}</h3><p>{{ t.d }}</p></div>{% endfor %}</div>
+  {% if d.ai %}<div class="head"><h2>What happened in AI</h2><div class="arrows" data-rail="r-ai"></div></div>
+  <div class="rail" id="r-ai" tabindex="0" aria-label="AI stories, scroll sideways">{% for s in d.ai %}{{ card(s) }}{% endfor %}</div>{% endif %}
+</div></section>
+
+{% if d.gadgets %}<section class="wrap">
+  <div class="head"><h2>Gadgets and everyday tech</h2><div class="arrows" data-rail="r-g"></div></div>
+  <div class="rail tall" id="r-g" tabindex="0" aria-label="Gadget stories, scroll sideways">{% for s in d.gadgets %}{{ card(s, sum=false, wide=370) }}{% endfor %}</div>
+</section>{% endif %}
+
+<section class="apps" id="apps"><div class="wrap">
+  <div class="head"><h2>Made by us</h2><p>Our own apps, shown in a new order every day.</p></div>
+  <div class="appgrid">{% for a in apps %}<a class="app" href="{{ a.url }}" rel="noopener"><img src="assets/apps/{{ a.img }}.webp" alt="" loading="lazy"><span class="tag">{{ a.tag }}</span><strong>{{ a.name }}</strong><span class="line">{{ a.line }}</span><span class="go">{{ a.cta }}</span></a>{% endfor %}</div>
+</div></section>
+
+{% if d.security %}<section class="wrap sec">
+  <div class="head"><h2>Stay safe</h2><p>Security news worth knowing about.</p></div>
+  <ol>{% for s in d.security %}<li>{{ card(s, pic=false) }}</li>{% endfor %}</ol>
+</section>{% endif %}
+
+{% if d.space %}<section class="space"><div class="wrap">{% for s in d.space %}{{ card(s, 'h2' if loop.first else 'h3') }}{% endfor %}</div></section>{% endif %}
+
+<section class="wrap cols">{% for key, name in [('cars','Cars'),('gaming','Gaming'),('business','Business'),('enterprise','Work tech')] if d[key] %}
+  <div><h2 class="{{ key }}">{{ name }}</h2>{% for s in d[key] %}{{ card(s, sum=loop.first, pic=loop.first) }}{% endfor %}</div>{% endfor %}
+</section>
+
+{% if editorial %}<section class="wrap desk">
+  <div class="head"><h2>From our desk</h2><p>Longer pieces and how-tos, edited by Prerak Mehta.</p></div>
+  <ul>{% for a in editorial %}<li><a href="{{ a.url }}">{{ a.title }}</a><span>{{ a.category }}</span></li>{% endfor %}</ul>
+</section>{% endif %}
+
+<section class="wrap how" id="how"><h2>How this page is made</h2>
+  <p>This page is put together automatically several times a day from the public news feeds of the publishers named on each story. The headline and link lead to the publisher, who owns the story. The short summaries are written with AI from the publisher's own description. They are not checked one by one by an editor and can contain mistakes, so please read the original.</p>
+  <p>The colourful covers are our own drawings, not news photos. Photographs appear only when the source allows reuse, with the credit on the picture. Are you a publisher and want something changed or removed? <a href="mailto:prerakm76@gmail.com">prerakm76@gmail.com</a>. <a href="legal/copyright.html">Sources and copyright</a>.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p class="brand">The Tech Brief</p>
+  <p>Published by Prerak Mehta, Dublin, Ireland. <a href="mailto:prerakm76@gmail.com">prerakm76@gmail.com</a></p>
+  <p class="links"><a href="about.html">About</a><a href="contact.html">Contact and complaints</a><a href="legal/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="legal/copyright.html">Sources and copyright</a><a href="legal/terms.html">Terms</a><a href="legal/disclaimer.html">Disclaimer</a><a href="broadcast-tech.html">Broadcast tech</a><a href="consumer-tech.html">Consumer tech</a></p>
+  <p class="fine">© {{ year }} The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
+</div></footer>
+<script>
+{
+  const b=document.getElementById('beta'),day=new Date().toDateString();
+  try{if(localStorage.getItem('beta_x')===day)b.hidden=true}catch(e){}
+  document.getElementById('beta-x').onclick=()=>{b.hidden=true;try{localStorage.setItem('beta_x',day)}catch(e){}};
+  for(const a of document.querySelectorAll('.arrows')){const r=document.getElementById(a.dataset.rail);
+    for(const[t,d]of[['Previous',-1],['Next',1]]){const k=document.createElement('button');k.type='button';k.textContent=d<0?'←':'→';k.setAttribute('aria-label',t+' stories');k.onclick=()=>r.scrollBy({left:d*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});a.append(k)}}
+}
+</script>
+</body>
+</html>

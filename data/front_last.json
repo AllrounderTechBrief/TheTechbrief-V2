@@ -1,0 +1,712 @@
+{
+"lead": [
+{
+"section": "ai",
+"title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+"url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+"ts": 1797469740,
+"site": "techcrunch.com",
+"summary": "People using Meta's Muse assistant can now create pictures and clips with it and post them straight to Meta's social apps.",
+"also": [],
+"score": 4.907407407407407,
+"name": "TechCrunch"
+}
+],
+"top": [
+{
+"section": "security",
+"title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+"ts": 1797453480,
+"site": "darkreading.com",
+"summary": "Researchers describe new data-destroying malware linked to a group aligned with Iran, though a clumsy launch suggests limited skill.",
+"also": [],
+"score": 4.405555555555555,
+"name": "Dark Reading"
+},
+{
+"section": "gaming",
+"title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+"url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+"ts": 1797472740,
+"site": "pcgamer.com",
+"summary": "The science-fiction role-playing game arrives on 7 April 2027, and an hour-long demo is already on Steam.",
+"also": [],
+"score": 4.0,
+"name": "PC Gamer"
+},
+{
+"section": "gadgets",
+"title": "The best change tvOS 27.3 brought to your Apple TV 4K",
+"url": "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/",
+"ts": 1797437460,
+"site": "engadget.com",
+"summary": "Apple's latest TV software widens the choice of video podcasts you can watch on the big screen.",
+"also": [],
+"score": 3.911111111111111,
+"name": "Engadget"
+}
+],
+"ai": [
+{
+"section": "ai",
+"title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+"url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+"ts": 1797390900,
+"site": "engadget.com",
+"summary": "Gemini's Computer Use tool on the Mac, which handles repeated chores for you, no longer needs a paid plan.",
+"also": [],
+"score": 2.474074074074074,
+"name": "Engadget"
+},
+{
+"section": "ai",
+"title": "US judge admonishes lawyer who 'almost entirely depended' on real-time AI use in court",
+"url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+"ts": 1796145300,
+"site": "techcrunch.com",
+"summary": "A lawyer was told off by a US judge for leaning on AI to answer questions during a hearing, even after being challenged.",
+"also": [],
+"score": 1,
+"name": "TechCrunch"
+},
+{
+"section": "ai",
+"title": "Meta's Muse Charm is officially on sale",
+"url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+"ts": 1796155860,
+"site": "techcrunch.com",
+"summary": "Meta's new AI wearable has reached shops, at a price that puts it among this year's costlier small gifts.",
+"also": [],
+"score": 1,
+"name": "TechCrunch"
+},
+{
+"section": "ai",
+"title": "You can now use Claude by talking to your Apple Watch",
+"url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+"ts": 1796167500,
+"site": "techcrunch.com",
+"summary": "Anthropic's assistant has its own Apple Watch app, so owners can ask questions by voice from the wrist.",
+"also": [],
+"score": 1,
+"name": "TechCrunch"
+}
+],
+"gadgets": [
+{
+"section": "gadgets",
+"title": "How to turn off Windows 11 Smart App Control",
+"url": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
+"ts": 1797435900,
+"site": "engadget.com",
+"summary": "A Windows 11 safety feature can block harmless apps. This guide explains switching it off, and when you should leave it on.",
+"also": [],
+"score": 3.862962962962963,
+"name": "Engadget"
+},
+{
+"section": "gadgets",
+"title": "Meta rolls out ‘first phase’ of new safety features following its multibillion-dollar legal settlement",
+"url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+"ts": 1797427800,
+"site": "engadget.com",
+"summary": "Teenagers on Meta's apps are getting more say over what the algorithm shows them, plus nudges to take a break.",
+"also": [],
+"score": 3.612962962962963,
+"name": "Engadget"
+},
+{
+"section": "gadgets",
+"title": "Samsung Galaxy phones can transcribe your calls, but where does that data go?",
+"url": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
+"ts": 1797426900,
+"site": "engadget.com",
+"summary": "Depending on your settings, call transcripts on Galaxy phones may pass through Samsung's cloud. The guide shows how to control it.",
+"also": [],
+"score": 3.5851851851851855,
+"name": "Engadget"
+}
+],
+"security": [
+{
+"section": "security",
+"title": "‘Operation Fake Badge’ Targets Israelis for Remote System Takeover",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+"ts": 1797436080,
+"site": "darkreading.com",
+"summary": "Scammers posing as police are tricking people into installing a genuine remote-control tool, which then looks like normal office software.",
+"also": [],
+"score": 3.8685185185185187,
+"name": "Dark Reading"
+},
+{
+"section": "security",
+"title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+"url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+"ts": 1797432360,
+"site": "darkreading.com",
+"summary": "The US standards body has refreshed its privacy guide, as many organisations struggle with the new risks that AI brings.",
+"also": [],
+"score": 3.753703703703704,
+"name": "Dark Reading"
+},
+{
+"section": "security",
+"title": "LG Probe Puts South Korea’s Industrial Cyber Defenses Under Scrutiny",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+"ts": 1797382800,
+"site": "darkreading.com",
+"summary": "Attacks on LG companies in South Korea stopped work at 15 battery plants, and police and government investigators are now involved.",
+"also": [],
+"score": 2.224074074074074,
+"name": "Dark Reading"
+},
+{
+"section": "security",
+"title": "Kryptos Logic’s Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+"url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+"ts": 1797373620,
+"site": "darkreading.com",
+"summary": "New research reports links between a company known for helping to curb WannaCry and the commercial spyware trade.",
+"also": [],
+"score": 1.9407407407407407,
+"name": "Dark Reading"
+}
+],
+"space": [
+{
+"section": "space",
+"title": "NASA probe reveals a heliosphere structure we've never seen before",
+"url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
+"ts": 1797396180,
+"site": "engadget.com",
+"summary": "Half a year into its work, NASA's IMAP spacecraft has spotted something new in the bubble around our solar system.",
+"also": [],
+"score": 1.6370370370370373,
+"name": "Engadget"
+},
+{
+"section": "space",
+"title": "Cyclones Spinning in Opposite Directions",
+"url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+"ts": 1797275340,
+"site": "nasa.gov",
+"summary": "A satellite caught two tropical cyclones on either side of the equator in the Indian Ocean, turning in opposite directions.",
+"also": [],
+"score": 0,
+"name": "NASA"
+}
+],
+"cars": [
+{
+"section": "cars",
+"title": "GM and Hyundai End EV Partnership Before It Bears Fruit",
+"url": "https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/",
+"ts": 1797452640,
+"site": "electrek.co",
+"summary": "The two carmakers have reportedly dropped their electric-car alliance after two years, before either side saw results.",
+"also": [],
+"score": 3.3796296296296298,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "Kia's new EV9 Eclipse adds stealthy styling and premium upgrades",
+"url": "https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/",
+"ts": 1797448140,
+"site": "electrek.co",
+"summary": "Kia has a darker, better-equipped EV9 for the UK. Whether it will reach the United States is not clear.",
+"also": [],
+"score": 3.240740740740741,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "BMW can't build the new iX3 fast enough after a record start",
+"url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
+"ts": 1797442140,
+"site": "electrek.co",
+"summary": "BMW reached 100,000 electric iX3 cars in less than a year, its quickest start ever for a new model.",
+"also": [],
+"score": 3.0555555555555554,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "Tesla finally has the guts to seek a California driverless testing permit",
+"url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+"ts": 1797436740,
+"site": "electrek.co",
+"summary": "California is reviewing Tesla's request to test cars with nobody at the wheel, which would oblige it to report crashes and failures.",
+"also": [],
+"score": 2.888888888888889,
+"name": "Electrek"
+}
+],
+"gaming": [
+{
+"section": "gaming",
+"title": "Activision's new Halo studio brings back an old Halo veteran to help ‘shape the next Halo game’",
+"url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+"ts": 1797459840,
+"site": "pcgamer.com",
+"summary": "A former Bungie story lead has joined the team making the next Halo, in charge of narrative design.",
+"also": [],
+"score": 3.601851851851852,
+"name": "PC Gamer"
+},
+{
+"section": "gaming",
+"title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character",
+"url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+"ts": 1797455100,
+"site": "pcgamer.com",
+"summary": "The first player to reach the top level gave the character up, and everyone in the game received a skill point in return.",
+"also": [],
+"score": 3.4555555555555557,
+"name": "PC Gamer"
+},
+{
+"section": "gaming",
+"title": "Marathon is getting a free ‘Starter Edition’ in early 2027",
+"url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+"ts": 1797452700,
+"site": "pcgamer.com",
+"summary": "Bungie will let newcomers try Marathon for nothing from March 2027 and play together with friends who own it.",
+"also": [],
+"score": 3.3814814814814813,
+"name": "PC Gamer"
+}
+],
+"business": [
+{
+"section": "business",
+"title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+"url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+"ts": 1796770440,
+"site": "techcrunch.com",
+"summary": "Mecka supplies the data that AI labs need to teach robots, and it has raised money again after two months.",
+"also": [],
+"score": 0,
+"name": "TechCrunch"
+},
+{
+"section": "business",
+"title": "Former product chief at X launches trust infrastructure startup called Foil",
+"url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+"ts": 1796855160,
+"site": "techcrunch.com",
+"summary": "Foil wants to help companies separate useful bots from harmful ones as AI agents spread online.",
+"also": [],
+"score": 0,
+"name": "TechCrunch"
+}
+],
+"enterprise": [],
+"stream": [
+{
+"section": "gaming",
+"title": "Activision's new Halo studio brings back an old Halo veteran to help ‘shape the next Halo game’",
+"url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+"ts": 1797459840,
+"site": "pcgamer.com",
+"summary": "A former Bungie story lead has joined the team making the next Halo, in charge of narrative design.",
+"also": [],
+"score": 3.601851851851852,
+"name": "PC Gamer"
+},
+{
+"section": "gaming",
+"title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character",
+"url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+"ts": 1797455100,
+"site": "pcgamer.com",
+"summary": "The first player to reach the top level gave the character up, and everyone in the game received a skill point in return.",
+"also": [],
+"score": 3.4555555555555557,
+"name": "PC Gamer"
+},
+{
+"section": "gaming",
+"title": "Marathon is getting a free ‘Starter Edition’ in early 2027",
+"url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+"ts": 1797452700,
+"site": "pcgamer.com",
+"summary": "Bungie will let newcomers try Marathon for nothing from March 2027 and play together with friends who own it.",
+"also": [],
+"score": 3.3814814814814813,
+"name": "PC Gamer"
+},
+{
+"section": "cars",
+"title": "GM and Hyundai End EV Partnership Before It Bears Fruit",
+"url": "https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/",
+"ts": 1797452640,
+"site": "electrek.co",
+"summary": "The two carmakers have reportedly dropped their electric-car alliance after two years, before either side saw results.",
+"also": [],
+"score": 3.3796296296296298,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "Kia's new EV9 Eclipse adds stealthy styling and premium upgrades",
+"url": "https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/",
+"ts": 1797448140,
+"site": "electrek.co",
+"summary": "Kia has a darker, better-equipped EV9 for the UK. Whether it will reach the United States is not clear.",
+"also": [],
+"score": 3.240740740740741,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "BMW can't build the new iX3 fast enough after a record start",
+"url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
+"ts": 1797442140,
+"site": "electrek.co",
+"summary": "BMW reached 100,000 electric iX3 cars in less than a year, its quickest start ever for a new model.",
+"also": [],
+"score": 3.0555555555555554,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "Tesla finally has the guts to seek a California driverless testing permit",
+"url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+"ts": 1797436740,
+"site": "electrek.co",
+"summary": "California is reviewing Tesla's request to test cars with nobody at the wheel, which would oblige it to report crashes and failures.",
+"also": [],
+"score": 2.888888888888889,
+"name": "Electrek"
+}
+],
+"by_section": {
+"ai": [
+{
+"section": "ai",
+"title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+"url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+"ts": 1797469740,
+"site": "techcrunch.com",
+"summary": "People using Meta's Muse assistant can now create pictures and clips with it and post them straight to Meta's social apps.",
+"also": [],
+"score": 4.907407407407407,
+"name": "TechCrunch"
+},
+{
+"section": "ai",
+"title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+"url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+"ts": 1797390900,
+"site": "engadget.com",
+"summary": "Gemini's Computer Use tool on the Mac, which handles repeated chores for you, no longer needs a paid plan.",
+"also": [],
+"score": 2.474074074074074,
+"name": "Engadget"
+},
+{
+"section": "ai",
+"title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+"url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+"ts": 1796759100,
+"site": "techcrunch.com",
+"summary": "New limits stop people from using Claude to look for ways to break encryption that many services rely on.",
+"also": [],
+"score": 1,
+"name": "TechCrunch"
+},
+{
+"section": "ai",
+"title": "You can now use Claude by talking to your Apple Watch",
+"url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+"ts": 1796167500,
+"site": "techcrunch.com",
+"summary": "Anthropic's assistant has its own Apple Watch app, so owners can ask questions by voice from the wrist.",
+"also": [],
+"score": 1,
+"name": "TechCrunch"
+},
+{
+"section": "ai",
+"title": "Meta's Muse Charm is officially on sale",
+"url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+"ts": 1796155860,
+"site": "techcrunch.com",
+"summary": "Meta's new AI wearable has reached shops, at a price that puts it among this year's costlier small gifts.",
+"also": [],
+"score": 1,
+"name": "TechCrunch"
+},
+{
+"section": "ai",
+"title": "US judge admonishes lawyer who 'almost entirely depended' on real-time AI use in court",
+"url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+"ts": 1796145300,
+"site": "techcrunch.com",
+"summary": "A lawyer was told off by a US judge for leaning on AI to answer questions during a hearing, even after being challenged.",
+"also": [],
+"score": 1,
+"name": "TechCrunch"
+}
+],
+"security": [
+{
+"section": "security",
+"title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+"ts": 1797453480,
+"site": "darkreading.com",
+"summary": "Researchers describe new data-destroying malware linked to a group aligned with Iran, though a clumsy launch suggests limited skill.",
+"also": [],
+"score": 4.405555555555555,
+"name": "Dark Reading"
+},
+{
+"section": "security",
+"title": "‘Operation Fake Badge’ Targets Israelis for Remote System Takeover",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+"ts": 1797436080,
+"site": "darkreading.com",
+"summary": "Scammers posing as police are tricking people into installing a genuine remote-control tool, which then looks like normal office software.",
+"also": [],
+"score": 3.8685185185185187,
+"name": "Dark Reading"
+},
+{
+"section": "security",
+"title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+"url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+"ts": 1797432360,
+"site": "darkreading.com",
+"summary": "The US standards body has refreshed its privacy guide, as many organisations struggle with the new risks that AI brings.",
+"also": [],
+"score": 3.753703703703704,
+"name": "Dark Reading"
+},
+{
+"section": "security",
+"title": "LG Probe Puts South Korea’s Industrial Cyber Defenses Under Scrutiny",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+"ts": 1797382800,
+"site": "darkreading.com",
+"summary": "Attacks on LG companies in South Korea stopped work at 15 battery plants, and police and government investigators are now involved.",
+"also": [],
+"score": 2.224074074074074,
+"name": "Dark Reading"
+},
+{
+"section": "security",
+"title": "Kryptos Logic’s Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+"url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+"ts": 1797373620,
+"site": "darkreading.com",
+"summary": "New research reports links between a company known for helping to curb WannaCry and the commercial spyware trade.",
+"also": [],
+"score": 1.9407407407407407,
+"name": "Dark Reading"
+}
+],
+"gadgets": [
+{
+"section": "gadgets",
+"title": "The best change tvOS 27.3 brought to your Apple TV 4K",
+"url": "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/",
+"ts": 1797437460,
+"site": "engadget.com",
+"summary": "Apple's latest TV software widens the choice of video podcasts you can watch on the big screen.",
+"also": [],
+"score": 3.911111111111111,
+"name": "Engadget"
+},
+{
+"section": "gadgets",
+"title": "How to turn off Windows 11 Smart App Control",
+"url": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
+"ts": 1797435900,
+"site": "engadget.com",
+"summary": "A Windows 11 safety feature can block harmless apps. This guide explains switching it off, and when you should leave it on.",
+"also": [],
+"score": 3.862962962962963,
+"name": "Engadget"
+},
+{
+"section": "gadgets",
+"title": "Meta rolls out ‘first phase’ of new safety features following its multibillion-dollar legal settlement",
+"url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+"ts": 1797427800,
+"site": "engadget.com",
+"summary": "Teenagers on Meta's apps are getting more say over what the algorithm shows them, plus nudges to take a break.",
+"also": [],
+"score": 3.612962962962963,
+"name": "Engadget"
+},
+{
+"section": "gadgets",
+"title": "Samsung Galaxy phones can transcribe your calls, but where does that data go?",
+"url": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
+"ts": 1797426900,
+"site": "engadget.com",
+"summary": "Depending on your settings, call transcripts on Galaxy phones may pass through Samsung's cloud. The guide shows how to control it.",
+"also": [],
+"score": 3.5851851851851855,
+"name": "Engadget"
+},
+{
+"section": "gadgets",
+"title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+"url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
+"ts": 1797382800,
+"site": "engadget.com",
+"summary": "Most solid-state drives slow down partway through a very large copy. Here is the reason, and what helps.",
+"also": [],
+"score": 2.224074074074074,
+"name": "Engadget"
+}
+],
+"gaming": [
+{
+"section": "gaming",
+"title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+"url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+"ts": 1797472740,
+"site": "pcgamer.com",
+"summary": "The science-fiction role-playing game arrives on 7 April 2027, and an hour-long demo is already on Steam.",
+"also": [],
+"score": 4.0,
+"name": "PC Gamer"
+},
+{
+"section": "gaming",
+"title": "Activision's new Halo studio brings back an old Halo veteran to help ‘shape the next Halo game’",
+"url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+"ts": 1797459840,
+"site": "pcgamer.com",
+"summary": "A former Bungie story lead has joined the team making the next Halo, in charge of narrative design.",
+"also": [],
+"score": 3.601851851851852,
+"name": "PC Gamer"
+},
+{
+"section": "gaming",
+"title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character",
+"url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+"ts": 1797455100,
+"site": "pcgamer.com",
+"summary": "The first player to reach the top level gave the character up, and everyone in the game received a skill point in return.",
+"also": [],
+"score": 3.4555555555555557,
+"name": "PC Gamer"
+},
+{
+"section": "gaming",
+"title": "Marathon is getting a free ‘Starter Edition’ in early 2027",
+"url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+"ts": 1797452700,
+"site": "pcgamer.com",
+"summary": "Bungie will let newcomers try Marathon for nothing from March 2027 and play together with friends who own it.",
+"also": [],
+"score": 3.3814814814814813,
+"name": "PC Gamer"
+}
+],
+"cars": [
+{
+"section": "cars",
+"title": "GM and Hyundai End EV Partnership Before It Bears Fruit",
+"url": "https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/",
+"ts": 1797452640,
+"site": "electrek.co",
+"summary": "The two carmakers have reportedly dropped their electric-car alliance after two years, before either side saw results.",
+"also": [],
+"score": 3.3796296296296298,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "Kia's new EV9 Eclipse adds stealthy styling and premium upgrades",
+"url": "https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/",
+"ts": 1797448140,
+"site": "electrek.co",
+"summary": "Kia has a darker, better-equipped EV9 for the UK. Whether it will reach the United States is not clear.",
+"also": [],
+"score": 3.240740740740741,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "BMW can't build the new iX3 fast enough after a record start",
+"url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
+"ts": 1797442140,
+"site": "electrek.co",
+"summary": "BMW reached 100,000 electric iX3 cars in less than a year, its quickest start ever for a new model.",
+"also": [],
+"score": 3.0555555555555554,
+"name": "Electrek"
+},
+{
+"section": "cars",
+"title": "Tesla finally has the guts to seek a California driverless testing permit",
+"url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+"ts": 1797436740,
+"site": "electrek.co",
+"summary": "California is reviewing Tesla's request to test cars with nobody at the wheel, which would oblige it to report crashes and failures.",
+"also": [],
+"score": 2.888888888888889,
+"name": "Electrek"
+}
+],
+"business": [
+{
+"section": "business",
+"title": "Former product chief at X launches trust infrastructure startup called Foil",
+"url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+"ts": 1796855160,
+"site": "techcrunch.com",
+"summary": "Foil wants to help companies separate useful bots from harmful ones as AI agents spread online.",
+"also": [],
+"score": 0,
+"name": "TechCrunch"
+},
+{
+"section": "business",
+"title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+"url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+"ts": 1796770440,
+"site": "techcrunch.com",
+"summary": "Mecka supplies the data that AI labs need to teach robots, and it has raised money again after two months.",
+"also": [],
+"score": 0,
+"name": "TechCrunch"
+}
+],
+"enterprise": [],
+"broadcast": [],
+"space": [
+{
+"section": "space",
+"title": "NASA probe reveals a heliosphere structure we've never seen before",
+"url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
+"ts": 1797396180,
+"site": "engadget.com",
+"summary": "Half a year into its work, NASA's IMAP spacecraft has spotted something new in the bubble around our solar system.",
+"also": [],
+"score": 1.6370370370370373,
+"name": "Engadget"
+},
+{
+"section": "space",
+"title": "Cyclones Spinning in Opposite Directions",
+"url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+"ts": 1797275340,
+"site": "nasa.gov",
+"summary": "A satellite caught two tropical cyclones on either side of the equator in the Indian Ocean, turning in opposite directions.",
+"also": [],
+"score": 0,
+"name": "NASA"
+}
+]
+}
+}

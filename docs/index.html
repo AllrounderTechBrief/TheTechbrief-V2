@@ -1,606 +1,106 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <!-- Google Consent Mode v2 (GDPR) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied', 'ad_storage': 'denied',
-      'ad_user_data': 'denied', 'ad_personalization': 'denied',
-      'wait_for_update': 500
-    });
-  </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
-  <script>gtag('js', new Date()); gtag('config', 'G-YCJEGDPW7G');</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <title>The Tech Brief — AI, Broadcast Tech, Enterprise IT, Cybersecurity & Mobile News</title>
-  <meta name="description" content="Original technology analysis and coverage across AI, enterprise tech, cybersecurity, broadcast technology and mobile. Written by The Tech Brief editorial team and updated daily.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://www.thetechbrief.net/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="The Tech Brief">
-  <meta property="og:title" content="The Tech Brief — AI, Broadcast Tech, Enterprise IT, Cybersecurity & Mobile News">
-  <meta property="og:description" content="Original technology analysis and coverage across AI, enterprise tech, cybersecurity, broadcast technology and mobile. Written by The Tech Brief editorial team and updated daily.">
-  <meta property="og:url" content="https://www.thetechbrief.net/">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Tech Brief — AI, Broadcast Tech, Enterprise IT, Cybersecurity & Mobile News">
-  <meta name="twitter:description" content="Original technology analysis and coverage across AI, enterprise tech, cybersecurity, broadcast technology and mobile. Written by The Tech Brief editorial team and updated daily.">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "The Tech Brief",
-    "url": "https://www.thetechbrief.net/",
-    "description": "Original technology analysis and coverage across AI, enterprise tech, cybersecurity, broadcast technology and mobile. Written by The Tech Brief editorial team and updated daily.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "The Tech Brief",
-      "email": "prerakm76@gmail.com"
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.thetechbrief.net/?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
-  }
-  </script>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css">
+<meta charset="utf-8">
+<title>The Tech Brief: today's tech and AI news, made short</title>
+<meta name="claude:search" content="Daily technology magazine front page. Visitors scan short AI and tech news briefs that link to the original publishers, get daily tips for using AI, and see the publisher's own apps. White page with bold flat colour blocks and drawn cover art, horizontal card rails and big headlines; a news magazine homepage.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Today's AI and technology news in short briefs, each with a link to the original publisher. Plus one useful thing to try with AI every day.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.thetechbrief.net/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Tech Brief">
+<meta property="og:title" content="The Tech Brief: today's tech and AI news, made short">
+<meta property="og:description" content="Short briefs with links to the original publishers, and one useful thing to try with AI every day.">
+<meta property="og:url" content="https://www.thetechbrief.net/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Person","name":"Prerak Mehta"}}</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/front.css">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <script src="/assets/consent.js" defer></script>
 </head>
 <body>
-<a href="#main" class="skip-link">Skip to content</a>
 
-<!-- ===== TICKER ===== -->
 
-<!-- ===== HEADER ===== -->
-<header class="site-header" role="banner">
-  <a href="index.html" class="header-brand" aria-label="The Tech Brief home">
-    <div class="brand-icon">TB</div>
-    <div>
-      <span class="brand-name">The Tech Brief</span>
-      <span class="brand-tagline">Technology Intelligence</span>
-    </div>
-  </a>
-  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
-    <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect y="4" width="22" height="2" rx="1" fill="currentColor"/><rect y="10" width="22" height="2" rx="1" fill="currentColor"/><rect y="16" width="22" height="2" rx="1" fill="currentColor"/></svg>
-  </button>
-  <nav class="site-nav" id="siteNav" role="navigation" aria-label="Main navigation">
-    <a href="ai-news.html">AI</a>
-    <a href="cybersecurity-updates.html">Cybersecurity</a>
-    <a href="enterprise-tech.html">Enterprise</a>
-    <a href="mobile-gadgets.html">Mobile</a>
-    <a href="evs-automotive.html">EVs</a>
-    <a href="gaming.html">Gaming</a>
-    <a href="startups-business.html">Startups</a>
-    <a href="how-to.html">How-To</a>
-    <a data-vista-promo="nav" data-dest="https://vistaimagestudio.thestreamic.in/" href="https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=owned_media&amp;utm_campaign=vista_launch&amp;utm_content=nav&amp;utm_term=A" rel="noopener">Our Tools ↗</a>
-    <a href="about.html" class="nav-cta">About</a>
-  </nav>
+
+<a class="skip" href="#main">Skip to the news</a>
+
+
+<aside class="beta" id="beta" aria-label="Beta testers wanted for Vault Studio, our own app"><div class="wrap">
+  <img src="assets/apps/vault-studio-phone.webp" width="540" height="960" alt="">
+  <p><b>Beta testers wanted: Vault Studio</b><span>Plug in your phone and this Windows app turns your trip videos into a rough cut. Free while in beta. <i>Our own app.</i></span></p>
+  <a class="go" href="https://vaultstudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=front#early" rel="noopener">Join the beta</a>
+  <button type="button" id="beta-x" aria-label="Hide this message">×</button>
+</div></aside>
+
+<header class="mast"><div class="wrap">
+  <a class="brand" href="./">The Tech Brief</a>
+  <p>Thursday 17 December 2026<br><span>Updated 08:27 UTC from 6 publishers</span></p>
+</div>
+<nav class="wrap" aria-label="Sections"><a href="ai-news.html" class="dot ai">AI</a><a href="mobile-gadgets.html" class="dot gadgets">Gadgets</a><a href="cybersecurity-updates.html" class="dot security">Security</a><a href="evs-automotive.html" class="dot cars">Cars</a><a href="gaming.html" class="dot gaming">Gaming</a><a href="startups-business.html" class="dot business">Business</a><a href="enterprise-tech.html" class="dot enterprise">Work tech</a><a href="how-to.html">How-to</a><a href="#apps">Our apps</a><a href="about.html">About</a></nav>
 </header>
 
-<!-- ===== HERO ===== -->
-<section class="hero" aria-label="Site introduction">
-  <div class="hero-inner hero-split">
-  <div class="hero-main">
-    <div class="hero-eyebrow">Technology Intelligence Platform</div>
-    <h1>The <em>Briefing</em> Every Technology Professional Needs</h1>
-    <p class="hero-sub">Original analysis and expert commentary across AI, cybersecurity, enterprise tech, mobile, EVs, and more. Fact-checked and approved by a human editor — no noise, just signal.</p>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <strong>9</strong>
-        <span>Categories</span>
-      </div>
-      <div class="hero-stat">
-        <strong>Daily</strong>
-        <span>Updates</span>
-      </div>
-      <div class="hero-stat">
-        <strong>Original</strong>
-        <span>Analysis</span>
-      </div>
-      <div class="hero-stat">
-        <strong>Free</strong>
-        <span>Always</span>
-      </div>
-    </div>
-    <div class="hero-actions">
-      <a href="ai-news.html" class="btn btn-primary">Explore AI Coverage</a>
-      <a href="about.html#editorial-process" class="btn btn-outline">Our Editorial Process</a>
-      <a data-vista-promo="hero_cta" data-dest="https://vistaimagestudio.thestreamic.in/" href="https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=owned_media&amp;utm_campaign=vista_launch&amp;utm_content=hero_cta&amp;utm_term=A" rel="noopener" style="align-self:center;font-size:14px;opacity:.8;color:inherit;text-decoration:underline;">🔥 Free AI Photo Editor ↗</a>
-    </div>
-  </div>
-  </div>
+<main id="main">
+<section class="wrap first">
+  <div class="lead"><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ff5b2e"/><path d="M-200 400 L60 0 h46 L-154 400z" fill="#ffd23f"/><path d="M-90 400 L170 0 h46 L-44 400z" fill="#ffd23f"/><path d="M20 400 L280 0 h46 L66 400z" fill="#17110f"/><path d="M130 400 L390 0 h46 L176 400z" fill="#ffd23f"/><path d="M240 400 L500 0 h46 L286 400z" fill="#ffd23f"/><path d="M350 400 L610 0 h46 L396 400z" fill="#17110f"/><path d="M460 400 L720 0 h46 L506 400z" fill="#ffd23f"/><path d="M570 400 L830 0 h46 L616 400z" fill="#ffd23f"/><rect y="206" width="640" height="209" fill="#ff5b2e"/><text x="26" y="356" font-size="190" fill="#fff">Meta</text></svg></div><div class="txt"><p class="meta"><b class="dot ai">AI</b> TechCrunch <time datetime="2026-12-17T01:09Z">7 h ago</time></p><h1><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" rel="noopener">Meta&#39;s Muse can now make images and videos, so brace for holiday AI slop</a></h1><p class="sum">People using Meta&#39;s Muse assistant can now create pictures and clips with it and post them straight to Meta&#39;s social apps.</p><p class="src">Read it at TechCrunch</p></div></article></div>
+  <div class="stream"><h2>Just in</h2><ol><li><time datetime="2026-12-16T22:24Z">10 h ago</time><a href="https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/" rel="noopener">Activision&#39;s new Halo studio brings back an old Halo veteran to help ‘shape the next Halo game’</a><span>PC Gamer</span></li><li><time datetime="2026-12-16T21:05Z">11 h ago</time><a href="https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/" rel="noopener">After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character</a><span>PC Gamer</span></li><li><time datetime="2026-12-16T20:25Z">12 h ago</time><a href="https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/" rel="noopener">Marathon is getting a free ‘Starter Edition’ in early 2027</a><span>PC Gamer</span></li><li><time datetime="2026-12-16T20:24Z">12 h ago</time><a href="https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/" rel="noopener">GM and Hyundai End EV Partnership Before It Bears Fruit</a><span>Electrek</span></li><li><time datetime="2026-12-16T19:09Z">13 h ago</time><a href="https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/" rel="noopener">Kia&#39;s new EV9 Eclipse adds stealthy styling and premium upgrades</a><span>Electrek</span></li><li><time datetime="2026-12-16T17:29Z">14 h ago</time><a href="https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/" rel="noopener">BMW can&#39;t build the new iX3 fast enough after a record start</a><span>Electrek</span></li><li><time datetime="2026-12-16T15:59Z">16 h ago</time><a href="https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/" rel="noopener">Tesla finally has the guts to seek a California driverless testing permit</a><span>Electrek</span></li></ol></div>
+</section>
+<section class="wrap three" aria-label="More top stories"><article class="card"><div class="pic"><svg class="art" viewBox="0 0 440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#15171d"/><path d="M0 88 L0 -40 A128 128 0 0 1 128 88z" fill="#ffe14a"/><path d="M128 216 L0 216 A128 128 0 0 1 128 88z" fill="#4a4f5e"/><path d="M128 216 L128 344 A128 128 0 0 1 0 216z" fill="#ffe14a"/><path d="M0 344 L128 344 A128 128 0 0 1 0 472z" fill="#ffe14a"/><path d="M256 88 L128 88 A128 128 0 0 1 256 -40z" fill="#4a4f5e"/><path d="M256 88 L256 216 A128 128 0 0 1 128 88z" fill="#ffe14a"/><path d="M128 216 L256 216 A128 128 0 0 1 128 344z" fill="#ffe14a"/><path d="M128 472 L128 344 A128 128 0 0 1 256 472z" fill="#4a4f5e"/><path d="M384 -40 L384 88 A128 128 0 0 1 256 -40z" fill="#ffe14a"/><path d="M256 88 L384 88 A128 128 0 0 1 256 216z" fill="#ffe14a"/><path d="M256 344 L256 216 A128 128 0 0 1 384 344z" fill="#4a4f5e"/><path d="M384 472 L256 472 A128 128 0 0 1 384 344z" fill="#ffe14a"/><path d="M384 -40 L512 -40 A128 128 0 0 1 384 88z" fill="#ffe14a"/><path d="M384 216 L384 88 A128 128 0 0 1 512 216z" fill="#4a4f5e"/><path d="M512 344 L384 344 A128 128 0 0 1 512 216z" fill="#ffe14a"/><path d="M512 344 L512 472 A128 128 0 0 1 384 344z" fill="#ffe14a"/><path d="M512 88 L512 -40 A128 128 0 0 1 640 88z" fill="#4a4f5e"/><path d="M640 216 L512 216 A128 128 0 0 1 640 88z" fill="#ffe14a"/><path d="M640 216 L640 344 A128 128 0 0 1 512 216z" fill="#ffe14a"/><path d="M512 344 L640 344 A128 128 0 0 1 512 472z" fill="#4a4f5e"/><rect y="337" width="640" height="68" fill="#15171d"/><text x="26" y="386" font-size="62" fill="#fff">RandReaper</text></svg></div><div class="txt"><p class="meta"><b class="dot security">Security</b> Dark Reading <time datetime="2026-12-16T20:38Z">11 h ago</time></p><h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem" rel="noopener">RandReaper UEFI Wiper Targets Israeli Security Ecosystem</a></h3><p class="sum">Researchers describe new data-destroying malware linked to a group aligned with Iran, though a clumsy launch suggests limited skill.</p><p class="src">Read it at Dark Reading</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ff4fa0"/><rect x="30" y="291" width="52" height="420" rx="26" fill="#ffd1e5"/><rect x="108" y="244" width="52" height="420" rx="26" fill="#45042a"/><rect x="186" y="197" width="52" height="420" rx="26" fill="#ffd1e5"/><rect x="264" y="150" width="52" height="420" rx="26" fill="#45042a"/><rect x="342" y="103" width="52" height="420" rx="26" fill="#ffd1e5"/><rect x="420" y="326" width="52" height="420" rx="26" fill="#45042a"/><rect x="498" y="279" width="52" height="420" rx="26" fill="#ffd1e5"/><rect x="576" y="232" width="52" height="420" rx="26" fill="#45042a"/><rect y="294" width="640" height="114" fill="#ff4fa0"/><text x="26" y="376" font-size="104" fill="#fff">Exodus</text></svg></div><div class="txt"><p class="meta"><b class="dot gaming">Gaming</b> PC Gamer <time datetime="2026-12-17T01:59Z">6 h ago</time></p><h3><a href="https://www.pcgamer.com/games/rpg/exodus-guide/" rel="noopener">Everything we know about Exodus, the space RPG from former Mass Effect devs</a></h3><p class="sum">The science-fiction role-playing game arrives on 7 April 2027, and an hour-long demo is already on Steam.</p><p class="src">Read it at PC Gamer</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#1d5cff"/><circle cx="40" cy="36" r="26" fill="#06163f"/><circle cx="40" cy="98" r="18" fill="#9fd0ff"/><circle cx="40" cy="160" r="11" fill="#9fd0ff"/><circle cx="40" cy="222" r="4" fill="#9fd0ff"/><circle cx="40" cy="284" r="22" fill="#06163f"/><circle cx="40" cy="346" r="15" fill="#9fd0ff"/><circle cx="102" cy="36" r="11" fill="#9fd0ff"/><circle cx="102" cy="98" r="4" fill="#9fd0ff"/><circle cx="102" cy="160" r="22" fill="#9fd0ff"/><circle cx="102" cy="222" r="15" fill="#06163f"/><circle cx="102" cy="284" r="8" fill="#9fd0ff"/><circle cx="102" cy="346" r="26" fill="#9fd0ff"/><circle cx="164" cy="36" r="22" fill="#9fd0ff"/><circle cx="164" cy="98" r="15" fill="#9fd0ff"/><circle cx="164" cy="160" r="8" fill="#06163f"/><circle cx="164" cy="222" r="26" fill="#9fd0ff"/><circle cx="164" cy="284" r="18" fill="#9fd0ff"/><circle cx="164" cy="346" r="11" fill="#9fd0ff"/><circle cx="226" cy="36" r="8" fill="#9fd0ff"/><circle cx="226" cy="98" r="26" fill="#06163f"/><circle cx="226" cy="160" r="18" fill="#9fd0ff"/><circle cx="226" cy="222" r="11" fill="#9fd0ff"/><circle cx="226" cy="284" r="4" fill="#9fd0ff"/><circle cx="226" cy="346" r="22" fill="#06163f"/><circle cx="288" cy="36" r="18" fill="#06163f"/><circle cx="288" cy="98" r="11" fill="#9fd0ff"/><circle cx="288" cy="160" r="4" fill="#9fd0ff"/><circle cx="288" cy="222" r="22" fill="#9fd0ff"/><circle cx="288" cy="284" r="15" fill="#06163f"/><circle cx="288" cy="346" r="8" fill="#9fd0ff"/><circle cx="350" cy="36" r="4" fill="#9fd0ff"/><circle cx="350" cy="98" r="22" fill="#9fd0ff"/><circle cx="350" cy="160" r="15" fill="#9fd0ff"/><circle cx="350" cy="222" r="8" fill="#06163f"/><circle cx="350" cy="284" r="26" fill="#9fd0ff"/><circle cx="350" cy="346" r="18" fill="#9fd0ff"/><circle cx="412" cy="36" r="15" fill="#9fd0ff"/><circle cx="412" cy="98" r="8" fill="#9fd0ff"/><circle cx="412" cy="160" r="26" fill="#06163f"/><circle cx="412" cy="222" r="18" fill="#9fd0ff"/><circle cx="412" cy="284" r="11" fill="#9fd0ff"/><circle cx="412" cy="346" r="4" fill="#9fd0ff"/><circle cx="474" cy="36" r="26" fill="#9fd0ff"/><circle cx="474" cy="98" r="18" fill="#06163f"/><circle cx="474" cy="160" r="11" fill="#9fd0ff"/><circle cx="474" cy="222" r="4" fill="#9fd0ff"/><circle cx="474" cy="284" r="22" fill="#9fd0ff"/><circle cx="474" cy="346" r="15" fill="#06163f"/><circle cx="536" cy="36" r="11" fill="#06163f"/><circle cx="536" cy="98" r="4" fill="#9fd0ff"/><circle cx="536" cy="160" r="22" fill="#9fd0ff"/><circle cx="536" cy="222" r="15" fill="#9fd0ff"/><circle cx="536" cy="284" r="8" fill="#06163f"/><circle cx="536" cy="346" r="26" fill="#9fd0ff"/><circle cx="598" cy="36" r="22" fill="#9fd0ff"/><circle cx="598" cy="98" r="15" fill="#9fd0ff"/><circle cx="598" cy="160" r="8" fill="#9fd0ff"/><circle cx="598" cy="222" r="26" fill="#06163f"/><circle cx="598" cy="284" r="18" fill="#9fd0ff"/><circle cx="598" cy="346" r="11" fill="#9fd0ff"/><rect y="274" width="640" height="136" fill="#1d5cff"/><text x="26" y="371" font-size="124" fill="#fff">Apple</text></svg></div><div class="txt"><p class="meta"><b class="dot gadgets">Gadgets</b> Engadget <time datetime="2026-12-16T16:11Z">16 h ago</time></p><h3><a href="https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/" rel="noopener">The best change tvOS 27.3 brought to your Apple TV 4K</a></h3><p class="sum">Apple&#39;s latest TV software widens the choice of video podcasts you can watch on the big screen.</p><p class="src">Read it at Engadget</p></div></article></section>
+
+<section class="aiband"><div class="wrap">
+  <div class="head"><h2>AI you can use today</h2><p>Three small ideas, new every day.</p></div>
+  <div class="tips"><div class="tip"><h3>Get a second opinion on your writing</h3><p>Ask “What would confuse a busy reader here?” instead of “Make it better”. You keep your own voice.</p></div><div class="tip"><h3>Name the plant on your balcony</h3><p>Take a clear photo of the leaf and ask what it is and how much water it needs. Never eat a plant because an app says it is safe.</p></div><div class="tip"><h3>Make a packing list that fits</h3><p>Give the destination, dates and plans. Ask for a list for hand luggage only.</p></div></div>
+  <div class="head"><h2>What happened in AI</h2><div class="arrows" data-rail="r-ai"></div></div>
+  <div class="rail" id="r-ai" tabindex="0" aria-label="AI stories, scroll sideways"><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ff5b2e"/><path d="M-200 400 L60 0 h46 L-154 400z" fill="#ffd23f"/><path d="M-90 400 L170 0 h46 L-44 400z" fill="#ffd23f"/><path d="M20 400 L280 0 h46 L66 400z" fill="#17110f"/><path d="M130 400 L390 0 h46 L176 400z" fill="#ffd23f"/><path d="M240 400 L500 0 h46 L286 400z" fill="#ffd23f"/><path d="M350 400 L610 0 h46 L396 400z" fill="#17110f"/><path d="M460 400 L720 0 h46 L506 400z" fill="#ffd23f"/><path d="M570 400 L830 0 h46 L616 400z" fill="#ffd23f"/><rect y="231" width="640" height="183" fill="#ff5b2e"/><text x="26" y="362" font-size="166" fill="#fff">Gemini</text></svg></div><div class="txt"><p class="meta"><b class="dot ai">AI</b> Engadget <time datetime="2026-12-16T03:15Z">Yesterday</time></p><h3><a href="https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/" rel="noopener">Google makes Gemini&#39;s ability to do &#39;repetitive tasks&#39; on Mac available to free users</a></h3><p class="sum">Gemini&#39;s Computer Use tool on the Mac, which handles repeated chores for you, no longer needs a paid plan.</p><p class="src">Read it at Engadget</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ff5b2e"/><rect x="30" y="298" width="52" height="420" rx="26" fill="#ffd23f"/><rect x="108" y="251" width="52" height="420" rx="26" fill="#17110f"/><rect x="186" y="204" width="52" height="420" rx="26" fill="#ffd23f"/><rect x="264" y="157" width="52" height="420" rx="26" fill="#17110f"/><rect x="342" y="110" width="52" height="420" rx="26" fill="#ffd23f"/><rect x="420" y="63" width="52" height="420" rx="26" fill="#17110f"/><rect x="498" y="286" width="52" height="420" rx="26" fill="#ffd23f"/><rect x="576" y="239" width="52" height="420" rx="26" fill="#17110f"/></svg></div><div class="txt"><p class="meta"><b class="dot ai">AI</b> TechCrunch <time datetime="2026-12-01T17:15Z">1 Dec</time></p><h3><a href="https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/" rel="noopener">US judge admonishes lawyer who &#39;almost entirely depended&#39; on real-time AI use in court</a></h3><p class="sum">A lawyer was told off by a US judge for leaning on AI to answer questions during a hearing, even after being challenged.</p><p class="src">Read it at TechCrunch</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ff5b2e"/><circle cx="40" cy="36" r="18" fill="#17110f"/><circle cx="40" cy="98" r="11" fill="#ffd23f"/><circle cx="40" cy="160" r="4" fill="#ffd23f"/><circle cx="40" cy="222" r="22" fill="#ffd23f"/><circle cx="40" cy="284" r="15" fill="#17110f"/><circle cx="40" cy="346" r="8" fill="#ffd23f"/><circle cx="102" cy="36" r="4" fill="#ffd23f"/><circle cx="102" cy="98" r="22" fill="#ffd23f"/><circle cx="102" cy="160" r="15" fill="#ffd23f"/><circle cx="102" cy="222" r="8" fill="#17110f"/><circle cx="102" cy="284" r="26" fill="#ffd23f"/><circle cx="102" cy="346" r="18" fill="#ffd23f"/><circle cx="164" cy="36" r="15" fill="#ffd23f"/><circle cx="164" cy="98" r="8" fill="#ffd23f"/><circle cx="164" cy="160" r="26" fill="#17110f"/><circle cx="164" cy="222" r="18" fill="#ffd23f"/><circle cx="164" cy="284" r="11" fill="#ffd23f"/><circle cx="164" cy="346" r="4" fill="#ffd23f"/><circle cx="226" cy="36" r="26" fill="#ffd23f"/><circle cx="226" cy="98" r="18" fill="#17110f"/><circle cx="226" cy="160" r="11" fill="#ffd23f"/><circle cx="226" cy="222" r="4" fill="#ffd23f"/><circle cx="226" cy="284" r="22" fill="#ffd23f"/><circle cx="226" cy="346" r="15" fill="#17110f"/><circle cx="288" cy="36" r="11" fill="#17110f"/><circle cx="288" cy="98" r="4" fill="#ffd23f"/><circle cx="288" cy="160" r="22" fill="#ffd23f"/><circle cx="288" cy="222" r="15" fill="#ffd23f"/><circle cx="288" cy="284" r="8" fill="#17110f"/><circle cx="288" cy="346" r="26" fill="#ffd23f"/><circle cx="350" cy="36" r="22" fill="#ffd23f"/><circle cx="350" cy="98" r="15" fill="#ffd23f"/><circle cx="350" cy="160" r="8" fill="#ffd23f"/><circle cx="350" cy="222" r="26" fill="#17110f"/><circle cx="350" cy="284" r="18" fill="#ffd23f"/><circle cx="350" cy="346" r="11" fill="#ffd23f"/><circle cx="412" cy="36" r="8" fill="#ffd23f"/><circle cx="412" cy="98" r="26" fill="#ffd23f"/><circle cx="412" cy="160" r="18" fill="#17110f"/><circle cx="412" cy="222" r="11" fill="#ffd23f"/><circle cx="412" cy="284" r="4" fill="#ffd23f"/><circle cx="412" cy="346" r="22" fill="#ffd23f"/><circle cx="474" cy="36" r="18" fill="#ffd23f"/><circle cx="474" cy="98" r="11" fill="#17110f"/><circle cx="474" cy="160" r="4" fill="#ffd23f"/><circle cx="474" cy="222" r="22" fill="#ffd23f"/><circle cx="474" cy="284" r="15" fill="#ffd23f"/><circle cx="474" cy="346" r="8" fill="#17110f"/><circle cx="536" cy="36" r="4" fill="#17110f"/><circle cx="536" cy="98" r="22" fill="#ffd23f"/><circle cx="536" cy="160" r="15" fill="#ffd23f"/><circle cx="536" cy="222" r="8" fill="#ffd23f"/><circle cx="536" cy="284" r="26" fill="#17110f"/><circle cx="536" cy="346" r="18" fill="#ffd23f"/><circle cx="598" cy="36" r="15" fill="#ffd23f"/><circle cx="598" cy="98" r="8" fill="#ffd23f"/><circle cx="598" cy="160" r="26" fill="#ffd23f"/><circle cx="598" cy="222" r="18" fill="#17110f"/><circle cx="598" cy="284" r="11" fill="#ffd23f"/><circle cx="598" cy="346" r="4" fill="#ffd23f"/><rect y="206" width="640" height="209" fill="#ff5b2e"/><text x="26" y="356" font-size="190" fill="#fff">Meta</text></svg></div><div class="txt"><p class="meta"><b class="dot ai">AI</b> TechCrunch <time datetime="2026-12-01T20:11Z">1 Dec</time></p><h3><a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/" rel="noopener">Meta&#39;s Muse Charm is officially on sale</a></h3><p class="sum">Meta&#39;s new AI wearable has reached shops, at a price that puts it among this year&#39;s costlier small gifts.</p><p class="src">Read it at TechCrunch</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ff5b2e"/><path d="M-200 400 L60 0 h46 L-154 400z" fill="#ffd23f"/><path d="M-90 400 L170 0 h46 L-44 400z" fill="#17110f"/><path d="M20 400 L280 0 h46 L66 400z" fill="#ffd23f"/><path d="M130 400 L390 0 h46 L176 400z" fill="#ffd23f"/><path d="M240 400 L500 0 h46 L286 400z" fill="#17110f"/><path d="M350 400 L610 0 h46 L396 400z" fill="#ffd23f"/><path d="M460 400 L720 0 h46 L506 400z" fill="#ffd23f"/><path d="M570 400 L830 0 h46 L616 400z" fill="#17110f"/><rect y="231" width="640" height="183" fill="#ff5b2e"/><text x="26" y="362" font-size="166" fill="#fff">Claude</text></svg></div><div class="txt"><p class="meta"><b class="dot ai">AI</b> TechCrunch <time datetime="2026-12-01T23:25Z">1 Dec</time></p><h3><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" rel="noopener">You can now use Claude by talking to your Apple Watch</a></h3><p class="sum">Anthropic&#39;s assistant has its own Apple Watch app, so owners can ask questions by voice from the wrist.</p><p class="src">Read it at TechCrunch</p></div></article></div>
+</div></section>
+
+<section class="wrap">
+  <div class="head"><h2>Gadgets and everyday tech</h2><div class="arrows" data-rail="r-g"></div></div>
+  <div class="rail tall" id="r-g" tabindex="0" aria-label="Gadget stories, scroll sideways"><article class="card"><div class="pic"><svg class="art" viewBox="0 0 370 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#1d5cff"/><rect x="30" y="297" width="52" height="420" rx="26" fill="#9fd0ff"/><rect x="108" y="250" width="52" height="420" rx="26" fill="#06163f"/><rect x="186" y="203" width="52" height="420" rx="26" fill="#9fd0ff"/><rect x="264" y="156" width="52" height="420" rx="26" fill="#06163f"/><rect x="342" y="109" width="52" height="420" rx="26" fill="#9fd0ff"/><rect x="420" y="62" width="52" height="420" rx="26" fill="#06163f"/><rect x="498" y="285" width="52" height="420" rx="26" fill="#9fd0ff"/><rect x="576" y="238" width="52" height="420" rx="26" fill="#06163f"/><rect y="324" width="640" height="82" fill="#1d5cff"/><text x="26" y="383" font-size="75" fill="#fff">Windows</text></svg></div><div class="txt"><p class="meta"><b class="dot gadgets">Gadgets</b> Engadget <time datetime="2026-12-16T15:45Z">16 h ago</time></p><h3><a href="https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/" rel="noopener">How to turn off Windows 11 Smart App Control</a></h3><p class="src">Read it at Engadget</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 370 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#1d5cff"/><circle cx="0" cy="400" r="430" fill="#9fd0ff"/><circle cx="0" cy="400" r="368" fill="#1d5cff"/><circle cx="0" cy="400" r="306" fill="#06163f"/><circle cx="0" cy="400" r="244" fill="#9fd0ff"/><circle cx="0" cy="400" r="182" fill="#1d5cff"/><circle cx="0" cy="400" r="120" fill="#06163f"/><circle cx="0" cy="400" r="58" fill="#9fd0ff"/><rect y="293" width="640" height="116" fill="#1d5cff"/><text x="26" y="376" font-size="105" fill="#fff">Meta</text></svg></div><div class="txt"><p class="meta"><b class="dot gadgets">Gadgets</b> Engadget <time datetime="2026-12-16T13:30Z">18 h ago</time></p><h3><a href="https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/" rel="noopener">Meta rolls out ‘first phase’ of new safety features following its multibillion-dollar legal settlement</a></h3><p class="src">Read it at Engadget</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 370 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#1d5cff"/><circle cx="40" cy="36" r="26" fill="#06163f"/><circle cx="40" cy="98" r="18" fill="#9fd0ff"/><circle cx="40" cy="160" r="11" fill="#9fd0ff"/><circle cx="40" cy="222" r="4" fill="#9fd0ff"/><circle cx="40" cy="284" r="22" fill="#06163f"/><circle cx="40" cy="346" r="15" fill="#9fd0ff"/><circle cx="102" cy="36" r="11" fill="#9fd0ff"/><circle cx="102" cy="98" r="4" fill="#9fd0ff"/><circle cx="102" cy="160" r="22" fill="#9fd0ff"/><circle cx="102" cy="222" r="15" fill="#06163f"/><circle cx="102" cy="284" r="8" fill="#9fd0ff"/><circle cx="102" cy="346" r="26" fill="#9fd0ff"/><circle cx="164" cy="36" r="22" fill="#9fd0ff"/><circle cx="164" cy="98" r="15" fill="#9fd0ff"/><circle cx="164" cy="160" r="8" fill="#06163f"/><circle cx="164" cy="222" r="26" fill="#9fd0ff"/><circle cx="164" cy="284" r="18" fill="#9fd0ff"/><circle cx="164" cy="346" r="11" fill="#9fd0ff"/><circle cx="226" cy="36" r="8" fill="#9fd0ff"/><circle cx="226" cy="98" r="26" fill="#06163f"/><circle cx="226" cy="160" r="18" fill="#9fd0ff"/><circle cx="226" cy="222" r="11" fill="#9fd0ff"/><circle cx="226" cy="284" r="4" fill="#9fd0ff"/><circle cx="226" cy="346" r="22" fill="#06163f"/><circle cx="288" cy="36" r="18" fill="#06163f"/><circle cx="288" cy="98" r="11" fill="#9fd0ff"/><circle cx="288" cy="160" r="4" fill="#9fd0ff"/><circle cx="288" cy="222" r="22" fill="#9fd0ff"/><circle cx="288" cy="284" r="15" fill="#06163f"/><circle cx="288" cy="346" r="8" fill="#9fd0ff"/><circle cx="350" cy="36" r="4" fill="#9fd0ff"/><circle cx="350" cy="98" r="22" fill="#9fd0ff"/><circle cx="350" cy="160" r="15" fill="#9fd0ff"/><circle cx="350" cy="222" r="8" fill="#06163f"/><circle cx="350" cy="284" r="26" fill="#9fd0ff"/><circle cx="350" cy="346" r="18" fill="#9fd0ff"/><circle cx="412" cy="36" r="15" fill="#9fd0ff"/><circle cx="412" cy="98" r="8" fill="#9fd0ff"/><circle cx="412" cy="160" r="26" fill="#06163f"/><circle cx="412" cy="222" r="18" fill="#9fd0ff"/><circle cx="412" cy="284" r="11" fill="#9fd0ff"/><circle cx="412" cy="346" r="4" fill="#9fd0ff"/><circle cx="474" cy="36" r="26" fill="#9fd0ff"/><circle cx="474" cy="98" r="18" fill="#06163f"/><circle cx="474" cy="160" r="11" fill="#9fd0ff"/><circle cx="474" cy="222" r="4" fill="#9fd0ff"/><circle cx="474" cy="284" r="22" fill="#9fd0ff"/><circle cx="474" cy="346" r="15" fill="#06163f"/><circle cx="536" cy="36" r="11" fill="#06163f"/><circle cx="536" cy="98" r="4" fill="#9fd0ff"/><circle cx="536" cy="160" r="22" fill="#9fd0ff"/><circle cx="536" cy="222" r="15" fill="#9fd0ff"/><circle cx="536" cy="284" r="8" fill="#06163f"/><circle cx="536" cy="346" r="26" fill="#9fd0ff"/><circle cx="598" cy="36" r="22" fill="#9fd0ff"/><circle cx="598" cy="98" r="15" fill="#9fd0ff"/><circle cx="598" cy="160" r="8" fill="#9fd0ff"/><circle cx="598" cy="222" r="26" fill="#06163f"/><circle cx="598" cy="284" r="18" fill="#9fd0ff"/><circle cx="598" cy="346" r="11" fill="#9fd0ff"/><rect y="324" width="640" height="82" fill="#1d5cff"/><text x="26" y="383" font-size="75" fill="#fff">Samsung</text></svg></div><div class="txt"><p class="meta"><b class="dot gadgets">Gadgets</b> Engadget <time datetime="2026-12-16T13:15Z">19 h ago</time></p><h3><a href="https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/" rel="noopener">Samsung Galaxy phones can transcribe your calls, but where does that data go?</a></h3><p class="src">Read it at Engadget</p></div></article></div>
 </section>
 
-<!-- ===== MAIN ===== -->
-<main id="main">
-  <aside class="vad " data-vista-promo="hero" data-dest="https://vistaimagestudio.thestreamic.in/" aria-label="Sponsored: Vista Image Studio">
-    <div class="vad-copy">
-      <span class="vad-tag"><b>FREE</b> From our publisher · Vista Image Studio</span>
-      <h2>Remove any background in <span>one click.</span></h2>
-      <p>Cut out products, portraits and thumbnails with one click, then upscale blurry photos to crisp detail. Pro results, zero Photoshop.</p>
-      <ul class="vad-chips"><li>✂️ AI Background Removal</li><li>🔍 AI Upscale 2×</li><li>⚡ Smart Optimize</li></ul>
-      <a class="vad-cta" href="https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=owned_media&amp;utm_campaign=vista_launch&amp;utm_content=hero&amp;utm_term=A" rel="noopener">Try it Free <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <div class="vad-trust"><span>No signup</span><span>Runs in your browser</span><span>Free to try</span></div>
-      <div class="vad-disc">Our own product — disclosed as the publisher.</div>
-    </div>
-    <div class="vad-screen" style="aspect-ratio:1280/670"><video muted loop playsinline preload="none" poster="assets/vista/remove-background.jpg" aria-label="Screen recording of Vista Image Studio: removing a photo background in one click"><source src="assets/vista/remove-background.mp4" type="video/mp4"></video><span class="vad-live">● REAL APP · SCREEN RECORDING</span></div>
-  </aside>
+<section class="apps" id="apps"><div class="wrap">
+  <div class="head"><h2>Made by us</h2><p>Our own apps, shown in a new order every day.</p></div>
+  <div class="appgrid"><a class="app" href="https://lazyreader.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=front" rel="noopener"><img src="assets/apps/lazy-reader.webp" alt="" loading="lazy"><span class="tag">Try it free</span><strong>Lazy Reader</strong><span class="line">Reads PDFs, books and notes aloud to you in natural voices.</span><span class="go">Start listening</span></a><a class="app" href="https://daymapper.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=front" rel="noopener"><img src="assets/apps/daymapper.webp" alt="" loading="lazy"><span class="tag">Private by design</span><strong>DayMapper</strong><span class="line">Finds where you were on any date, from your own photos, on your own device.</span><span class="go">See how it works</span></a><a class="app" href="https://mobile-vault.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=front" rel="noopener"><img src="assets/apps/media-vault.webp" alt="" loading="lazy"><span class="tag">Early access</span><strong>Media Vault</strong><span class="line">Backs up your phone&#39;s photos to your PC, sorted by trip and checked copy by copy.</span><span class="go">Take a look</span></a><a class="app" href="https://vaultstudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=front#early" rel="noopener"><img src="assets/apps/vault-studio.webp" alt="" loading="lazy"><span class="tag">Beta testers wanted</span><strong>Vault Studio</strong><span class="line">Plug in your phone and get a rough cut of your trip.</span><span class="go">Join the beta</span></a><a class="app" href="https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=front" rel="noopener"><img src="assets/apps/vista.webp" alt="" loading="lazy"><span class="tag">Free to try</span><strong>Vista Image Studio</strong><span class="line">Edit photos in your browser: cut out backgrounds and upscale blurry pictures.</span><span class="go">Open the editor</span></a></div>
+</div></section>
 
-  <!-- AD SLOT — Leaderboard -->
-  <div class="section" style="padding-bottom: 0; padding-top: 28px;">
-    <!-- Google AdSense will inject here -->
-    <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXX" data-ad-slot="YYYYYYYY" data-ad-format="auto" data-full-width-responsive="true"></ins> -->
-  </div>
+<section class="wrap sec">
+  <div class="head"><h2>Stay safe</h2><p>Security news worth knowing about.</p></div>
+  <ol><li><article class="card"><div class="txt"><p class="meta"><b class="dot security">Security</b> Dark Reading <time datetime="2026-12-16T15:48Z">16 h ago</time></p><h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover" rel="noopener">‘Operation Fake Badge’ Targets Israelis for Remote System Takeover</a></h3><p class="sum">Scammers posing as police are tricking people into installing a genuine remote-control tool, which then looks like normal office software.</p><p class="src">Read it at Dark Reading</p></div></article></li><li><article class="card"><div class="txt"><p class="meta"><b class="dot security">Security</b> Dark Reading <time datetime="2026-12-16T14:46Z">17 h ago</time></p><h3><a href="https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help" rel="noopener">Privacy Is Hard. NIST Updates Framework to Make It Easier</a></h3><p class="sum">The US standards body has refreshed its privacy guide, as many organisations struggle with the new risks that AI brings.</p><p class="src">Read it at Dark Reading</p></div></article></li><li><article class="card"><div class="txt"><p class="meta"><b class="dot security">Security</b> Dark Reading <time datetime="2026-12-16T01:00Z">Yesterday</time></p><h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses" rel="noopener">LG Probe Puts South Korea’s Industrial Cyber Defenses Under Scrutiny</a></h3><p class="sum">Attacks on LG companies in South Korea stopped work at 15 battery plants, and police and government investigators are now involved.</p><p class="src">Read it at Dark Reading</p></div></article></li><li><article class="card"><div class="txt"><p class="meta"><b class="dot security">Security</b> Dark Reading <time datetime="2026-12-15T22:27Z">Yesterday</time></p><h3><a href="https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem" rel="noopener">Kryptos Logic’s Ties to Intellexa Reveals Scope of Spyware Ecosystem</a></h3><p class="sum">New research reports links between a company known for helping to curb WannaCry and the commercial spyware trade.</p><p class="src">Read it at Dark Reading</p></div></article></li></ol>
+</section>
 
-  <!-- ===== LATEST INTELLIGENCE ===== -->
-  <div class="section">
-    <div class="section-head">
-      <h2>Latest <span class="accent">Intelligence</span></h2>
-      <span class="section-sub">Updated every 6 hours · 12 Dec 2026, 13:12 UTC</span>
-    </div>
-    <div class="featured-grid" id="featured-grid">
-      
-      <article class="card" itemscope itemtype="https://schema.org/Article">
-        
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3 itemprop="headline"><a href="articles/how-to-set-up-new-android.html">How to Set Up a New Android Phone — Complete Guide 2025</a></h3>
-          <p class="card-desc">Set up your new Android phone the right way — from first boot and data transfer to Google account setup, biometrics, and installing your essential apps.</p>
-        </div>
-        <div class="card-footer">
-          <span class="card-date">6 min read</span>
-          <a href="articles/how-to-set-up-new-android.html" class="card-read">Read brief</a>
-        </div>
-      </article>
-      
-      <article class="card" itemscope itemtype="https://schema.org/Article">
-        
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3 itemprop="headline"><a href="articles/how-to-clear-cache.html">How to Clear Cache on Android and iPhone — Full Guide 2025</a></h3>
-          <p class="card-desc">Clear app and browser cache on Android and iPhone to speed up your phone, free storage, and fix common performance issues. Step-by-step for all major apps.</p>
-        </div>
-        <div class="card-footer">
-          <span class="card-date">6 min read</span>
-          <a href="articles/how-to-clear-cache.html" class="card-read">Read brief</a>
-        </div>
-      </article>
-      
-      <article class="card" itemscope itemtype="https://schema.org/Article">
-        
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3 itemprop="headline"><a href="articles/how-to-upgrade-windows.html">How to Upgrade to Windows 11 From Windows 10 — Full Guide 2025</a></h3>
-          <p class="card-desc">A complete, step-by-step guide to upgrading from Windows 10 to Windows 11. Covers PC Health Check, backup, the upgrade process, and what to do if your hardware …</p>
-        </div>
-        <div class="card-footer">
-          <span class="card-date">6 min read</span>
-          <a href="articles/how-to-upgrade-windows.html" class="card-read">Read brief</a>
-        </div>
-      </article>
-      
-    </div>
-  </div>
+<section class="space"><div class="wrap"><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#1b1f5e"/><circle cx="0" cy="400" r="430" fill="#ffd9a0"/><circle cx="0" cy="400" r="368" fill="#1b1f5e"/><circle cx="0" cy="400" r="306" fill="#6c7bff"/><circle cx="0" cy="400" r="244" fill="#ffd9a0"/><circle cx="0" cy="400" r="182" fill="#1b1f5e"/><circle cx="0" cy="400" r="120" fill="#6c7bff"/><circle cx="0" cy="400" r="58" fill="#ffd9a0"/><rect y="206" width="640" height="209" fill="#1b1f5e"/><text x="26" y="356" font-size="190" fill="#fff">NASA</text></svg></div><div class="txt"><p class="meta"><b class="dot space">Space</b> Engadget <time datetime="2026-12-16T04:43Z">Yesterday</time></p><h2><a href="https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/" rel="noopener">NASA probe reveals a heliosphere structure we&#39;ve never seen before</a></h2><p class="sum">Half a year into its work, NASA&#39;s IMAP spacecraft has spotted something new in the bubble around our solar system.</p><p class="src">Read it at Engadget</p></div></article><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#1b1f5e"/><path d="M-200 400 L60 0 h46 L-154 400z" fill="#6c7bff"/><path d="M-90 400 L170 0 h46 L-44 400z" fill="#ffd9a0"/><path d="M20 400 L280 0 h46 L66 400z" fill="#ffd9a0"/><path d="M130 400 L390 0 h46 L176 400z" fill="#6c7bff"/><path d="M240 400 L500 0 h46 L286 400z" fill="#ffd9a0"/><path d="M350 400 L610 0 h46 L396 400z" fill="#ffd9a0"/><path d="M460 400 L720 0 h46 L506 400z" fill="#6c7bff"/><path d="M570 400 L830 0 h46 L616 400z" fill="#ffd9a0"/><rect y="274" width="640" height="136" fill="#1b1f5e"/><text x="26" y="371" font-size="124" fill="#fff">Cyclones</text></svg></div><div class="txt"><p class="meta"><b class="dot space">Space</b> NASA <time datetime="2026-12-14T19:09Z">14 Dec</time></p><h3><a href="https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/" rel="noopener">Cyclones Spinning in Opposite Directions</a></h3><p class="sum">A satellite caught two tropical cyclones on either side of the equator in the Indian Ocean, turning in opposite directions.</p><p class="src">Read it at NASA</p></div></article></div></section>
 
-  <!-- ===== TRENDING INTELLIGENCE ===== -->
-  <div class="section">
-    <div class="section-head">
-      <div class="trending-header">
-        <h2>Trending <span class="accent">Now</span></h2>
-        <span class="trending-badge">Live</span>
-      </div>
-      <a href="ai-news.html" class="view-all">View all</a>
-    </div>
+<section class="wrap cols">
+  <div><h2 class="cars">Cars</h2><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#00a878"/><circle cx="40" cy="36" r="11" fill="#00382b"/><circle cx="40" cy="98" r="4" fill="#d9ff5b"/><circle cx="40" cy="160" r="22" fill="#d9ff5b"/><circle cx="40" cy="222" r="15" fill="#d9ff5b"/><circle cx="40" cy="284" r="8" fill="#00382b"/><circle cx="40" cy="346" r="26" fill="#d9ff5b"/><circle cx="102" cy="36" r="22" fill="#d9ff5b"/><circle cx="102" cy="98" r="15" fill="#d9ff5b"/><circle cx="102" cy="160" r="8" fill="#d9ff5b"/><circle cx="102" cy="222" r="26" fill="#00382b"/><circle cx="102" cy="284" r="18" fill="#d9ff5b"/><circle cx="102" cy="346" r="11" fill="#d9ff5b"/><circle cx="164" cy="36" r="8" fill="#d9ff5b"/><circle cx="164" cy="98" r="26" fill="#d9ff5b"/><circle cx="164" cy="160" r="18" fill="#00382b"/><circle cx="164" cy="222" r="11" fill="#d9ff5b"/><circle cx="164" cy="284" r="4" fill="#d9ff5b"/><circle cx="164" cy="346" r="22" fill="#d9ff5b"/><circle cx="226" cy="36" r="18" fill="#d9ff5b"/><circle cx="226" cy="98" r="11" fill="#00382b"/><circle cx="226" cy="160" r="4" fill="#d9ff5b"/><circle cx="226" cy="222" r="22" fill="#d9ff5b"/><circle cx="226" cy="284" r="15" fill="#d9ff5b"/><circle cx="226" cy="346" r="8" fill="#00382b"/><circle cx="288" cy="36" r="4" fill="#00382b"/><circle cx="288" cy="98" r="22" fill="#d9ff5b"/><circle cx="288" cy="160" r="15" fill="#d9ff5b"/><circle cx="288" cy="222" r="8" fill="#d9ff5b"/><circle cx="288" cy="284" r="26" fill="#00382b"/><circle cx="288" cy="346" r="18" fill="#d9ff5b"/><circle cx="350" cy="36" r="15" fill="#d9ff5b"/><circle cx="350" cy="98" r="8" fill="#d9ff5b"/><circle cx="350" cy="160" r="26" fill="#d9ff5b"/><circle cx="350" cy="222" r="18" fill="#00382b"/><circle cx="350" cy="284" r="11" fill="#d9ff5b"/><circle cx="350" cy="346" r="4" fill="#d9ff5b"/><circle cx="412" cy="36" r="26" fill="#d9ff5b"/><circle cx="412" cy="98" r="18" fill="#d9ff5b"/><circle cx="412" cy="160" r="11" fill="#00382b"/><circle cx="412" cy="222" r="4" fill="#d9ff5b"/><circle cx="412" cy="284" r="22" fill="#d9ff5b"/><circle cx="412" cy="346" r="15" fill="#d9ff5b"/><circle cx="474" cy="36" r="11" fill="#d9ff5b"/><circle cx="474" cy="98" r="4" fill="#00382b"/><circle cx="474" cy="160" r="22" fill="#d9ff5b"/><circle cx="474" cy="222" r="15" fill="#d9ff5b"/><circle cx="474" cy="284" r="8" fill="#d9ff5b"/><circle cx="474" cy="346" r="26" fill="#00382b"/><circle cx="536" cy="36" r="22" fill="#00382b"/><circle cx="536" cy="98" r="15" fill="#d9ff5b"/><circle cx="536" cy="160" r="8" fill="#d9ff5b"/><circle cx="536" cy="222" r="26" fill="#d9ff5b"/><circle cx="536" cy="284" r="18" fill="#00382b"/><circle cx="536" cy="346" r="11" fill="#d9ff5b"/><circle cx="598" cy="36" r="8" fill="#d9ff5b"/><circle cx="598" cy="98" r="26" fill="#d9ff5b"/><circle cx="598" cy="160" r="18" fill="#d9ff5b"/><circle cx="598" cy="222" r="11" fill="#00382b"/><circle cx="598" cy="284" r="4" fill="#d9ff5b"/><circle cx="598" cy="346" r="22" fill="#d9ff5b"/><rect y="255" width="640" height="156" fill="#00a878"/><text x="26" y="367" font-size="142" fill="#fff">Hyundai</text></svg></div><div class="txt"><p class="meta"><b class="dot cars">Cars</b> Electrek <time datetime="2026-12-16T20:24Z">12 h ago</time></p><h3><a href="https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/" rel="noopener">GM and Hyundai End EV Partnership Before It Bears Fruit</a></h3><p class="sum">The two carmakers have reportedly dropped their electric-car alliance after two years, before either side saw results.</p><p class="src">Read it at Electrek</p></div></article><article class="card"><div class="txt"><p class="meta"><b class="dot cars">Cars</b> Electrek <time datetime="2026-12-16T19:09Z">13 h ago</time></p><h3><a href="https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/" rel="noopener">Kia&#39;s new EV9 Eclipse adds stealthy styling and premium upgrades</a></h3><p class="src">Read it at Electrek</p></div></article><article class="card"><div class="txt"><p class="meta"><b class="dot cars">Cars</b> Electrek <time datetime="2026-12-16T17:29Z">14 h ago</time></p><h3><a href="https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/" rel="noopener">BMW can&#39;t build the new iX3 fast enough after a record start</a></h3><p class="src">Read it at Electrek</p></div></article><article class="card"><div class="txt"><p class="meta"><b class="dot cars">Cars</b> Electrek <time datetime="2026-12-16T15:59Z">16 h ago</time></p><h3><a href="https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/" rel="noopener">Tesla finally has the guts to seek a California driverless testing permit</a></h3><p class="src">Read it at Electrek</p></div></article></div>
+  <div><h2 class="gaming">Gaming</h2><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ff4fa0"/><path d="M0 88 L0 -40 A128 128 0 0 1 128 88z" fill="#ffd1e5"/><path d="M128 216 L0 216 A128 128 0 0 1 128 88z" fill="#45042a"/><path d="M128 216 L128 344 A128 128 0 0 1 0 216z" fill="#ffd1e5"/><path d="M0 344 L128 344 A128 128 0 0 1 0 472z" fill="#ffd1e5"/><path d="M256 88 L128 88 A128 128 0 0 1 256 -40z" fill="#45042a"/><path d="M256 88 L256 216 A128 128 0 0 1 128 88z" fill="#ffd1e5"/><path d="M128 216 L256 216 A128 128 0 0 1 128 344z" fill="#ffd1e5"/><path d="M128 472 L128 344 A128 128 0 0 1 256 472z" fill="#45042a"/><path d="M384 -40 L384 88 A128 128 0 0 1 256 -40z" fill="#ffd1e5"/><path d="M256 88 L384 88 A128 128 0 0 1 256 216z" fill="#ffd1e5"/><path d="M256 344 L256 216 A128 128 0 0 1 384 344z" fill="#45042a"/><path d="M384 472 L256 472 A128 128 0 0 1 384 344z" fill="#ffd1e5"/><path d="M384 -40 L512 -40 A128 128 0 0 1 384 88z" fill="#ffd1e5"/><path d="M384 216 L384 88 A128 128 0 0 1 512 216z" fill="#45042a"/><path d="M512 344 L384 344 A128 128 0 0 1 512 216z" fill="#ffd1e5"/><path d="M512 344 L512 472 A128 128 0 0 1 384 344z" fill="#ffd1e5"/><path d="M512 88 L512 -40 A128 128 0 0 1 640 88z" fill="#45042a"/><path d="M640 216 L512 216 A128 128 0 0 1 640 88z" fill="#ffd1e5"/><path d="M640 216 L640 344 A128 128 0 0 1 512 216z" fill="#ffd1e5"/><path d="M512 344 L640 344 A128 128 0 0 1 512 472z" fill="#45042a"/><rect y="206" width="640" height="209" fill="#ff4fa0"/><text x="26" y="356" font-size="190" fill="#fff">Halo</text></svg></div><div class="txt"><p class="meta"><b class="dot gaming">Gaming</b> PC Gamer <time datetime="2026-12-16T22:24Z">10 h ago</time></p><h3><a href="https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/" rel="noopener">Activision&#39;s new Halo studio brings back an old Halo veteran to help ‘shape the next Halo game’</a></h3><p class="sum">A former Bungie story lead has joined the team making the next Halo, in charge of narrative design.</p><p class="src">Read it at PC Gamer</p></div></article><article class="card"><div class="txt"><p class="meta"><b class="dot gaming">Gaming</b> PC Gamer <time datetime="2026-12-16T21:05Z">11 h ago</time></p><h3><a href="https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/" rel="noopener">After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character</a></h3><p class="src">Read it at PC Gamer</p></div></article><article class="card"><div class="txt"><p class="meta"><b class="dot gaming">Gaming</b> PC Gamer <time datetime="2026-12-16T20:25Z">12 h ago</time></p><h3><a href="https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/" rel="noopener">Marathon is getting a free ‘Starter Edition’ in early 2027</a></h3><p class="src">Read it at PC Gamer</p></div></article></div>
+  <div><h2 class="business">Business</h2><article class="card"><div class="pic"><svg class="art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="640" height="400" fill="#ffb703"/><rect x="30" y="242" width="52" height="420" rx="26" fill="#fff1c2"/><rect x="108" y="195" width="52" height="420" rx="26" fill="#3a2600"/><rect x="186" y="148" width="52" height="420" rx="26" fill="#fff1c2"/><rect x="264" y="101" width="52" height="420" rx="26" fill="#3a2600"/><rect x="342" y="324" width="52" height="420" rx="26" fill="#fff1c2"/><rect x="420" y="277" width="52" height="420" rx="26" fill="#3a2600"/><rect x="498" y="230" width="52" height="420" rx="26" fill="#fff1c2"/><rect x="576" y="183" width="52" height="420" rx="26" fill="#3a2600"/><rect y="274" width="640" height="136" fill="#ffb703"/><text x="26" y="371" font-size="124" fill="#3a2600">Robotics</text></svg></div><div class="txt"><p class="meta"><b class="dot business">Business</b> TechCrunch <time datetime="2026-12-08T22:54Z">8 Dec</time></p><h3><a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/" rel="noopener">Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round</a></h3><p class="sum">Mecka supplies the data that AI labs need to teach robots, and it has raised money again after two months.</p><p class="src">Read it at TechCrunch</p></div></article><article class="card"><div class="txt"><p class="meta"><b class="dot business">Business</b> TechCrunch <time datetime="2026-12-09T22:26Z">9 Dec</time></p><h3><a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/" rel="noopener">Former product chief at X launches trust infrastructure startup called Foil</a></h3><p class="src">Read it at TechCrunch</p></div></article></div>
+</section>
 
-    <!-- Skeleton placeholders while loading -->
-    <div class="trending-placeholder" id="trending-placeholder">
-      
-      <div class="trending-skeleton">
-        <div class="skel-line w-60" style="margin-bottom:14px;height:10px;"></div>
-        <div class="skel-line w-100" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-80" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-100" style="height:12px;margin-bottom:6px;"></div>
-        <div class="skel-line w-80" style="height:12px;"></div>
-      </div>
-      
-      <div class="trending-skeleton">
-        <div class="skel-line w-60" style="margin-bottom:14px;height:10px;"></div>
-        <div class="skel-line w-100" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-80" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-100" style="height:12px;margin-bottom:6px;"></div>
-        <div class="skel-line w-80" style="height:12px;"></div>
-      </div>
-      
-      <div class="trending-skeleton">
-        <div class="skel-line w-60" style="margin-bottom:14px;height:10px;"></div>
-        <div class="skel-line w-100" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-80" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-100" style="height:12px;margin-bottom:6px;"></div>
-        <div class="skel-line w-80" style="height:12px;"></div>
-      </div>
-      
-      <div class="trending-skeleton">
-        <div class="skel-line w-60" style="margin-bottom:14px;height:10px;"></div>
-        <div class="skel-line w-100" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-80" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-100" style="height:12px;margin-bottom:6px;"></div>
-        <div class="skel-line w-80" style="height:12px;"></div>
-      </div>
-      
-      <div class="trending-skeleton">
-        <div class="skel-line w-60" style="margin-bottom:14px;height:10px;"></div>
-        <div class="skel-line w-100" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-80" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-100" style="height:12px;margin-bottom:6px;"></div>
-        <div class="skel-line w-80" style="height:12px;"></div>
-      </div>
-      
-      <div class="trending-skeleton">
-        <div class="skel-line w-60" style="margin-bottom:14px;height:10px;"></div>
-        <div class="skel-line w-100" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-80" style="height:16px;margin-bottom:8px;"></div>
-        <div class="skel-line w-100" style="height:12px;margin-bottom:6px;"></div>
-        <div class="skel-line w-80" style="height:12px;"></div>
-      </div>
-      
-    </div>
+<section class="wrap desk">
+  <div class="head"><h2>From our desk</h2><p>Longer pieces and how-tos, edited by Prerak Mehta.</p></div>
+  <ul><li><a href="articles/how-to-factory-reset-iphone.html">How to Factory Reset an iPhone or iPad — Complete Guide 2025</a><span>How-To</span></li><li><a href="articles/how-to-upgrade-windows.html">How to Upgrade to Windows 11 From Windows 10 — Full Guide 2025</a><span>How-To</span></li><li><a href="articles/how-to-factory-reset-android.html">How to Factory Reset an Android Phone — Complete Guide 2025</a><span>How-To</span></li><li><a href="articles/how-to-clear-cache.html">How to Clear Cache on Android and iPhone — Full Guide 2025</a><span>How-To</span></li><li><a href="articles/how-to-upgrade-macos.html">How to Upgrade macOS on Your Mac — Complete Guide 2025</a><span>How-To</span></li><li><a href="articles/how-to-set-up-new-android.html">How to Set Up a New Android Phone — Complete Guide 2025</a><span>How-To</span></li></ul>
+</section>
 
-    <div class="intel-grid" id="trending-grid"></div>
-  </div>
-
-  <!-- AD SLOT — Rectangle -->
-  <div class="section" style="padding-top: 0;">
-    <!-- <ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-XXXXXXXX" data-ad-slot="ZZZZZZZZ"></ins> -->
-  </div>
-
-  <!-- ===== AI DEEP DIVES ===== -->
-  
-
-  <!-- ===== CYBERSECURITY ===== -->
-  
-
-  <!-- ===== EDITORIAL HIGHLIGHTS ===== -->
-  <div class="section">
-    <div class="section-head">
-      <h2>📝 Original <span class="accent">Analysis</span></h2>
-      <span class="section-sub">Researched with AI · edited and approved by Prerak Mehta</span>
-    </div>
-    <div class="grid">
-      
-      <article class="card">
-        <img src="assets/fallback.jpg" alt="How to Set Up a New Android Phone — Complete Guide 2025" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3><a href="articles/how-to-set-up-new-android.html">How to Set Up a New Android Phone — Complete Guide 2025</a></h3>
-          <p class="card-desc">Set up your new Android phone the right way — from first boot and data transfer to Google account setup, biometrics, and installing your essential apps.</p>
-        </div>
-        <div class="card-footer">
-          <span>6 min read</span>
-          <a href="articles/how-to-set-up-new-android.html" class="card-link">Read analysis →</a>
-        </div>
-      </article>
-      
-      <article class="card">
-        <img src="assets/fallback.jpg" alt="How to Clear Cache on Android and iPhone — Full Guide 2025" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3><a href="articles/how-to-clear-cache.html">How to Clear Cache on Android and iPhone — Full Guide 2025</a></h3>
-          <p class="card-desc">Clear app and browser cache on Android and iPhone to speed up your phone, free storage, and fix common performance issues. Step-by-step for all major apps.</p>
-        </div>
-        <div class="card-footer">
-          <span>6 min read</span>
-          <a href="articles/how-to-clear-cache.html" class="card-link">Read analysis →</a>
-        </div>
-      </article>
-      
-      <article class="card">
-        <img src="assets/fallback.jpg" alt="How to Upgrade to Windows 11 From Windows 10 — Full Guide 2025" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3><a href="articles/how-to-upgrade-windows.html">How to Upgrade to Windows 11 From Windows 10 — Full Guide 2025</a></h3>
-          <p class="card-desc">A complete, step-by-step guide to upgrading from Windows 10 to Windows 11. Covers PC Health Check, backup, the upgrade process, and what to do if your hardware …</p>
-        </div>
-        <div class="card-footer">
-          <span>6 min read</span>
-          <a href="articles/how-to-upgrade-windows.html" class="card-link">Read analysis →</a>
-        </div>
-      </article>
-      
-      <article class="card">
-        <img src="assets/fallback.jpg" alt="How to Factory Reset an Android Phone — Complete Guide 2025" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3><a href="articles/how-to-factory-reset-android.html">How to Factory Reset an Android Phone — Complete Guide 2025</a></h3>
-          <p class="card-desc">Step-by-step guide to factory resetting any Android phone — Samsung, Pixel, OnePlus, and more. Covers backup, data wipe, and what to do before and after the res…</p>
-        </div>
-        <div class="card-footer">
-          <span>6 min read</span>
-          <a href="articles/how-to-factory-reset-android.html" class="card-link">Read analysis →</a>
-        </div>
-      </article>
-      
-      <article class="card">
-        <img src="assets/fallback.jpg" alt="How to Upgrade macOS on Your Mac — Complete Guide 2025" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3><a href="articles/how-to-upgrade-macos.html">How to Upgrade macOS on Your Mac — Complete Guide 2025</a></h3>
-          <p class="card-desc">Step-by-step guide to upgrading macOS on any compatible Mac. Covers compatibility check, Time Machine backup, downloading from the App Store, and what to do if …</p>
-        </div>
-        <div class="card-footer">
-          <span>6 min read</span>
-          <a href="articles/how-to-upgrade-macos.html" class="card-link">Read analysis →</a>
-        </div>
-      </article>
-      
-      <article class="card">
-        <img src="assets/fallback.jpg" alt="How to Factory Reset an iPhone or iPad — Complete Guide 2025" class="card-img" loading="lazy">
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-cat card-cat-howto">How-To</span>
-            <time datetime="2025-03-01">March 01, 2025</time>
-          </div>
-          <h3><a href="articles/how-to-factory-reset-iphone.html">How to Factory Reset an iPhone or iPad — Complete Guide 2025</a></h3>
-          <p class="card-desc">Step-by-step guide to factory resetting any iPhone or iPad running iOS 16 or later. Covers iCloud backup, Sign Out of Apple ID, Erase All Content, and recovery …</p>
-        </div>
-        <div class="card-footer">
-          <span>6 min read</span>
-          <a href="articles/how-to-factory-reset-iphone.html" class="card-link">Read analysis →</a>
-        </div>
-      </article>
-      
-    </div>
-  </div>
-
-  <!-- ===== MORE CATEGORIES ===== -->
-  
-
-  <!-- ===== EDITORIAL TRANSPARENCY ===== -->
-  <div class="section pub-tools" style="padding-top:0;">
-    <div class="pub-tools-head">From our publisher · our own free tools</div>
-    <div class="pub-tools-grid">
-      <a class="pub-tool" data-vista-promo="tools_strip" href="https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=owned_media&amp;utm_campaign=tools_strip" rel="noopener" target="_blank">
-        <span class="pub-tool-ico">✨</span><span><strong>Vista Image Studio</strong><small>Free AI photo editor: remove backgrounds, upscale, filters</small></span><span class="pub-tool-go">Open →</span></a>
-      <a class="pub-tool" href="https://lazyreader.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=owned_media&amp;utm_campaign=tools_strip" rel="noopener" target="_blank">
-        <span class="pub-tool-ico">🎧</span><span><strong>Lazy Reader</strong><small>Free read-aloud app: listen to articles and documents</small></span><span class="pub-tool-go">Open →</span></a>
-    </div>
-  </div>
-  <div class="section" style="padding-top: 0;">
-    <div class="info-box">
-      <p><strong>About The Tech Brief:</strong> We are an independent technology publication. Every article is researched with the help of AI tools, then fact-checked, edited and approved by Prerak Mehta before publication. We cover AI, cybersecurity, enterprise technology, mobile, EVs, gaming, startups, broadcast tech, and consumer technology with expert-level depth. <a href="about.html">Learn about our editorial process →</a></p>
-    </div>
-  </div>
-
-  <!-- ===== HOW-TO GUIDES ===== -->
-  <div class="section" style="padding-top: 0;">
-    <div class="section-head">
-      <h2>📖 How-To <span class="accent">Guides</span></h2>
-      <a href="how-to.html" class="view-all">All guides</a>
-    </div>
-    <div class="intel-grid">
-      <article class="intel-card" data-cat="mobile">
-        <span class="intel-badge">Android</span>
-        <h3><a href="articles/how-to-factory-reset-android.html">How to Factory Reset Your Android Phone</a></h3>
-        <p>Complete walkthrough: back up your data, perform a safe reset, and what to expect during recovery.</p>
-        <div class="intel-footer">
-          <span>How-To Guide</span>
-          <a href="articles/how-to-factory-reset-android.html" class="intel-read">Read guide</a>
-        </div>
-      </article>
-      <article class="intel-card" data-cat="mobile">
-        <span class="intel-badge">iPhone</span>
-        <h3><a href="articles/how-to-factory-reset-iphone.html">How to Factory Reset Your iPhone or iPad</a></h3>
-        <p>Everything about erasing and resetting Apple devices — iCloud backup, Find My, and activation lock explained.</p>
-        <div class="intel-footer">
-          <span>How-To Guide</span>
-          <a href="articles/how-to-factory-reset-iphone.html" class="intel-read">Read guide</a>
-        </div>
-      </article>
-      <article class="intel-card" data-cat="enterprise">
-        <span class="intel-badge">Windows</span>
-        <h3><a href="articles/how-to-upgrade-windows.html">How to Upgrade to Windows 11</a></h3>
-        <p>Check compatibility, back up files, and upgrade cleanly — with fixes for the most common upgrade blockers.</p>
-        <div class="intel-footer">
-          <span>How-To Guide</span>
-          <a href="articles/how-to-upgrade-windows.html" class="intel-read">Read guide</a>
-        </div>
-      </article>
-    </div>
-  </div>
-
-  <!-- ===== BROWSE BY CATEGORY ===== -->
-  <div class="section">
-    <div class="section-head">
-      <h2>Browse by <span class="accent">Category</span></h2>
-      <span class="section-sub">9 categories · updated daily</span>
-    </div>
-    <nav class="cat-tile-grid" aria-label="Browse all categories">
-      <a href="ai-news.html" class="cat-tile">
-        <span class="cat-tile-icon">🤖</span>
-        <span class="cat-tile-name">AI News</span>
-        <span class="cat-tile-desc">LLMs, machine learning & AI products</span>
-      </a>
-      <a href="broadcast-tech.html" class="cat-tile">
-        <span class="cat-tile-icon">📡</span>
-        <span class="cat-tile-name">Broadcast Tech</span>
-        <span class="cat-tile-desc">TV, streaming & production technology</span>
-      </a>
-      <a href="enterprise-tech.html" class="cat-tile">
-        <span class="cat-tile-icon">🏢</span>
-        <span class="cat-tile-name">Enterprise Tech</span>
-        <span class="cat-tile-desc">Cloud, SaaS & IT infrastructure</span>
-      </a>
-      <a href="cybersecurity-updates.html" class="cat-tile">
-        <span class="cat-tile-icon">🔐</span>
-        <span class="cat-tile-name">Cybersecurity</span>
-        <span class="cat-tile-desc">Threats, breaches & defences</span>
-      </a>
-      <a href="mobile-gadgets.html" class="cat-tile">
-        <span class="cat-tile-icon">📱</span>
-        <span class="cat-tile-name">Mobile & Gadgets</span>
-        <span class="cat-tile-desc">Smartphones, wearables & devices</span>
-      </a>
-      <a href="consumer-tech.html" class="cat-tile">
-        <span class="cat-tile-icon">🛒</span>
-        <span class="cat-tile-name">Consumer Tech</span>
-        <span class="cat-tile-desc">Reviews, hardware & buying guides</span>
-        <span class="cat-tile-badge">New</span>
-      </a>
-      <a href="gaming.html" class="cat-tile">
-        <span class="cat-tile-icon">🎮</span>
-        <span class="cat-tile-name">Gaming</span>
-        <span class="cat-tile-desc">Games, consoles & industry news</span>
-        <span class="cat-tile-badge">New</span>
-      </a>
-      <a href="evs-automotive.html" class="cat-tile">
-        <span class="cat-tile-icon">🚗</span>
-        <span class="cat-tile-name">EVs & Automotive</span>
-        <span class="cat-tile-desc">Electric vehicles & car tech</span>
-        <span class="cat-tile-badge">New</span>
-      </a>
-      <a href="startups-business.html" class="cat-tile">
-        <span class="cat-tile-icon">💼</span>
-        <span class="cat-tile-name">Startups & Business</span>
-        <span class="cat-tile-desc">Funding, M&A & Big Tech strategy</span>
-        <span class="cat-tile-badge">New</span>
-      </a>
-    </nav>
-  </div>
-
-  <!-- ===== QUICK ACTIONS ===== -->
-  <div class="section" style="padding-bottom: 32px;">
-    <div class="quick-actions" role="complementary">
-      <div class="qa-item">
-        <a href="about.html#editorial-process">
-          <span class="qa-icon">📖</span>Our Editorial Approach
-        </a>
-        <p>How we research, write, and publish every piece of technology analysis on this site.</p>
-      </div>
-      <div class="qa-item">
-        <a href="articles/ai-agents-enterprise-2025.html">
-          <span class="qa-icon">✍️</span>Read Original Analysis
-        </a>
-        <p>In-depth, fact-checked articles on the technology trends that matter now.</p>
-      </div>
-      <div class="qa-item">
-        <a href="contact.html">
-          <span class="qa-icon">✉️</span>Submit a Tip or Story
-        </a>
-        <p>Spotted a technology story we should cover? Send us a brief and we'll review it.</p>
-      </div>
-      <p class="qa-trust">All editorial content on The Tech Brief is original analysis written by our team. &copy; The Tech Brief 2025–2026. Independent technology journalism.</p>
-    </div>
-  </div>
-
+<section class="wrap how" id="how"><h2>How this page is made</h2>
+  <p>This page is put together automatically several times a day from the public news feeds of the publishers named on each story. The headline and link lead to the publisher, who owns the story. The short summaries are written with AI from the publisher's own description. They are not checked one by one by an editor and can contain mistakes, so please read the original.</p>
+  <p>The colourful covers are our own drawings, not news photos. Photographs appear only when the source allows reuse, with the credit on the picture. Are you a publisher and want something changed or removed? <a href="mailto:prerakm76@gmail.com">prerakm76@gmail.com</a>. <a href="legal/copyright.html">Sources and copyright</a>.</p>
+</section>
 </main>
 
-<!-- ===== FOOTER ===== -->
-<footer class="site-footer" role="contentinfo">
-  <div class="footer-inner">
-    <div class="footer-about">
-      <span class="brand-name">The Tech Brief</span>
-      <p>An independent technology publication delivering original editorial analysis across AI, cybersecurity, mobile, enterprise tech, EVs, gaming, and more. Updated daily.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Categories</h4>
-      <a href="ai-news.html">AI News</a>
-      <a href="broadcast-tech.html">Broadcast Tech</a>
-      <a href="enterprise-tech.html">Enterprise Tech</a>
-      <a href="cybersecurity-updates.html">Cybersecurity</a>
-      <a href="mobile-gadgets.html">Mobile &amp; Gadgets</a>
-      <a href="consumer-tech.html">Consumer Tech</a>
-      <a href="gaming.html">Gaming</a>
-      <a href="evs-automotive.html">EVs &amp; Automotive</a>
-      <a href="startups-business.html">Startups &amp; Business</a>
-      <a href="how-to.html">How-To Guides</a>
-    </div>
-    <div class="footer-col">
-      <h4>Site Info</h4>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="legal/privacy.html">Privacy Policy</a>
-      <a href="legal/terms.html">Terms of Use</a>
-      <a href="legal/disclaimer.html">Disclaimer</a>
-      <a data-vista-promo="footer" data-dest="https://vistaimagestudio.thestreamic.in/" href="https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=owned_media&amp;utm_campaign=vista_launch&amp;utm_content=footer&amp;utm_term=A" rel="noopener">Vista Image Studio (our free AI photo editor)</a>
-      <a href="legal/copyright.html">Copyright</a>
-      <a href="legal/affiliate.html">Affiliate Disclosure</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span>
-    <span>Independent technology journalism. Trademarks belong to their respective owners.</span>
-  </div>
-</footer>
-
-<!-- ===== COOKIE BANNER ===== -->
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
-  <p>We use cookies to improve your experience and analyse traffic. See our <a href="legal/privacy.html">Privacy Policy</a>.</p>
-  <div class="cookie-actions">
-    <button class="btn primary" id="cookieAccept">Accept</button>
-    <button class="btn secondary" id="cookieReject">Decline</button>
-  </div>
-</div>
-
+<footer><div class="wrap">
+  <p class="brand">The Tech Brief</p>
+  <p>Published by Prerak Mehta, Dublin, Ireland. <a href="mailto:prerakm76@gmail.com">prerakm76@gmail.com</a></p>
+  <p class="links"><a href="about.html">About</a><a href="contact.html">Contact and complaints</a><a href="legal/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="legal/copyright.html">Sources and copyright</a><a href="legal/terms.html">Terms</a><a href="legal/disclaimer.html">Disclaimer</a><a href="broadcast-tech.html">Broadcast tech</a><a href="consumer-tech.html">Consumer tech</a></p>
+  <p class="fine">© 2026 The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
+</div></footer>
 <script>
-document.getElementById('footer-year').textContent = new Date().getFullYear();
-
-// Nav toggle
-(function(){
-  var t = document.querySelector('.nav-toggle'),
-      n = document.getElementById('siteNav');
-  if(!t || !n) return;
-  t.addEventListener('click', function(){
-    var o = n.classList.toggle('open');
-    t.setAttribute('aria-expanded', o);
-  });
-})();
-
-// Cookie banner
-(function(){
-  var c = localStorage.getItem('cookieConsent');
-  if(c){ document.getElementById('cookieBanner').remove(); return; }
-  document.getElementById('cookieAccept').onclick = function(){
-    localStorage.setItem('cookieConsent','yes');
-    document.getElementById('cookieBanner').remove();
-    gtag('consent','update',{'analytics_storage':'granted','ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});
-  };
-  document.getElementById('cookieReject').onclick = function(){
-    localStorage.setItem('cookieConsent','no');
-    document.getElementById('cookieBanner').remove();
-  };
-})();
+{
+  const b=document.getElementById('beta'),day=new Date().toDateString();
+  try{if(localStorage.getItem('beta_x')===day)b.hidden=true}catch(e){}
+  document.getElementById('beta-x').onclick=()=>{b.hidden=true;try{localStorage.setItem('beta_x',day)}catch(e){}};
+  for(const a of document.querySelectorAll('.arrows')){const r=document.getElementById(a.dataset.rail);
+    for(const[t,d]of[['Previous',-1],['Next',1]]){const k=document.createElement('button');k.type='button';k.textContent=d<0?'←':'→';k.setAttribute('aria-label',t+' stories');k.onclick=()=>r.scrollBy({left:d*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});a.append(k)}}
+}
 </script>
-<script src="assets/trending-loader.js" defer></script>
-<script src="assets/vista-promo.js" defer></script>
 </body>
 </html>
