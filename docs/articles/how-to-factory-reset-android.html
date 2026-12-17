@@ -2,24 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied',
-      'wait_for_update': 500
-    });
-  </script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-YCJEGDPW7G');
-  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to Factory Reset an Android Phone — Complete Guide 2025 | The Tech Brief</title>
   <meta name="description" content="Step-by-step guide to factory resetting any Android phone — Samsung, Pixel, OnePlus, and more. Covers backup, data wipe, and what to do before and after the reset.">
@@ -52,10 +34,9 @@
   </script>
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <script src="/assets/consent.js" defer></script>
 </head>
 <body>
 
@@ -108,7 +89,7 @@
       A factory reset wipes everything on your Android phone and returns it to the state it was in when it left the factory. Whether you're selling your device, dealing with persistent software problems, or simply starting fresh, this guide walks you through every step — safely and without losing data you intended to keep.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=780&auto=format&fit=crop" alt="Android smartphone on a wooden desk ready for reset" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:32px;">
+    <img src="/assets/fallback.jpg" alt="Android smartphone on a wooden desk ready for reset" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:32px;">
 
     <div class="info-box" style="margin-bottom:32px;">
       <p><strong>⚠ Warning:</strong> A factory reset permanently deletes all apps, settings, photos, messages, and files stored locally on your device. Back up everything important before you begin. This action cannot be undone.</p>
@@ -229,18 +210,10 @@
   </div>
 </footer>
 
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
-  <p>We use cookies to improve your experience. See our <a href="../legal/privacy.html">Privacy Policy</a>.</p>
-  <div class="cookie-actions">
-    <button class="btn primary" id="cookieAccept">Accept All</button>
-    <button class="btn secondary" id="cookieReject">Reject</button>
-  </div>
-</div>
 <script>
   document.getElementById('footer-year').textContent=new Date().getFullYear();
-  (function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();
+  
   (function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();
 </script>
-  <script src="../assets/cookie-consent.js"></script>
-</body>
+  </body>
 </html>

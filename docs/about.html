@@ -2,24 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied',
-      'wait_for_update': 500
-    });
-  </script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-YCJEGDPW7G');
-  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About The Tech Brief — Independent Technology Publication</title>
   <meta name="description" content="The Tech Brief is an independent technology publication covering AI, cybersecurity, enterprise tech, mobile and more. Learn about our editorial approach and team.">
@@ -46,10 +28,9 @@
   }
   </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <script src="/assets/consent.js" defer></script>
 </head>
 <body>
 
@@ -124,7 +105,7 @@
     <h2>Use of AI Tools &amp; Automated Systems</h2>
     <div class="info-box">
       <p><strong>How we use AI (EU AI Act, Regulation (EU) 2024/1689, Art.&nbsp;50):</strong><br>
-      The Tech Brief uses AI tools to help monitor sources, organise research and prepare first drafts. Every article is chosen, fact-checked, edited and approved by Prerak Mehta before publication. We never publish AI output without human review.</p>
+      The Tech Brief uses AI tools to help monitor sources, organise research and prepare first drafts. Every longer article is chosen, fact-checked, edited and approved by Prerak Mehta before publication. The daily front page and headline lists work differently: they are put together automatically from publishers' news feeds, and their one-sentence summaries are written with AI without a person checking each one. We never publish AI output without human review.</p>
     </div>
     <p>We do not use AI to fabricate quotes, invent facts or claim hands-on testing that did not happen. Every article links to its original sources. If you spot an error, tell us and we will correct it promptly and note the correction on the article.</p>
 
@@ -192,28 +173,14 @@
   </div>
 </footer>
 
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" aria-live="polite">
-  <p>We use cookies to improve your experience, analyse traffic, and support affiliate partnerships. See our <a href="legal/privacy.html">Privacy Policy</a> for details.</p>
-  <div class="cookie-actions">
-    <button class="btn primary" id="cookieAccept">Accept All</button>
-    <button class="btn secondary" id="cookieReject">Reject</button>
-  </div>
-</div>
-
 <script>
   document.getElementById('footer-year').textContent = new Date().getFullYear();
-  (function() {
-    var c = localStorage.getItem('cookieConsent');
-    if (c) { document.getElementById('cookieBanner').remove(); return; }
-    document.getElementById('cookieAccept').onclick = function() { localStorage.setItem('cookieConsent','yes'); document.getElementById('cookieBanner').remove(); };
-    document.getElementById('cookieReject').onclick = function() { localStorage.setItem('cookieConsent','no'); document.getElementById('cookieBanner').remove(); };
-  })();
+  
   (function() {
     var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
     if (!t||!n) return;
     t.addEventListener('click', function() { var o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
   })();
 </script>
-  <script src="assets/cookie-consent.js"></script>
-</body>
+  </body>
 </html>

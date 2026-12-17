@@ -2,24 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied',
-      'wait_for_update': 500
-    });
-  </script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-YCJEGDPW7G');
-  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to Clear Cache on Android and iPhone — Full Guide 2025 | The Tech Brief</title>
   <meta name="description" content="Clear app and browser cache on Android and iPhone to speed up your phone, free storage, and fix common performance issues. Step-by-step for all major apps.">
@@ -46,10 +28,9 @@
   </script>
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <script src="/assets/consent.js" defer></script>
 </head>
 <body>
 
@@ -102,7 +83,7 @@
       App cache is temporary data that apps store to speed up repeated operations — loading images you've already seen, remembering your preferences, or saving partial downloads. Over time, cache can grow large, become corrupted, or cause apps to behave oddly. Clearing it is a quick, safe way to free storage and resolve many common performance issues.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=780&auto=format&fit=crop" alt="Two smartphones side by side on a table" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:32px;">
+    <img src="/assets/fallback.jpg" alt="Two smartphones side by side on a table" loading="lazy" style="width:100%;border-radius:10px;margin-bottom:32px;">
 
     <div class="info-box" style="margin-bottom:32px;">
       <p><strong>Good to know:</strong> Clearing cache does not delete your personal data, saved passwords, or account information. The app simply rebuilds its cache the next time you use it, which may mean slightly slower loading on the first launch after clearing.</p>
@@ -224,18 +205,10 @@
   </div>
 </footer>
 
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
-  <p>We use cookies to improve your experience. See our <a href="../legal/privacy.html">Privacy Policy</a>.</p>
-  <div class="cookie-actions">
-    <button class="btn primary" id="cookieAccept">Accept All</button>
-    <button class="btn secondary" id="cookieReject">Reject</button>
-  </div>
-</div>
 <script>
   document.getElementById('footer-year').textContent=new Date().getFullYear();
-  (function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();
+  
   (function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();
 </script>
-  <script src="../assets/cookie-consent.js"></script>
-</body>
+  </body>
 </html>

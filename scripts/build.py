@@ -45,6 +45,8 @@ from jinja2 import Template
 from datetime import datetime, timezone
 
 # ── Paths ──────────────────────────────────────────────────────────────────
+import front_page  # the daily magazine front page, consent and privacy pass
+FRONT      = {'by_section': {}}
 ROOT       = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 DATA_FILE  = os.path.join(ROOT, 'data', 'feeds.json')
 META_FILE  = os.path.join(ROOT, 'data', 'meta.json')
@@ -975,6 +977,7 @@ def build_category(category: str, urls: list, editorial_articles: list, cache: d
         category=category,
         cat_icon=cat_icon,
         article_count=len(cards),
+        headlines=front_page.headlines_html(FRONT, [front_page.SECTIONS[category]] if category in front_page.SECTIONS else []),
         build_ts=build_ts,
     )
     with open(os.path.join(SITE_OUT, f'{cat_slug}.html'), 'w', encoding='utf-8') as f:
@@ -1091,6 +1094,10 @@ def main():
     sync_static_assets()
     os.makedirs(RSS_ARTICLES_OUT, exist_ok=True)
 
+    print('Collecting the front page…')
+    global FRONT
+    FRONT = front_page.build_data(FEEDS)
+
     if RSS_PAGES:
         print('Building trending section…')
         build_trending()
@@ -1109,10 +1116,12 @@ def main():
     ] if os.path.isdir(RSS_ARTICLES_OUT) else []
 
     print('Building homepage…')
-    build_home(editorial_articles, all_category_cards)
+    front_page.render_home(FRONT, editorial_articles)
 
     print('Building sitemap…')
     build_sitemap(editorial_articles, rss_slugs)
+
+    front_page.privacy_pass(SITE_OUT)
 
     print(f'Saving cache ({len(cache)} entries)…')
     save_cache(cache)

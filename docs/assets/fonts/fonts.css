@@ -1,0 +1,7 @@
+@font-face{font-family:"Schibsted Grotesk Variable";font-weight:400 900;font-display:swap;src:url(schibsted-grotesk-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:700;font-display:swap;src:url(playfair-display-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:900;font-display:swap;src:url(playfair-display-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(ibm-plex-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(ibm-plex-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url(ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+.legal-wrap{max-width:820px;margin:0 auto;padding:36px 20px 60px;font-size:16.5px;line-height:1.6}.legal-wrap h1{margin-bottom:6px}.legal-wrap h2{margin:1.7em 0 .5em;font-size:23px;line-height:1.25}.legal-wrap p{margin:0 0 1em}.legal-wrap ul{list-style:disc;padding-left:1.3em;margin:0 0 1em}.legal-wrap li{margin-bottom:.4em}.legal-wrap .legal-date{display:block;color:#565b68;margin-bottom:1.2em}.legal-wrap table{display:block;overflow-x:auto;border:0;font-size:15px}.legal-wrap th,.legal-wrap td{text-align:left;vertical-align:top;padding:10px;min-width:130px;border:1px solid #cdd1dc}
