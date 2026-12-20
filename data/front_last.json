@@ -1,28 +1,45 @@
 {
 "lead": [
 {
+"title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
+"url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
+"ts": 1797778821,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [
+{
+"site": "techcrunch.com",
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+}
+],
+"score": 8.389537037037037,
+"name": "Mashable",
+"summary": "Timothée Chalamet ended his SNL appearance urging leaders to implement AI safety measures, using strong language for emphasis."
+}
+],
+"top": [
+{
 "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
 "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
 "ts": 1797762600,
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.37037037037037,
+"score": 5.888888888888889,
 "name": "WIRED",
 "summary": "OpenAI’s desktop assistant played Candy Crush, answered TikTok messages, negotiated for Doc Martens, moved quickly and saved the user twenty dollars."
-}
-],
-"top": [
+},
 {
-"title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-"url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-"ts": 1797783000,
+"title": "The underrated pleasures of an internet radio",
+"url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+"ts": 1797791640,
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 6.0,
+"score": 5.785185185185185,
 "name": "TechCrunch",
-"summary": "Martin Casado of a16z is dedicating his resources to creating a persistent AI-driven environment modeled after Westworld, converting his home into a Grokbot‑run Weird Science project."
+"summary": "Internet radio provides a screen‑free listening experience, letting users enjoy thousands of global stations while avoiding digital burnout."
 },
 {
 "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -39,23 +56,6 @@
 ],
 "score": 5,
 "name": "Ars Technica"
-},
-{
-"title": "1Password links November security breach to fake job interview",
-"url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-"ts": 1797581631,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [
-{
-"site": "theregister.com",
-"name": "The Register",
-"url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
-}
-],
-"score": 5,
-"name": "BleepingComputer",
-"summary": "1Password reports that attackers first compromised a developer’s computer with malware during a fraudulent job interview, enabling the November data breach."
 }
 ],
 "ai": [
@@ -82,7 +82,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 3.759259259259259,
+"score": 3.2777777777777777,
 "name": "WIRED",
 "summary": "Frank Herbert’s Dune series forbids thinking machines, a detail some suggest modern society should consider regarding AI weaponry."
 },
@@ -109,17 +109,6 @@
 "summary": "2026 AI charts show increased use in cyberattacks, breakthroughs in mathematics, self‑improvement, and growing concentration of power among a few countries and firms, with China rapidly catching up."
 },
 {
-"title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-"url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-"ts": 1797532177,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
-"summary": "French startup Mistral launched two compact open-weight AI models that match Chinese rivals in speed and efficiency, aiming for AI leadership."
-},
-{
 "title": "Small pipes could be a big business — if Autofac can automate it",
 "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
 "ts": 1797535832,
@@ -140,6 +129,17 @@
 "score": 3,
 "name": "TechCrunch",
 "summary": "Lutnick proposes mandating chipmakers embed software that disables export‑controlled chips should they be detected in prohibited regions."
+},
+{
+"title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+"url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+"ts": 1797540749,
+"section": "ai",
+"site": "techcrunch.com",
+"also": [],
+"score": 3,
+"name": "TechCrunch",
+"summary": "Commerce Secretary Howard Lutnick said he sees no way Nvidia CEO Jensen Huang endangers national security, despite a senator’s comment."
 },
 {
 "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
@@ -171,84 +171,101 @@
 "name": "Android Authority"
 },
 {
+"title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+"url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+"ts": 1797798600,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 5.0,
+"name": "Engadget",
+"summary": "Researchers discovered an internal iOS list that deliberately blocks autocorrection for specific words and phrases on iPhones."
+},
+{
+"title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
+"url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
+"ts": 1797797400,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.962962962962963,
+"name": "TechRadar",
+"summary": "Anthropic agreed to cover interest above 8.6% on TeraWulf’s $5.25 billion financing, an expense that could initially total roughly $125 million."
+},
+{
+"title": "5 signs you need to replace your home security camera",
+"url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+"ts": 1797796800,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.944444444444445,
+"name": "Engadget",
+"summary": "Grainy footage, blind spots, frequent disconnects, outdated firmware, and short battery life signal it’s time to replace a home security camera."
+},
+{
+"title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+"url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+"ts": 1797794462,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.872283950617284,
+"name": "GSMArena",
+"summary": "Samsung’s Galaxy Studio headphones and Galaxy Buds Active ear‑hooks have received Bluetooth SIG certification, indicating they are nearing market launch."
+},
+{
+"title": "One AI data center belonging to SpaceX produced enough pollution to be seen from space",
+"url": "https://www.techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space",
+"ts": 1797793500,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.842592592592593,
+"name": "TechRadar",
+"summary": "MIT scientists used NASA satellite data to measure significant nitrogen‑oxide emissions from SpaceX’s Memphis AI data center, visible from orbit."
+},
+{
+"title": "Amazons Super Sunday sale dropped Sonys XM4C headphones down to only $168 for Prime members",
+"url": "https://mashable.com/tech/dec-20-best-amazon-super-sunday-sony-xm4c-headphones-deal",
+"ts": 1797786025,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.611882716049383,
+"name": "Mashable",
+"summary": "During Amazon’s Super Sunday sale, Sony XM4C headphones are offered to Prime members for $168, a $130 discount."
+},
+{
 "title": "Shop Amazons Super Sunday sale for storage savings from Sandisk and Samsung",
 "url": "https://mashable.com/tech/best-last-minute-christmas-ssd-deals-2026",
 "ts": 1797782608,
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.987901234567901,
+"score": 4.506419753086419,
 "name": "Mashable",
 "summary": "Amazon’s Super Sunday offers discounts on SSDs from brands including Lexar, Sandisk and Samsung."
-},
-{
-"title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
-"url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
-"ts": 1797782583,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.98712962962963,
-"name": "GSMArena",
-"summary": "Honor’s Magic9 Pro Max launched internationally in December, with Malaysian pricing at roughly $1,435 and a UK release slated for January."
-},
-{
-"title": "How portable power stations have changed from 2016 vs. 2026",
-"url": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
-"ts": 1797782400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.981481481481481,
-"name": "Engadget",
-"summary": "Portable power stations have replaced bulky fuel generators since 2016 as multiple brands released lighter, battery‑based models."
-},
-{
-"title": "Which discs does the Xbox Series X support? Here's what you need to know",
-"url": "https://www.engadget.com/2345417/which-discs-xbox-series-x-support/",
-"ts": 1797781500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.953703703703704,
-"name": "Engadget",
-"summary": "Microsoft’s Xbox Series X disc edition supports many older titles, though not every game from previous Xbox consoles is compatible."
-},
-{
-"title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
-"url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
-"ts": 1797778821,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 4.871018518518518,
-"name": "Mashable",
-"summary": "Timothée Chalamet ended his SNL appearance urging leaders to implement AI safety measures, using strong language for emphasis."
-},
-{
-"title": "A new lithium-ion battery graphite could see batteries charged in 4 minutes",
-"url": "https://www.techradar.com/science/scientists-develop-a-new-lithium-ion-battery-graphite-that-could-see-batteries-fully-charged-in-just-4-minutes-and-theyd-cost-less-too",
-"ts": 1797777000,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.814814814814815,
-"name": "TechRadar",
-"summary": "Researchers demonstrated a novel graphite anode fabrication method that could enable lithium‑ion batteries to reach a four‑minute full charge in lab tests."
-},
-{
-"title": "I Made a Mess at Work and Hired Robots to Clean It",
-"url": "https://www.cnet.com/videos/robot-vacuums-tested-on-office-mess/",
-"ts": 1797771600,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.648148148148148,
-"name": "CNET",
-"summary": "We hired TAU Robotics to test remote‑controlled cleaning robots in a messy office, paying $30 per hour for the experiment."
 }
 ],
 "security": [
+{
+"title": "1Password links November security breach to fake job interview",
+"url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+"ts": 1797581631,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [
+{
+"site": "theregister.com",
+"name": "The Register",
+"url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+}
+],
+"score": 5,
+"name": "BleepingComputer",
+"summary": "1Password reports that attackers first compromised a developer’s computer with malware during a fraudulent job interview, enabling the November data breach."
+},
 {
 "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
 "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -256,20 +273,9 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.2528395061728395,
+"score": 1.771358024691358,
 "name": "BleepingComputer",
 "summary": "Threat actors post bogus fixes on GitHub issues for OpenAI Codex and Claude Code, luring users into running PowerShell commands that install malware."
-},
-{
-"title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-"url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-"ts": 1797693454,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 2.2362345679012345,
-"name": "BleepingComputer",
-"summary": "Hackers infiltrated Konami's online store systems, exposing up to 2.24 million user accounts with data dating back to 2003."
 },
 {
 "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -328,26 +334,37 @@
 ],
 "cars": [
 {
+"title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+"url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+"ts": 1797786300,
+"section": "cars",
+"site": "techcrunch.com",
+"also": [],
+"score": 5.62037037037037,
+"name": "TechCrunch",
+"summary": "TechCrunch Mobility returns, focusing on transportation’s future and the expanding influence of artificial intelligence in the sector."
+},
+{
+"title": "Dirtfish Rally School Adds a California Pop-Up Location",
+"url": "https://www.caranddriver.com/news/a74744402/dirtfish-rally-school-california-popup/",
+"ts": 1797789600,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.7222222222222223,
+"name": "Car and Driver",
+"summary": "Dirtfish Rally School will open a pop‑up venue near Los Angeles, offering Subaru BRZ drift and slide training at Willow Springs Raceway."
+},
+{
 "title": "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable",
 "url": "https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/",
 "ts": 1797782400,
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.9814814814814814,
+"score": 3.5,
 "name": "Car and Driver",
 "summary": null
-},
-{
-"title": "This K-Car Was a South-of-the-Border Special",
-"url": "https://www.caranddriver.com/news/a74743048/1991-chrysler-spirit-bring-a-trailer-auction/",
-"ts": 1797782400,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.9814814814814814,
-"name": "Car and Driver",
-"summary": "A unique Chrysler K‑car variant appeared on Bring a Trailer, differing from the common American K‑car models previously seen."
 },
 {
 "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
@@ -356,20 +373,9 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.7673765432098767,
+"score": 3.285895061728395,
 "name": "Electrek",
 "summary": "Rumors suggest Peugeot may develop a production version of its 805‑horsepower e‑T16 rally‑style hyper hatch, evaluating a business case."
-},
-{
-"title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
-"url": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
-"ts": 1797771546,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.6464814814814814,
-"name": "Electrek",
-"summary": "Caterpillar unveiled a 2,682‑horsepower electric mining shovel weighing about 1.3 million pounds, capable of moving large amounts of material."
 }
 ],
 "gaming": [
@@ -408,28 +414,40 @@
 "summary": "Developer poncle released Vampire Party, a free‑for‑a‑limited‑time Christmas game where players throw rocks at friends, completing their vampire‑less trilogy."
 },
 {
-"title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-"url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-"ts": 1797782400,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.9814814814814814,
-"name": "PC Gamer"
-},
-{
-"title": "Dune Star Timothée Chalamet Ends SNL With Plea To Regulate AI: ‘Because We Don’t All Want To Fucking Die’",
-"url": "https://kotaku.com/dune-star-timothee-chalamet-ends-snl-with-plea-to-regulate-ai-because-we-dont-all-want-to-fucking-die-2001011409",
-"ts": 1797780216,
+"title": "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
+"url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+"ts": 1797796028,
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.9140740740740743,
+"score": 3.9206172839506173,
 "name": "Kotaku",
-"summary": "Timothée Chalamet closed Saturday Night Live with an explicit appeal to lawmakers for AI regulation, using strong language."
+"summary": "Former Destiny designer Max Nichols advises developers to disregard Reddit feedback, noting that gauging the silent majority is difficult and multiplayer design requires balancing reality with perception."
+},
+{
+"title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+"url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
+"ts": 1797793217,
+"section": "gaming",
+"site": "polygon.com",
+"also": [],
+"score": 3.833858024691358,
+"name": "Polygon",
+"summary": "Xbox Game Pass now includes a notoriously frightening dating simulation, a cult‑classic that satirizes video‑game culture and demands a high tolerance for horror."
 }
 ],
 "business": [
+{
+"title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+"url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+"ts": 1797783000,
+"section": "business",
+"site": "techcrunch.com",
+"also": [],
+"score": 5.518518518518519,
+"name": "TechCrunch",
+"summary": "Martin Casado of a16z is dedicating his resources to creating a persistent AI-driven environment modeled after Westworld, converting his home into a Grokbot‑run Weird Science project."
+},
 {
 "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
 "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
@@ -437,19 +455,8 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.919814814814815,
+"score": 3.4383333333333335,
 "name": "TechCrunch"
-},
-{
-"title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-"url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-"ts": 1797713008,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 3.839753086419753,
-"name": "TechCrunch",
-"summary": "An FAA air traffic controller reported that rapid deployment of the SMART AI system has left many colleagues confused and frustrated."
 },
 {
 "title": "From Mark Zuckerberg’s $25 million to Elon Musk’s $4.8 million: What it costs to protect tech’s biggest CEOs",
@@ -458,7 +465,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.6037037037037036,
+"score": 3.1222222222222222,
 "name": "Fortune",
 "summary": "In 2025, Alphabet, Nvidia, Apple and Tesla each spent millions on executive security, with Nvidia facing a spy scandal and overall attacks rising."
 },
@@ -509,102 +516,102 @@
 "name": "ZDNET"
 },
 {
+"title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
+"url": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/",
+"ts": 1797789098,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 3.7067283950617282,
+"name": "SiliconANGLE",
+"summary": "A rumor claimed artificial intelligence broke RSA encryption, but the breach actually involved a dented replacement key reported to a government, prompting widespread lock updates this decade."
+},
+{
 "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
 "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
 "ts": 1797773400,
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.7037037037037037,
-"name": "The Register"
-},
-{
-"title": "Never-before-seen cyberweapon used in US water system attacks",
-"url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-"ts": 1797676740,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 0.7203703703703703,
+"score": 3.2222222222222223,
 "name": "The Register"
 }
 ],
 "stream": [
 {
-"title": "Shop Amazons Super Sunday sale for storage savings from Sandisk and Samsung",
-"url": "https://mashable.com/tech/best-last-minute-christmas-ssd-deals-2026",
-"ts": 1797782608,
+"title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+"url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+"ts": 1797798600,
 "section": "gadgets",
-"site": "mashable.com",
+"site": "engadget.com",
 "also": [],
-"score": 4.987901234567901,
-"name": "Mashable",
-"summary": "Amazon’s Super Sunday offers discounts on SSDs from brands including Lexar, Sandisk and Samsung."
+"score": 5.0,
+"name": "Engadget",
+"summary": "Researchers discovered an internal iOS list that deliberately blocks autocorrection for specific words and phrases on iPhones."
 },
 {
-"title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
-"url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
-"ts": 1797782583,
+"title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
+"url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
+"ts": 1797797400,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.962962962962963,
+"name": "TechRadar",
+"summary": "Anthropic agreed to cover interest above 8.6% on TeraWulf’s $5.25 billion financing, an expense that could initially total roughly $125 million."
+},
+{
+"title": "5 signs you need to replace your home security camera",
+"url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+"ts": 1797796800,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.944444444444445,
+"name": "Engadget",
+"summary": "Grainy footage, blind spots, frequent disconnects, outdated firmware, and short battery life signal it’s time to replace a home security camera."
+},
+{
+"title": "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
+"url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+"ts": 1797796028,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.9206172839506173,
+"name": "Kotaku",
+"summary": "Former Destiny designer Max Nichols advises developers to disregard Reddit feedback, noting that gauging the silent majority is difficult and multiplayer design requires balancing reality with perception."
+},
+{
+"title": "5 underrated Xbox Series X features you'll want to use",
+"url": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+"ts": 1797795900,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.916666666666666,
+"name": "Engadget"
+},
+{
+"title": "3 cool AI features you can try on your Apple Watch",
+"url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+"ts": 1797795000,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.888888888888889,
+"name": "Engadget"
+},
+{
+"title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+"url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+"ts": 1797794462,
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.98712962962963,
+"score": 4.872283950617284,
 "name": "GSMArena",
-"summary": "Honor’s Magic9 Pro Max launched internationally in December, with Malaysian pricing at roughly $1,435 and a UK release slated for January."
-},
-{
-"title": "How portable power stations have changed from 2016 vs. 2026",
-"url": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
-"ts": 1797782400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.981481481481481,
-"name": "Engadget",
-"summary": "Portable power stations have replaced bulky fuel generators since 2016 as multiple brands released lighter, battery‑based models."
-},
-{
-"title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-"url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-"ts": 1797782400,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.9814814814814814,
-"name": "PC Gamer"
-},
-{
-"title": "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable",
-"url": "https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/",
-"ts": 1797782400,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.9814814814814814,
-"name": "Car and Driver",
-"summary": null
-},
-{
-"title": "This K-Car Was a South-of-the-Border Special",
-"url": "https://www.caranddriver.com/news/a74743048/1991-chrysler-spirit-bring-a-trailer-auction/",
-"ts": 1797782400,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.9814814814814814,
-"name": "Car and Driver",
-"summary": "A unique Chrysler K‑car variant appeared on Bring a Trailer, differing from the common American K‑car models previously seen."
-},
-{
-"title": "Which discs does the Xbox Series X support? Here's what you need to know",
-"url": "https://www.engadget.com/2345417/which-discs-xbox-series-x-support/",
-"ts": 1797781500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.953703703703704,
-"name": "Engadget",
-"summary": "Microsoft’s Xbox Series X disc edition supports many older titles, though not every game from previous Xbox consoles is compatible."
+"summary": "Samsung’s Galaxy Studio headphones and Galaxy Buds Active ear‑hooks have received Bluetooth SIG certification, indicating they are nearing market launch."
 }
 ],
 "by_section": {
@@ -616,7 +623,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.37037037037037,
+"score": 5.888888888888889,
 "name": "WIRED",
 "summary": "OpenAI’s desktop assistant played Candy Crush, answered TikTok messages, negotiated for Doc Martens, moved quickly and saved the user twenty dollars."
 },
@@ -627,7 +634,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 3.759259259259259,
+"score": 3.2777777777777777,
 "name": "WIRED",
 "summary": "Frank Herbert’s Dune series forbids thinking machines, a detail some suggest modern society should consider regarding AI weaponry."
 },
@@ -676,6 +683,16 @@
 ],
 "score": 5,
 "name": "Ars Technica"
+},
+{
+"title": "OpenAI adds live video chat to ChatGPT",
+"url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+"ts": 1797609600,
+"section": "ai",
+"site": "techcrunch.com",
+"also": [],
+"score": 3,
+"name": "TechCrunch"
 },
 {
 "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
@@ -753,16 +770,6 @@
 "also": [],
 "score": 3,
 "name": "TechCrunch"
-},
-{
-"title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-"url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-"ts": 1797540749,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch"
 }
 ],
 "security": [
@@ -773,7 +780,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.2528395061728395,
+"score": 1.771358024691358,
 "name": "BleepingComputer",
 "summary": "Threat actors post bogus fixes on GitHub issues for OpenAI Codex and Claude Code, luring users into running PowerShell commands that install malware."
 },
@@ -784,9 +791,8 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.2362345679012345,
-"name": "BleepingComputer",
-"summary": "Hackers infiltrated Konami's online store systems, exposing up to 2.24 million user accounts with data dating back to 2003."
+"score": 1.7547530864197531,
+"name": "BleepingComputer"
 },
 {
 "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -827,6 +833,16 @@
 "also": [],
 "score": 1,
 "name": "BleepingComputer"
+},
+{
+"title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+"url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+"ts": 1797624716,
+"section": "security",
+"site": "darkreading.com",
+"also": [],
+"score": 1,
+"name": "Dark Reading"
 },
 {
 "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -897,167 +913,218 @@
 "also": [],
 "score": 1,
 "name": "BleepingComputer"
-},
-{
-"title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-"url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-"ts": 1797585392,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 1,
-"name": "BleepingComputer"
 }
 ],
 "gadgets": [
 {
-"title": "Shop Amazons Super Sunday sale for storage savings from Sandisk and Samsung",
-"url": "https://mashable.com/tech/best-last-minute-christmas-ssd-deals-2026",
-"ts": 1797782608,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 4.987901234567901,
-"name": "Mashable",
-"summary": "Amazon’s Super Sunday offers discounts on SSDs from brands including Lexar, Sandisk and Samsung."
-},
-{
-"title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
-"url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
-"ts": 1797782583,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.98712962962963,
-"name": "GSMArena",
-"summary": "Honor’s Magic9 Pro Max launched internationally in December, with Malaysian pricing at roughly $1,435 and a UK release slated for January."
-},
-{
-"title": "How portable power stations have changed from 2016 vs. 2026",
-"url": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
-"ts": 1797782400,
+"title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+"url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+"ts": 1797798600,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.981481481481481,
+"score": 5.0,
 "name": "Engadget",
-"summary": "Portable power stations have replaced bulky fuel generators since 2016 as multiple brands released lighter, battery‑based models."
+"summary": "Researchers discovered an internal iOS list that deliberately blocks autocorrection for specific words and phrases on iPhones."
 },
 {
-"title": "Which discs does the Xbox Series X support? Here's what you need to know",
-"url": "https://www.engadget.com/2345417/which-discs-xbox-series-x-support/",
-"ts": 1797781500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.953703703703704,
-"name": "Engadget",
-"summary": "Microsoft’s Xbox Series X disc edition supports many older titles, though not every game from previous Xbox consoles is compatible."
-},
-{
-"title": "How to clear your browser cache on Google Chrome and what happens when you do?",
-"url": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
-"ts": 1797780600,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.925925925925926,
-"name": "Engadget"
-},
-{
-"title": "These Ring devices will stop getting security updates after 2027",
-"url": "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/",
-"ts": 1797779700,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.898148148148149,
-"name": "Engadget"
-},
-{
-"title": "What the little satellite icon means on your iPhone",
-"url": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
-"ts": 1797779700,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.898148148148149,
-"name": "Engadget"
-},
-{
-"title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
-"url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
-"ts": 1797778821,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 4.871018518518518,
-"name": "Mashable",
-"summary": "Timothée Chalamet ended his SNL appearance urging leaders to implement AI safety measures, using strong language for emphasis."
-},
-{
-"title": "Here's what the Parallel Port on older PCs was used for",
-"url": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/",
-"ts": 1797778800,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.87037037037037,
-"name": "Engadget"
-},
-{
-"title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
-"url": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/",
-"ts": 1797777900,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.842592592592593,
-"name": "Engadget"
-},
-{
-"title": "How a Nest thermostat can help explain your energy bill",
-"url": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill/",
-"ts": 1797777000,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.814814814814815,
-"name": "Engadget"
-},
-{
-"title": "A new lithium-ion battery graphite could see batteries charged in 4 minutes",
-"url": "https://www.techradar.com/science/scientists-develop-a-new-lithium-ion-battery-graphite-that-could-see-batteries-fully-charged-in-just-4-minutes-and-theyd-cost-less-too",
-"ts": 1797777000,
+"title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
+"url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
+"ts": 1797797400,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.814814814814815,
+"score": 4.962962962962963,
 "name": "TechRadar",
-"summary": "Researchers demonstrated a novel graphite anode fabrication method that could enable lithium‑ion batteries to reach a four‑minute full charge in lab tests."
+"summary": "Anthropic agreed to cover interest above 8.6% on TeraWulf’s $5.25 billion financing, an expense that could initially total roughly $125 million."
 },
 {
-"title": "Change these Outlook settings to make it more like Gmail",
-"url": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/",
-"ts": 1797776100,
+"title": "5 signs you need to replace your home security camera",
+"url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+"ts": 1797796800,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.787037037037037,
+"score": 4.944444444444445,
+"name": "Engadget",
+"summary": "Grainy footage, blind spots, frequent disconnects, outdated firmware, and short battery life signal it’s time to replace a home security camera."
+},
+{
+"title": "5 underrated Xbox Series X features you'll want to use",
+"url": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+"ts": 1797795900,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.916666666666666,
 "name": "Engadget"
 },
 {
-"title": "5 helpful MacBook Pro features you've probably never heard of",
-"url": "https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of/",
-"ts": 1797775200,
+"title": "3 cool AI features you can try on your Apple Watch",
+"url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+"ts": 1797795000,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.7592592592592595,
+"score": 4.888888888888889,
+"name": "Engadget"
+},
+{
+"title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+"url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+"ts": 1797794462,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.872283950617284,
+"name": "GSMArena",
+"summary": "Samsung’s Galaxy Studio headphones and Galaxy Buds Active ear‑hooks have received Bluetooth SIG certification, indicating they are nearing market launch."
+},
+{
+"title": "One AI data center belonging to SpaceX produced enough pollution to be seen from space",
+"url": "https://www.techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space",
+"ts": 1797793500,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.842592592592593,
+"name": "TechRadar",
+"summary": "MIT scientists used NASA satellite data to measure significant nitrogen‑oxide emissions from SpaceX’s Memphis AI data center, visible from orbit."
+},
+{
+"title": "How to hide your notification previews on Mac",
+"url": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
+"ts": 1797793200,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.833333333333334,
+"name": "Engadget"
+},
+{
+"title": "This common mistake could be eating gigabytes of your MacBook's storage",
+"url": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
+"ts": 1797792300,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.805555555555555,
+"name": "Engadget"
+},
+{
+"title": "3 ways to reduce cord clutter in your car",
+"url": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
+"ts": 1797791400,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.777777777777778,
+"name": "Engadget"
+},
+{
+"title": "What are those white squares on top of traffic lights actually for?",
+"url": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
+"ts": 1797790500,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.75,
+"name": "Engadget"
+},
+{
+"title": "Those black boxes mounted near traffic lights serve a little-known purpose",
+"url": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
+"ts": 1797789600,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.722222222222222,
+"name": "Engadget"
+},
+{
+"title": "Change these settings on your Blink security cameras right away",
+"url": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
+"ts": 1797788700,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.694444444444445,
+"name": "Engadget"
+},
+{
+"title": "How to turn off the MacBook Pro glowing LED logo",
+"url": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
+"ts": 1797787800,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.666666666666666,
 "name": "Engadget"
 }
 ],
 "gaming": [
+{
+"title": "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
+"url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+"ts": 1797796028,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.9206172839506173,
+"name": "Kotaku",
+"summary": "Former Destiny designer Max Nichols advises developers to disregard Reddit feedback, noting that gauging the silent majority is difficult and multiplayer design requires balancing reality with perception."
+},
+{
+"title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+"url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
+"ts": 1797793217,
+"section": "gaming",
+"site": "polygon.com",
+"also": [],
+"score": 3.833858024691358,
+"name": "Polygon",
+"summary": "Xbox Game Pass now includes a notoriously frightening dating simulation, a cult‑classic that satirizes video‑game culture and demands a high tolerance for horror."
+},
+{
+"title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+"url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+"ts": 1797789600,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.7222222222222223,
+"name": "PC Gamer"
+},
+{
+"title": "What's your top videogame track of 2026?",
+"url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+"ts": 1797789600,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.7222222222222223,
+"name": "PC Gamer"
+},
+{
+"title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+"url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+"ts": 1797789600,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.7222222222222223,
+"name": "PC Gamer"
+},
+{
+"title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+"url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+"ts": 1797787090,
+"section": "gaming",
+"site": "eurogamer.net",
+"also": [],
+"score": 3.644753086419753,
+"name": "Eurogamer"
+},
 {
 "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
 "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
@@ -1065,7 +1132,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.9814814814814814,
+"score": 3.5,
 "name": "PC Gamer"
 },
 {
@@ -1075,9 +1142,8 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.9140740740740743,
-"name": "Kotaku",
-"summary": "Timothée Chalamet closed Saturday Night Live with an explicit appeal to lawmakers for AI regulation, using strong language."
+"score": 3.4325925925925924,
+"name": "Kotaku"
 },
 {
 "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
@@ -1086,7 +1152,7 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.9123456790123456,
+"score": 3.4308641975308642,
 "name": "Eurogamer"
 },
 {
@@ -1096,7 +1162,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.8703703703703702,
+"score": 3.388888888888889,
 "name": "PC Gamer"
 },
 {
@@ -1106,7 +1172,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.7959259259259257,
+"score": 3.3144444444444443,
 "name": "PC Gamer"
 },
 {
@@ -1116,28 +1182,8 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.7521604938271604,
+"score": 3.270679012345679,
 "name": "Eurogamer"
-},
-{
-"title": "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
-"url": "https://www.polygon.com/rush-of-ikorr-dxp-beta-january-1-2027/",
-"ts": 1797771617,
-"section": "gaming",
-"site": "polygon.com",
-"also": [],
-"score": 3.648672839506173,
-"name": "Polygon"
-},
-{
-"title": "Sony Just Gave Us the Best Christmas Present: No PS6",
-"url": "https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026/",
-"ts": 1797771617,
-"section": "gaming",
-"site": "polygon.com",
-"also": [],
-"score": 3.648672839506173,
-"name": "Polygon"
 },
 {
 "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
@@ -1146,7 +1192,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.614753086419753,
+"score": 3.1332716049382716,
 "name": "PC Gamer"
 },
 {
@@ -1156,51 +1202,33 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.5944444444444446,
+"score": 3.112962962962963,
 "name": "Eurogamer"
-},
-{
-"title": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
-"url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-"ts": 1797768000,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 3.537037037037037,
-"name": "Rock Paper Shotgun"
-},
-{
-"title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
-"url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-"ts": 1797767850,
-"section": "gaming",
-"site": "eurogamer.net",
-"also": [],
-"score": 3.5324074074074074,
-"name": "Eurogamer"
-},
-{
-"title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-"url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-"ts": 1797764968,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.4434567901234567,
-"name": "PC Gamer"
-},
-{
-"title": "The Sunday Papers",
-"url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
-"ts": 1797760800,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 3.314814814814815,
-"name": "Rock Paper Shotgun"
 }
 ],
 "cars": [
+{
+"title": "Dirtfish Rally School Adds a California Pop-Up Location",
+"url": "https://www.caranddriver.com/news/a74744402/dirtfish-rally-school-california-popup/",
+"ts": 1797789600,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.7222222222222223,
+"name": "Car and Driver",
+"summary": "Dirtfish Rally School will open a pop‑up venue near Los Angeles, offering Subaru BRZ drift and slide training at Willow Springs Raceway."
+},
+{
+"title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+"url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+"ts": 1797786300,
+"section": "cars",
+"site": "techcrunch.com",
+"also": [],
+"score": 5.62037037037037,
+"name": "TechCrunch",
+"summary": "TechCrunch Mobility returns, focusing on transportation’s future and the expanding influence of artificial intelligence in the sector."
+},
 {
 "title": "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable",
 "url": "https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/",
@@ -1208,7 +1236,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.9814814814814814,
+"score": 3.5,
 "name": "Car and Driver",
 "summary": null
 },
@@ -1219,9 +1247,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.9814814814814814,
-"name": "Car and Driver",
-"summary": "A unique Chrysler K‑car variant appeared on Bring a Trailer, differing from the common American K‑car models previously seen."
+"score": 3.5,
+"name": "Car and Driver"
 },
 {
 "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
@@ -1230,7 +1257,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.7673765432098767,
+"score": 3.285895061728395,
 "name": "Electrek",
 "summary": "Rumors suggest Peugeot may develop a production version of its 805‑horsepower e‑T16 rally‑style hyper hatch, evaluating a business case."
 },
@@ -1241,9 +1268,8 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.6464814814814814,
-"name": "Electrek",
-"summary": "Caterpillar unveiled a 2,682‑horsepower electric mining shovel weighing about 1.3 million pounds, capable of moving large amounts of material."
+"score": 3.165,
+"name": "Electrek"
 },
 {
 "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
@@ -1252,7 +1278,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.7450308641975307,
+"score": 2.2635493827160493,
 "name": "Electrek"
 },
 {
@@ -1262,7 +1288,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.6244135802469133,
+"score": 2.1429320987654323,
 "name": "Electrek"
 },
 {
@@ -1272,7 +1298,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.5891358024691358,
+"score": 1.1076543209876544,
 "name": "Electrek"
 },
 {
@@ -1282,7 +1308,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.445030864197531,
+"score": 0.9635493827160495,
 "name": "Electrek"
 },
 {
@@ -1292,7 +1318,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.3148148148148149,
+"score": 0.8333333333333335,
 "name": "Car and Driver"
 },
 {
@@ -1302,7 +1328,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.2037037037037037,
+"score": 0.7222222222222223,
 "name": "Car and Driver"
 },
 {
@@ -1312,7 +1338,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.1666666666666665,
+"score": 0.6851851851851851,
 "name": "Electrek"
 },
 {
@@ -1322,31 +1348,22 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 1.0925925925925926,
+"score": 0.6111111111111112,
 "name": "InsideEVs"
-},
-{
-"title": "Archive Road Test: 1983 Ford Escort GT Aims At Enthusiast Drivers",
-"url": "https://www.caranddriver.com/reviews/a74698757/1983-ford-escort-gt-archive-test/",
-"ts": 1797688800,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 1.0925925925925926,
-"name": "Car and Driver"
-},
-{
-"title": "Here Are the 10 Most Popular New Vehicles on Our Website in 2026",
-"url": "https://www.caranddriver.com/news/a74699906/top-researched-new-cars-2026-car-and-driver/",
-"ts": 1797688800,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 1.0925925925925926,
-"name": "Car and Driver"
 }
 ],
 "business": [
+{
+"title": "The underrated pleasures of an internet radio",
+"url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+"ts": 1797791640,
+"section": "business",
+"site": "techcrunch.com",
+"also": [],
+"score": 5.785185185185185,
+"name": "TechCrunch",
+"summary": "Internet radio provides a screen‑free listening experience, letting users enjoy thousands of global stations while avoiding digital burnout."
+},
 {
 "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
 "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
@@ -1354,7 +1371,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 6.0,
+"score": 5.518518518518519,
 "name": "TechCrunch",
 "summary": "Martin Casado of a16z is dedicating his resources to creating a persistent AI-driven environment modeled after Westworld, converting his home into a Grokbot‑run Weird Science project."
 },
@@ -1365,7 +1382,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.6037037037037036,
+"score": 3.1222222222222222,
 "name": "Fortune",
 "summary": "In 2025, Alphabet, Nvidia, Apple and Tesla each spent millions on executive security, with Nvidia facing a spy scandal and overall attacks rising."
 },
@@ -1376,7 +1393,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.919814814814815,
+"score": 3.4383333333333335,
 "name": "TechCrunch"
 },
 {
@@ -1386,9 +1403,8 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.839753086419753,
-"name": "TechCrunch",
-"summary": "An FAA air traffic controller reported that rapid deployment of the SMART AI system has left many colleagues confused and frustrated."
+"score": 3.3582716049382717,
+"name": "TechCrunch"
 },
 {
 "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -1397,7 +1413,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.770277777777778,
+"score": 3.288796296296296,
 "name": "TechCrunch"
 },
 {
@@ -1407,7 +1423,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.5370370370370368,
+"score": 3.0555555555555554,
 "name": "TechCrunch"
 },
 {
@@ -1417,7 +1433,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.469074074074074,
+"score": 2.9875925925925926,
 "name": "TechCrunch"
 },
 {
@@ -1479,19 +1495,20 @@
 "also": [],
 "score": 2,
 "name": "TechCrunch"
-},
-{
-"title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
-"url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-"ts": 1797627194,
-"section": "business",
-"site": "crunchbase.com",
-"also": [],
-"score": 2,
-"name": "Crunchbase News"
 }
 ],
 "enterprise": [
+{
+"title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
+"url": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/",
+"ts": 1797789098,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 3.7067283950617282,
+"name": "SiliconANGLE",
+"summary": "A rumor claimed artificial intelligence broke RSA encryption, but the breach actually involved a dented replacement key reported to a government, prompting widespread lock updates this decade."
+},
 {
 "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
 "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
@@ -1499,7 +1516,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.7037037037037037,
+"score": 3.2222222222222223,
 "name": "The Register"
 },
 {
@@ -1509,7 +1526,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 0.7203703703703703,
+"score": 0.23888888888888893,
 "name": "The Register"
 },
 {
@@ -1519,7 +1536,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 0.572222222222222,
+"score": 0.09074074074074101,
 "name": "The Register"
 },
 {
@@ -1621,16 +1638,6 @@
 "also": [],
 "score": 0,
 "name": "ZDNET"
-},
-{
-"title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
-"url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
-"ts": 1797611113,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 0,
-"name": "SiliconANGLE"
 }
 ],
 "broadcast": [
