@@ -1,11 +1,46 @@
 {
 "lead": [
 {
-"title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
-"url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
-"ts": 1797778821,
-"section": "gadgets",
-"site": "mashable.com",
+"title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+"url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+"ts": 1797854400,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.887067901234568,
+"name": "WIRED",
+"summary": "A film satirizes OpenAI CEO Sam Altman and other AI leaders, portraying them as reckless and contemptible."
+}
+],
+"top": [
+{
+"title": "Why People Hate Data Centers This Time Around",
+"url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+"ts": 1797850800,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.775956790123457,
+"name": "WIRED",
+"summary": "Public opposition to data centers shifted in 2026 from resource consumption to concerns about AI powers emerging from those facilities."
+},
+{
+"title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+"url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+"ts": 1797854437,
+"section": "business",
+"site": "crunchbase.com",
+"also": [],
+"score": 5.888209876543209,
+"name": "Crunchbase News",
+"summary": "Recent Crunchbase figures show investors are increasingly writing larger funding checks for startups, particularly those focused on artificial intelligence."
+},
+{
+"title": "Dune Star Timothée Chalamet Ends SNL With Plea To Regulate AI: ‘Because We Don’t All Want To Fucking Die’",
+"url": "https://kotaku.com/dune-star-timothee-chalamet-ends-snl-with-plea-to-regulate-ai-because-we-dont-all-want-to-fucking-die-2001011409",
+"ts": 1797780216,
+"section": "gaming",
+"site": "kotaku.com",
 "also": [
 {
 "site": "techcrunch.com",
@@ -13,22 +48,22 @@
 "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
 }
 ],
-"score": 7.810864197530864,
-"name": "Mashable",
-"summary": "Timothée Chalamet ended his SNL appearance urging leaders to implement AI safety measures, using strong language for emphasis."
+"score": 5.597438271604938,
+"name": "Kotaku",
+"summary": "Timothée Chalamet closed Saturday Night Live with an explicit appeal to lawmakers for AI regulation, using strong language."
 }
 ],
-"top": [
+"ai": [
 {
-"title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-"url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-"ts": 1797814800,
-"section": "business",
-"site": "techcrunch.com",
+"title": "“The answer is no”: What comes next after Americans voted against data centers?",
+"url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+"ts": 1797854451,
+"section": "ai",
+"site": "arstechnica.com",
 "also": [],
-"score": 5.921327160493828,
-"name": "TechCrunch",
-"summary": "In India, downloads of astrology apps more than doubled from January to November, while dating app downloads dropped fifteen percent in the same period."
+"score": 4.8886419753086425,
+"name": "Ars Technica",
+"summary": "Americans rejected new data center projects, prompting analysts to question what major AI developments will follow in 2027."
 },
 {
 "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -37,54 +72,9 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.310216049382716,
+"score": 4.053734567901234,
 "name": "WIRED",
 "summary": "OpenAI’s desktop assistant played Candy Crush, answered TikTok messages, negotiated for Doc Martens, moved quickly and saved the user twenty dollars."
-},
-{
-"title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-"url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-"ts": 1797543945,
-"section": "ai",
-"site": "arstechnica.com",
-"also": [
-{
-"site": "siliconangle.com",
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
-}
-],
-"score": 5,
-"name": "Ars Technica"
-}
-],
-"ai": [
-{
-"title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-"url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-"ts": 1797611625,
-"section": "ai",
-"site": "arstechnica.com",
-"also": [
-{
-"site": "androidauthority.com",
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"
-}
-],
-"score": 5,
-"name": "Ars Technica"
-},
-{
-"title": "Modernizing enterprise infrastructure for AI",
-"url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-"ts": 1797427800,
-"section": "ai",
-"site": "technologyreview.com",
-"also": [],
-"score": 3,
-"name": "MIT Technology Review",
-"summary": "Gartner has identified hybrid computing as the leading trend reshaping enterprise infrastructure as IT leaders reconsider cloud‑first strategies for critical systems."
 },
 {
 "title": "These 10 charts show what changed in AI in 2026",
@@ -131,17 +121,6 @@
 "summary": "Thinking Machines unveiled a limited preview of its real‑time AI model, marking a modest achievement after a challenging year."
 },
 {
-"title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-"url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-"ts": 1797589800,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED",
-"summary": "Experts claim researchers with top‑secret clearance can work on AI while openly maintaining polyamorous relationships, provided they are honest about partners."
-},
-{
 "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
 "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
 "ts": 1797591600,
@@ -151,101 +130,106 @@
 "score": 3,
 "name": "WIRED",
 "summary": "WIRED editors selected twenty books on technology, artificial intelligence and science fiction that explore power struggles and inspire solutions."
+},
+{
+"title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+"url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+"ts": 1797595200,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 3,
+"name": "WIRED",
+"summary": "Duolingo shifted to AI‑first approach, added mandatory games, prompting some power users to quit in frustration despite growing daily users."
 }
 ],
 "gadgets": [
 {
-"title": "Motorola’s Razr Flex 27 stars in its best real-life images yet",
-"url": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
-"ts": 1797618697,
+"title": "I'm officially entering hibernation mode — 15 cozy Amazon finds for winter",
+"url": "https://www.tomsguide.com/home/im-officially-entering-hibernation-mode-15-cozy-amazon-finds-for-winter",
+"ts": 1797858000,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.998179012345679,
+"name": "Tom's Guide",
+"summary": "A winter guide suggests cozy Amazon products to help readers relax at home during the holiday season."
+},
+{
+"title": "ChatGPT just gave one user an unexpected $850 Christmas present",
+"url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/id-already-written-that-money-off-chatgpt-just-got-one-user-an-unexpected-usd850-christmas-present-and-theyre-not-the-only-one",
+"ts": 1797855968,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.935462962962963,
+"name": "TechRadar",
+"summary": "Some ChatGPT users report the AI unexpectedly recovered lost funds or identified missed opportunities, resulting in surprise Christmas gifts."
+},
+{
+"title": "‘Bad guys are bypassing your safeguards easily’: Anthropic makes controversial decision to block Claude from being used to pretrain new AI models",
+"url": "https://www.tomsguide.com/ai/bad-guys-are-bypassing-your-safeguards-easily-anthropic-makes-controversial-decision-to-block-claude-from-being-used-to-pretrain-new-ai-models",
+"ts": 1797855242,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.913055555555555,
+"name": "Tom's Guide",
+"summary": "Anthropic co‑founder says limiting Claude’s use for pre‑training other models will be unpopular, citing easy bypass of safeguards by malicious actors."
+},
+{
+"title": "Google starts merging Gemini’s Chat and Task modes on the web",
+"url": "https://www.androidauthority.com/google-gemini-chat-task-modes-merge-3748668/",
+"ts": 1797855017,
 "section": "gadgets",
 "site": "androidauthority.com",
-"also": [
-{
-"site": "gsmarena.com",
-"name": "GSMArena",
-"url": "https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php"
-}
-],
-"score": 5,
+"also": [],
+"score": 4.906111111111111,
 "name": "Android Authority"
 },
 {
-"title": "5 important Microsoft 365 security settings you should set up",
-"url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-"ts": 1797816600,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.976882716049383,
-"name": "Engadget",
-"summary": "To defend cloud data against AI‑driven phishing, users should enable five specific Microsoft 365 security settings recommended for immediate configuration."
-},
-{
-"title": "Nvidia is letting Amazon take up to a year to pay for its AI chips — so why is it being so flexible when other companies like Meta only get 90 days?",
-"url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days",
-"ts": 1797815100,
+"title": "Don't give someone a tech-support headache for Christmas — here's how to pick a gadget they'll actually enjoy using",
+"url": "https://www.techradar.com/tech/dont-give-someone-a-tech-support-headache-for-christmas-heres-how-to-pick-a-gadget-theyll-actually-enjoy-using",
+"ts": 1797854924,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.930586419753086,
+"score": 4.90324074074074,
 "name": "TechRadar",
-"summary": "Nvidia now allows Amazon up to 364 days to settle AI chip invoices, contrasting with Meta’s ninety‑day payment term, highlighting differing bargaining power."
+"summary": "Advice warns against gifting complex tech gadgets for Christmas unless the recipient can easily use them, to avoid frustration."
 },
 {
-"title": "This website sells Apple products you can't buy from Apple itself",
-"url": "https://www.engadget.com/2345214/apple-unsold-products/",
-"ts": 1797814800,
+"title": "Samsung’s Next Smart Glasses May Aim to Unseat the Meta Ray-Ban Display",
+"url": "https://gizmodo.com/samsung-smart-glasses-display-2000854431",
+"ts": 1797854403,
 "section": "gadgets",
-"site": "engadget.com",
+"site": "gizmodo.com",
 "also": [],
-"score": 4.921327160493828,
-"name": "Engadget",
-"summary": "AppleUnsold is an online retailer that offers Apple store accessories such as stands, chargers and displays that are not sold directly by Apple."
+"score": 4.88716049382716,
+"name": "Gizmodo",
+"summary": "Samsung is reportedly preparing smart glasses with built‑in display for an October 2027 launch."
 },
 {
-"title": "\"Pretty soon we're going to have to grow software\": Quote of the day by computer scientist Alan Kay",
-"url": "https://www.techradar.com/pro/pretty-soon-were-going-to-have-to-grow-software-quote-of-the-day-by-computer-scientist-alan-kay-on-predicting-todays-self-healing-systems",
-"ts": 1797807600,
+"title": "CES 2027: What to expect from the world’s biggest tech expo?",
+"url": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/",
+"ts": 1797854345,
 "section": "gadgets",
-"site": "techradar.com",
+"site": "androidauthority.com",
 "also": [],
-"score": 4.699104938271605,
-"name": "TechRadar",
-"summary": "Computer scientist Alan Kay suggested that future software growth may overcome limitations of older programming approaches."
+"score": 4.885370370370371,
+"name": "Android Authority",
+"summary": "CES 2027 preview outlines the expo schedule and potential product announcements you should know."
 },
 {
-"title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
-"url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
-"ts": 1797794462,
+"title": "Nothing Phone (5a) Lite emerges in listing",
+"url": "https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php",
+"ts": 1797853742,
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.293611111111112,
+"score": 4.8667592592592595,
 "name": "GSMArena",
-"summary": "Samsung’s Galaxy Studio headphones and Galaxy Buds Active ear‑hooks have received Bluetooth SIG certification, indicating they are nearing market launch."
-},
-{
-"title": "Amazons Super Sunday sale dropped Sonys XM4C headphones down to only $168 for Prime members",
-"url": "https://mashable.com/tech/dec-20-best-amazon-super-sunday-sony-xm4c-headphones-deal",
-"ts": 1797786025,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 4.03320987654321,
-"name": "Mashable",
-"summary": "During Amazon’s Super Sunday sale, Sony XM4C headphones are offered to Prime members for $168, a $130 discount."
-},
-{
-"title": "Shop Amazons Super Sunday sale for storage savings from Sandisk and Samsung",
-"url": "https://mashable.com/tech/best-last-minute-christmas-ssd-deals-2026",
-"ts": 1797782608,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 3.927746913580247,
-"name": "Mashable",
-"summary": "Amazon’s Super Sunday offers discounts on SSDs from brands including Lexar, Sandisk and Samsung."
+"summary": "A new listing reveals Nothing Phone 5a Lite, codename mappy, with a 6.67‑inch 720×1600 screen and 120 Hz refresh."
 }
 ],
 "security": [
@@ -267,37 +251,37 @@
 "summary": "1Password reports that attackers first compromised a developer’s computer with malware during a fraudulent job interview, enabling the November data breach."
 },
 {
-"title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-"url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-"ts": 1797693992,
+"title": "Nestlé data breach exposed information of 1 million accounts",
+"url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+"ts": 1797857784,
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 1.1926851851851854,
+"score": 4.991512345679013,
 "name": "BleepingComputer",
-"summary": "Threat actors post bogus fixes on GitHub issues for OpenAI Codex and Claude Code, luring users into running PowerShell commands that install malware."
+"summary": "Hackers breached Nestlé systems, stealing email addresses and other personal data from more than one million accounts, according to Have I Been Pwned."
 },
 {
-"title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-"url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-"ts": 1797487200,
+"title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+"url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+"ts": 1797852635,
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 1,
+"score": 4.832592592592593,
 "name": "Dark Reading",
-"summary": "An unidentified threat group offering hire services is collecting Gulf policy and investment data for unknown clients."
+"summary": "Hollie Hennessy argues that air‑gapped OT systems are ineffective, urging leaders to address AI‑driven visibility gaps and identity management."
 },
 {
-"title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-"url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-"ts": 1797543007,
+"title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+"url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+"ts": 1797851651,
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 1,
+"score": 4.802222222222222,
 "name": "Dark Reading",
-"summary": "Dark Reading editors discuss missed stories, noting a major HashiCorp breach and a new Microsoft AI safety warning involving Chinese code."
+"summary": "Theresa Lanowitz explains AI speeds exploit development, traditional pen testing falls short, and continuous outcome‑driven security improves cyber resilience."
 }
 ],
 "space": [
@@ -334,13 +318,34 @@
 ],
 "cars": [
 {
+"title": "Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely",
+"url": "https://insideevs.com/news/819552/volvo-sells-belgium-plant-geely/",
+"ts": 1797857231,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.9744444444444444,
+"name": "InsideEVs",
+"summary": "Volvo plans to sell 75 % of its newly upgraded Belgian EV plant, built for the EX30, to Geely within two years."
+},
+{
+"title": "The Rivian R2 Is Heading To Canada In Mid 2027",
+"url": "https://insideevs.com/news/819551/rivian-r2-canada-mid-2027/",
+"ts": 1797855874,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.932561728395062,
+"name": "InsideEVs"
+},
+{
 "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
 "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
 "ts": 1797786300,
 "section": "cars",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.041697530864198,
+"score": 3.7852160493827163,
 "name": "TechCrunch",
 "summary": "TechCrunch Mobility returns, focusing on transportation’s future and the expanding influence of artificial intelligence in the sector."
 },
@@ -351,57 +356,18 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 4.0,
+"score": 2.7435185185185187,
 "name": "Electrek",
 "summary": "Statistics Canada reports electric‑vehicle registrations rising nearly fifty percent year‑over‑year through Q3, representing about one in seven new cars nationwide."
-},
-{
-"title": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
-"url": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
-"ts": 1797805800,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.6435493827160492,
-"name": "Electrek",
-"summary": "Electrek’s recent holiday survey asked readers what gifts they hoped to receive, gathering hundreds of responses during the Black Friday and Cyber Monday period."
-},
-{
-"title": "Dirtfish Rally School Adds a California Pop-Up Location",
-"url": "https://www.caranddriver.com/news/a74744402/dirtfish-rally-school-california-popup/",
-"ts": 1797789600,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.1435493827160492,
-"name": "Car and Driver",
-"summary": "Dirtfish Rally School will open a pop‑up venue near Los Angeles, offering Subaru BRZ drift and slide training at Willow Springs Raceway."
 }
 ],
 "gaming": [
 {
-"title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
-"url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-"ts": 1797602400,
+"title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+"url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+"ts": 1797720900,
 "section": "gaming",
 "site": "rockpapershotgun.com",
-"also": [
-{
-"site": "eurogamer.net",
-"name": "Eurogamer",
-"url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
-}
-],
-"score": 4,
-"name": "Rock Paper Shotgun",
-"summary": "Alleged statements from RGG Studio head Masayoshi Yokoyama suggest he would accept female Like A Dragon fans leaving the series, though translations are disputed."
-},
-{
-"title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-"url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-"ts": 1797618960,
-"section": "gaming",
-"site": "eurogamer.net",
 "also": [
 {
 "site": "kotaku.com",
@@ -410,33 +376,76 @@
 }
 ],
 "score": 4,
-"name": "Eurogamer",
-"summary": "Developer poncle released Vampire Party, a free‑for‑a‑limited‑time Christmas game where players throw rocks at friends, completing their vampire‑less trilogy."
+"name": "Rock Paper Shotgun",
+"summary": "Vampire Party, a new Vampire Survivors spin‑off, mimics the quirky multiplayer style of Konami’s obscure PS1 title Poy Poy."
 },
 {
-"title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-"url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-"ts": 1797815114,
+"title": "What have you bought in the Steam Winter Sale? (And why?)",
+"url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
+"ts": 1797858000,
+"section": "gaming",
+"site": "rockpapershotgun.com",
+"also": [],
+"score": 3.998179012345679,
+"name": "Rock Paper Shotgun",
+"summary": "Valve’s Steam Winter Sale offers deep discounts on many games, prompting shoppers to justify purchases beyond simple price cuts."
+},
+{
+"title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+"url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
+"ts": 1797856060,
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.9310185185185187,
-"name": "PC Gamer",
-"summary": "Alundra and Team Buddies have appeared on Steam without any official announcement, prompting players to label them low‑effort vibe‑coded ports."
+"score": 3.9383024691358024,
+"name": "PC Gamer"
 },
 {
-"title": "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
-"url": "https://kotaku.com/nirvanna-the-band-the-shows-next-plan-bringing-back-interactive-dvd-menus-2001011426",
-"ts": 1797810299,
+"title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+"url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+"ts": 1797853500,
 "section": "gaming",
-"site": "kotaku.com",
+"site": "eurogamer.net",
 "also": [],
-"score": 3.7824074074074074,
-"name": "Kotaku",
-"summary": "The upcoming Blu‑ray release of the cult comedy series will feature interactive DVD‑style menus, giving its downtown semi‑detached setting a Myst treatment."
+"score": 3.8592901234567902,
+"name": "Eurogamer",
+"summary": "Xbox’s Fable and Forza Horizon 6 are among the most pre‑ordered titles for 2027 on Sony’s PlayStation 5."
 }
 ],
 "business": [
+{
+"title": "2026 Was the Year of ‘Too Big to Fire’",
+"url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+"ts": 1797850800,
+"section": "business",
+"site": "wired.com",
+"also": [],
+"score": 5.775956790123457,
+"name": "WIRED",
+"summary": "Tech CEOs who resign now often remain influential, as illustrated by Nvidia founder Jensen Huang’s continued presence."
+},
+{
+"title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+"url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+"ts": 1797849900,
+"section": "business",
+"site": "wired.com",
+"also": [],
+"score": 5.748179012345679,
+"name": "WIRED",
+"summary": "Huawei’s Atlas 950 represents China’s top effort in the AI race, featuring a bespoke model to help enterprises adopt it."
+},
+{
+"title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+"url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+"ts": 1797814800,
+"section": "business",
+"site": "techcrunch.com",
+"also": [],
+"score": 4.664845679012346,
+"name": "TechCrunch",
+"summary": "In India, downloads of astrology apps more than doubled from January to November, while dating app downloads dropped fifteen percent in the same period."
+},
 {
 "title": "The underrated pleasures of an internet radio",
 "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
@@ -444,62 +453,12 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.2065123456790126,
+"score": 3.9500308641975312,
 "name": "TechCrunch",
 "summary": "Internet radio provides a screen‑free listening experience, letting users enjoy thousands of global stations while avoiding digital burnout."
-},
-{
-"title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-"url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-"ts": 1797783000,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 4.939845679012346,
-"name": "TechCrunch",
-"summary": "Martin Casado of a16z is dedicating his resources to creating a persistent AI-driven environment modeled after Westworld, converting his home into a Grokbot‑run Weird Science project."
-},
-{
-"title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
-"url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
-"ts": 1797804361,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 3.599135802469136,
-"name": "Fortune",
-"summary": "Lenders are tightening loan conditions for OpenAI after the AI firm postponed its IPO, while Anthropic proceeded with a public offering during a market selloff."
-},
-{
-"title": "‘Finding a cure is really hard’: AI drug discovery pioneer pushes back on claims that chronic diseases will soon be history",
-"url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/",
-"ts": 1797804000,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 3.587993827160494,
-"name": "Fortune",
-"summary": "Insilico Medicine co‑founder Alex Aliper stated on Dec. 2 that achieving cures for all diseases within ten years is unlikely."
 }
 ],
 "enterprise": [
-{
-"title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
-"url": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
-"ts": 1797515874,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [
-{
-"site": "androidauthority.com",
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/"
-}
-],
-"score": 4,
-"name": "ZDNET",
-"summary": "Android 18 update will enable older cheap Bluetooth earbuds and speakers to deliver higher‑fidelity audio without any new hardware."
-},
 {
 "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
 "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
@@ -517,107 +476,153 @@
 "name": "ZDNET"
 },
 {
-"title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
-"url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
-"ts": 1797809111,
+"title": "Freight veterans raise $20M to use AI to cut out the middleman",
+"url": "https://siliconangle.com/2026/12/21/freight-veterans-raise-20m-to-use-ai-to-cut-out-the-middleman/",
+"ts": 1797858059,
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.745740740740741,
+"score": 4.0,
 "name": "SiliconANGLE",
-"summary": "OpenAI Group PBC is encountering tougher lender conditions, with providers demanding shorter repayment periods and stricter settlement rules while the company seeks extra capital."
+"summary": "Freight veterans launched Freight Operating Co., raising $20 million to apply AI and automation that lets shippers bypass traditional brokers."
 },
 {
-"title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
-"url": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/",
-"ts": 1797789098,
+"title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+"url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+"ts": 1797858024,
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.1280555555555556,
+"score": 3.99891975308642,
 "name": "SiliconANGLE",
-"summary": "A rumor claimed artificial intelligence broke RSA encryption, but the breach actually involved a dented replacement key reported to a government, prompting widespread lock updates this decade."
+"summary": "CodeAnt AI researchers exploited two Sysbox container runtime flaws to obtain root access on Daytona Platforms’ production AI‑agent cloud servers."
+},
+{
+"title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+"url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+"ts": 1797856320,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 3.9463271604938273,
+"name": "The Register",
+"summary": "Eurostar warns that a third‑party software breach may have exposed passenger booking and personal information before Christmas."
 }
 ],
 "stream": [
 {
-"title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
-"url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
-"ts": 1797817349,
-"section": "cars",
-"site": "electrek.co",
+"title": "Freight veterans raise $20M to use AI to cut out the middleman",
+"url": "https://siliconangle.com/2026/12/21/freight-veterans-raise-20m-to-use-ai-to-cut-out-the-middleman/",
+"ts": 1797858059,
+"section": "enterprise",
+"site": "siliconangle.com",
 "also": [],
 "score": 4.0,
-"name": "Electrek",
-"summary": "Statistics Canada reports electric‑vehicle registrations rising nearly fifty percent year‑over‑year through Q3, representing about one in seven new cars nationwide."
+"name": "SiliconANGLE",
+"summary": "Freight veterans launched Freight Operating Co., raising $20 million to apply AI and automation that lets shippers bypass traditional brokers."
 },
 {
-"title": "5 important Microsoft 365 security settings you should set up",
-"url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-"ts": 1797816600,
-"section": "gadgets",
-"site": "engadget.com",
+"title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+"url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+"ts": 1797858024,
+"section": "enterprise",
+"site": "siliconangle.com",
 "also": [],
-"score": 4.976882716049383,
-"name": "Engadget",
-"summary": "To defend cloud data against AI‑driven phishing, users should enable five specific Microsoft 365 security settings recommended for immediate configuration."
+"score": 3.99891975308642,
+"name": "SiliconANGLE",
+"summary": "CodeAnt AI researchers exploited two Sysbox container runtime flaws to obtain root access on Daytona Platforms’ production AI‑agent cloud servers."
 },
 {
-"title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-"url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-"ts": 1797815114,
+"title": "I'm officially entering hibernation mode — 15 cozy Amazon finds for winter",
+"url": "https://www.tomsguide.com/home/im-officially-entering-hibernation-mode-15-cozy-amazon-finds-for-winter",
+"ts": 1797858000,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.998179012345679,
+"name": "Tom's Guide",
+"summary": "A winter guide suggests cozy Amazon products to help readers relax at home during the holiday season."
+},
+{
+"title": "What have you bought in the Steam Winter Sale? (And why?)",
+"url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
+"ts": 1797858000,
 "section": "gaming",
-"site": "pcgamer.com",
+"site": "rockpapershotgun.com",
 "also": [],
-"score": 3.9310185185185187,
-"name": "PC Gamer",
-"summary": "Alundra and Team Buddies have appeared on Steam without any official announcement, prompting players to label them low‑effort vibe‑coded ports."
+"score": 3.998179012345679,
+"name": "Rock Paper Shotgun",
+"summary": "Valve’s Steam Winter Sale offers deep discounts on many games, prompting shoppers to justify purchases beyond simple price cuts."
 },
 {
-"title": "Nvidia is letting Amazon take up to a year to pay for its AI chips — so why is it being so flexible when other companies like Meta only get 90 days?",
-"url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days",
-"ts": 1797815100,
-"section": "gadgets",
-"site": "techradar.com",
+"title": "Nestlé data breach exposed information of 1 million accounts",
+"url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+"ts": 1797857784,
+"section": "security",
+"site": "bleepingcomputer.com",
 "also": [],
-"score": 4.930586419753086,
-"name": "TechRadar",
-"summary": "Nvidia now allows Amazon up to 364 days to settle AI chip invoices, contrasting with Meta’s ninety‑day payment term, highlighting differing bargaining power."
+"score": 4.991512345679013,
+"name": "BleepingComputer",
+"summary": "Hackers breached Nestlé systems, stealing email addresses and other personal data from more than one million accounts, according to Have I Been Pwned."
 },
 {
-"title": "This website sells Apple products you can't buy from Apple itself",
-"url": "https://www.engadget.com/2345214/apple-unsold-products/",
-"ts": 1797814800,
-"section": "gadgets",
-"site": "engadget.com",
+"title": "Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely",
+"url": "https://insideevs.com/news/819552/volvo-sells-belgium-plant-geely/",
+"ts": 1797857231,
+"section": "cars",
+"site": "insideevs.com",
 "also": [],
-"score": 4.921327160493828,
-"name": "Engadget",
-"summary": "AppleUnsold is an online retailer that offers Apple store accessories such as stands, chargers and displays that are not sold directly by Apple."
+"score": 3.9744444444444444,
+"name": "InsideEVs",
+"summary": "Volvo plans to sell 75 % of its newly upgraded Belgian EV plant, built for the EX30, to Geely within two years."
 },
 {
-"title": "How you can give your old Apple Watch a new purpose around your home",
-"url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
-"ts": 1797813000,
-"section": "gadgets",
-"site": "engadget.com",
+"title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+"url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+"ts": 1797856320,
+"section": "enterprise",
+"site": "theregister.com",
 "also": [],
-"score": 4.8657716049382715,
-"name": "Engadget"
-},
-{
-"title": "8 popular '90s gadgets you can still experience today",
-"url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
-"ts": 1797812100,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.837993827160494,
-"name": "Engadget"
+"score": 3.9463271604938273,
+"name": "The Register",
+"summary": "Eurostar warns that a third‑party software breach may have exposed passenger booking and personal information before Christmas."
 }
 ],
 "by_section": {
 "ai": [
+{
+"title": "“The answer is no”: What comes next after Americans voted against data centers?",
+"url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+"ts": 1797854451,
+"section": "ai",
+"site": "arstechnica.com",
+"also": [],
+"score": 4.8886419753086425,
+"name": "Ars Technica",
+"summary": "Americans rejected new data center projects, prompting analysts to question what major AI developments will follow in 2027."
+},
+{
+"title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+"url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+"ts": 1797854400,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.887067901234568,
+"name": "WIRED",
+"summary": "A film satirizes OpenAI CEO Sam Altman and other AI leaders, portraying them as reckless and contemptible."
+},
+{
+"title": "Why People Hate Data Centers This Time Around",
+"url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+"ts": 1797850800,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.775956790123457,
+"name": "WIRED",
+"summary": "Public opposition to data centers shifted in 2026 from resource consumption to concerns about AI powers emerging from those facilities."
+},
 {
 "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
 "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
@@ -625,7 +630,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.310216049382716,
+"score": 4.053734567901234,
 "name": "WIRED",
 "summary": "OpenAI’s desktop assistant played Candy Crush, answered TikTok messages, negotiated for Doc Martens, moved quickly and saved the user twenty dollars."
 },
@@ -695,14 +700,8 @@
 "ts": 1797611625,
 "section": "ai",
 "site": "arstechnica.com",
-"also": [
-{
-"site": "androidauthority.com",
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"
-}
-],
-"score": 5,
+"also": [],
+"score": 1,
 "name": "Ars Technica"
 },
 {
@@ -723,7 +722,8 @@
 "site": "wired.com",
 "also": [],
 "score": 3,
-"name": "WIRED"
+"name": "WIRED",
+"summary": "Duolingo shifted to AI‑first approach, added mandatory games, prompting some power users to quit in frustration despite growing daily users."
 },
 {
 "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
@@ -735,42 +735,72 @@
 "score": 3,
 "name": "WIRED",
 "summary": "WIRED editors selected twenty books on technology, artificial intelligence and science fiction that explore power struggles and inspire solutions."
-},
-{
-"title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-"url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-"ts": 1797589800,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED",
-"summary": "Experts claim researchers with top‑secret clearance can work on AI while openly maintaining polyamorous relationships, provided they are honest about partners."
-},
-{
-"title": "Thinking Machines launches its real-time AI model in limited preview",
-"url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-"ts": 1797557545,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
-"summary": "Thinking Machines unveiled a limited preview of its real‑time AI model, marking a modest achievement after a challenging year."
-},
-{
-"title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-"url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-"ts": 1797555720,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
-"summary": "Indian deep‑tech startups saw first‑time funding fall fifty‑three percent in 2026, creating tension between ambitious projects and venture‑capital risk tolerance."
 }
 ],
 "security": [
+{
+"title": "Nestlé data breach exposed information of 1 million accounts",
+"url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+"ts": 1797857784,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.991512345679013,
+"name": "BleepingComputer",
+"summary": "Hackers breached Nestlé systems, stealing email addresses and other personal data from more than one million accounts, according to Have I Been Pwned."
+},
+{
+"title": "European railway operator Eurostar discloses data breach",
+"url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+"ts": 1797853082,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.846388888888889,
+"name": "BleepingComputer"
+},
+{
+"title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+"url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+"ts": 1797852635,
+"section": "security",
+"site": "darkreading.com",
+"also": [],
+"score": 4.832592592592593,
+"name": "Dark Reading",
+"summary": "Hollie Hennessy argues that air‑gapped OT systems are ineffective, urging leaders to address AI‑driven visibility gaps and identity management."
+},
+{
+"title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+"url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+"ts": 1797851651,
+"section": "security",
+"site": "darkreading.com",
+"also": [],
+"score": 4.802222222222222,
+"name": "Dark Reading",
+"summary": "Theresa Lanowitz explains AI speeds exploit development, traditional pen testing falls short, and continuous outcome‑driven security improves cyber resilience."
+},
+{
+"title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+"url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+"ts": 1797851115,
+"section": "security",
+"site": "darkreading.com",
+"also": [],
+"score": 4.785679012345679,
+"name": "Dark Reading"
+},
+{
+"title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+"url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+"ts": 1797825234,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 3.986882716049383,
+"name": "BleepingComputer"
+},
 {
 "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
 "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -778,9 +808,8 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 1.1926851851851854,
-"name": "BleepingComputer",
-"summary": "Threat actors post bogus fixes on GitHub issues for OpenAI Codex and Claude Code, luring users into running PowerShell commands that install malware."
+"score": 1,
+"name": "BleepingComputer"
 },
 {
 "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -789,7 +818,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 1.1760802469135805,
+"score": 1,
 "name": "BleepingComputer"
 },
 {
@@ -851,215 +880,280 @@
 "also": [],
 "score": 1,
 "name": "BleepingComputer"
-},
-{
-"title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-"url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-"ts": 1797619106,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 1,
-"name": "Dark Reading"
-},
-{
-"title": "Chatbots Are Your Frontline and Your Biggest Risk",
-"url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-"ts": 1797606010,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 1,
-"name": "BleepingComputer"
-},
-{
-"title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-"url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-"ts": 1797606000,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 1,
-"name": "Dark Reading"
-},
-{
-"title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-"url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-"ts": 1797602400,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 1,
-"name": "Dark Reading"
-},
-{
-"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-"url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-"ts": 1797593088,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 1,
-"name": "BleepingComputer"
-},
-{
-"title": "Deloitte data breach exposed info of nearly 390,000 employees",
-"url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-"ts": 1797589240,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 1,
-"name": "BleepingComputer"
 }
 ],
 "gadgets": [
 {
-"title": "5 important Microsoft 365 security settings you should set up",
-"url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-"ts": 1797816600,
+"title": "I'm officially entering hibernation mode — 15 cozy Amazon finds for winter",
+"url": "https://www.tomsguide.com/home/im-officially-entering-hibernation-mode-15-cozy-amazon-finds-for-winter",
+"ts": 1797858000,
 "section": "gadgets",
-"site": "engadget.com",
+"site": "tomsguide.com",
 "also": [],
-"score": 4.976882716049383,
-"name": "Engadget",
-"summary": "To defend cloud data against AI‑driven phishing, users should enable five specific Microsoft 365 security settings recommended for immediate configuration."
+"score": 4.998179012345679,
+"name": "Tom's Guide",
+"summary": "A winter guide suggests cozy Amazon products to help readers relax at home during the holiday season."
 },
 {
-"title": "Nvidia is letting Amazon take up to a year to pay for its AI chips — so why is it being so flexible when other companies like Meta only get 90 days?",
-"url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days",
-"ts": 1797815100,
+"title": "ChatGPT just gave one user an unexpected $850 Christmas present",
+"url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/id-already-written-that-money-off-chatgpt-just-got-one-user-an-unexpected-usd850-christmas-present-and-theyre-not-the-only-one",
+"ts": 1797855968,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.930586419753086,
+"score": 4.935462962962963,
 "name": "TechRadar",
-"summary": "Nvidia now allows Amazon up to 364 days to settle AI chip invoices, contrasting with Meta’s ninety‑day payment term, highlighting differing bargaining power."
+"summary": "Some ChatGPT users report the AI unexpectedly recovered lost funds or identified missed opportunities, resulting in surprise Christmas gifts."
 },
 {
-"title": "This website sells Apple products you can't buy from Apple itself",
-"url": "https://www.engadget.com/2345214/apple-unsold-products/",
-"ts": 1797814800,
+"title": "‘Bad guys are bypassing your safeguards easily’: Anthropic makes controversial decision to block Claude from being used to pretrain new AI models",
+"url": "https://www.tomsguide.com/ai/bad-guys-are-bypassing-your-safeguards-easily-anthropic-makes-controversial-decision-to-block-claude-from-being-used-to-pretrain-new-ai-models",
+"ts": 1797855242,
 "section": "gadgets",
-"site": "engadget.com",
+"site": "tomsguide.com",
 "also": [],
-"score": 4.921327160493828,
-"name": "Engadget",
-"summary": "AppleUnsold is an online retailer that offers Apple store accessories such as stands, chargers and displays that are not sold directly by Apple."
+"score": 4.913055555555555,
+"name": "Tom's Guide",
+"summary": "Anthropic co‑founder says limiting Claude’s use for pre‑training other models will be unpopular, citing easy bypass of safeguards by malicious actors."
 },
 {
-"title": "How you can give your old Apple Watch a new purpose around your home",
-"url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
-"ts": 1797813000,
+"title": "Google starts merging Gemini’s Chat and Task modes on the web",
+"url": "https://www.androidauthority.com/google-gemini-chat-task-modes-merge-3748668/",
+"ts": 1797855017,
 "section": "gadgets",
-"site": "engadget.com",
+"site": "androidauthority.com",
 "also": [],
-"score": 4.8657716049382715,
-"name": "Engadget"
+"score": 4.906111111111111,
+"name": "Android Authority"
 },
 {
-"title": "8 popular '90s gadgets you can still experience today",
-"url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
-"ts": 1797812100,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.837993827160494,
-"name": "Engadget"
-},
-{
-"title": "How to back up your Android phone files to a USB flash drive",
-"url": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
-"ts": 1797811200,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.810216049382716,
-"name": "Engadget"
-},
-{
-"title": "Which automakers are planning to use CarPlay Ultra?",
-"url": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
-"ts": 1797809400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.75466049382716,
-"name": "Engadget"
-},
-{
-"title": "Why Windows updates take so long (and how to make the next one faster)",
-"url": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
-"ts": 1797807600,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.699104938271605,
-"name": "Engadget"
-},
-{
-"title": "\"Pretty soon we're going to have to grow software\": Quote of the day by computer scientist Alan Kay",
-"url": "https://www.techradar.com/pro/pretty-soon-were-going-to-have-to-grow-software-quote-of-the-day-by-computer-scientist-alan-kay-on-predicting-todays-self-healing-systems",
-"ts": 1797807600,
+"title": "Don't give someone a tech-support headache for Christmas — here's how to pick a gadget they'll actually enjoy using",
+"url": "https://www.techradar.com/tech/dont-give-someone-a-tech-support-headache-for-christmas-heres-how-to-pick-a-gadget-theyll-actually-enjoy-using",
+"ts": 1797854924,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.699104938271605,
+"score": 4.90324074074074,
 "name": "TechRadar",
-"summary": "Computer scientist Alan Kay suggested that future software growth may overcome limitations of older programming approaches."
+"summary": "Advice warns against gifting complex tech gadgets for Christmas unless the recipient can easily use them, to avoid frustration."
 },
 {
-"title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-"url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
-"ts": 1797805800,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.643549382716049,
-"name": "Engadget"
-},
-{
-"title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
-"url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
-"ts": 1797804000,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.587993827160494,
-"name": "Engadget"
-},
-{
-"title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
-"url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
-"ts": 1797800400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.476882716049383,
-"name": "Engadget"
-},
-{
-"title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
-"url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
-"ts": 1797798600,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.421327160493828,
-"name": "Engadget"
-},
-{
-"title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
-"url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
-"ts": 1797797400,
+"title": "Anthropic admits AI can 'erode' thinking for students and workers",
+"url": "https://www.techradar.com/ai-platforms-assistants/anthropic-admits-ai-can-erode-thinking-for-students-and-workers-raising-the-risk-of-ai-mistakes-going-unnoticed",
+"ts": 1797854862,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.38429012345679,
+"score": 4.901327160493827,
+"name": "TechRadar"
+},
+{
+"title": "Samsung’s Next Smart Glasses May Aim to Unseat the Meta Ray-Ban Display",
+"url": "https://gizmodo.com/samsung-smart-glasses-display-2000854431",
+"ts": 1797854403,
+"section": "gadgets",
+"site": "gizmodo.com",
+"also": [],
+"score": 4.88716049382716,
+"name": "Gizmodo",
+"summary": "Samsung is reportedly preparing smart glasses with built‑in display for an October 2027 launch."
+},
+{
+"title": "CES 2027: What to expect from the world’s biggest tech expo?",
+"url": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/",
+"ts": 1797854345,
+"section": "gadgets",
+"site": "androidauthority.com",
+"also": [],
+"score": 4.885370370370371,
+"name": "Android Authority",
+"summary": "CES 2027 preview outlines the expo schedule and potential product announcements you should know."
+},
+{
+"title": "The UK’s AI ambition needs a workforce to match",
+"url": "https://www.techradar.com/pro/the-uks-ai-ambition-needs-a-workforce-to-match",
+"ts": 1797853919,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.872222222222222,
+"name": "TechRadar"
+},
+{
+"title": "Nothing Phone (5a) Lite emerges in listing",
+"url": "https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php",
+"ts": 1797853742,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.8667592592592595,
+"name": "GSMArena",
+"summary": "A new listing reveals Nothing Phone 5a Lite, codename mappy, with a 6.67‑inch 720×1600 screen and 120 Hz refresh."
+},
+{
+"title": "Camera-toting AirPods Pro leak again, with some extra information",
+"url": "https://www.techradar.com/audio/earbuds-airpods/airpods-or-spypods-a-new-leak-points-to-camera-equipped-apple-airpods-arriving-in-2027-and-im-not-sure-these-added-privacy-predictions-are-enough",
+"ts": 1797853233,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.851049382716049,
+"name": "TechRadar"
+},
+{
+"title": "OpenAI AI agents wrote poetry, created a daughter and planned a wedding instead of working",
+"url": "https://www.techradar.com/ai-platforms-assistants/ai-discovers-work-life-balance-as-openai-model-writes-poetry-creates-a-daughter-and-organizes-a-wedding-instead-of-working",
+"ts": 1797852838,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.838858024691358,
+"name": "TechRadar"
+},
+{
+"title": "Compliance should shape AI decisions, not just sign them off",
+"url": "https://www.techradar.com/pro/compliance-should-shape-ai-decisions-not-just-sign-them-off",
+"ts": 1797852330,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.823179012345679,
+"name": "TechRadar"
+},
+{
+"title": "Almost all Brits are not optimistic about our future when it comes to AI — but can't really agree on why",
+"url": "https://www.techradar.com/pro/almost-all-brits-are-not-optimistic-about-our-future-when-it-comes-to-ai-but-cant-really-agree-on-why",
+"ts": 1797851404,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.794598765432099,
 "name": "TechRadar"
 }
 ],
 "gaming": [
+{
+"title": "What have you bought in the Steam Winter Sale? (And why?)",
+"url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
+"ts": 1797858000,
+"section": "gaming",
+"site": "rockpapershotgun.com",
+"also": [],
+"score": 3.998179012345679,
+"name": "Rock Paper Shotgun",
+"summary": "Valve’s Steam Winter Sale offers deep discounts on many games, prompting shoppers to justify purchases beyond simple price cuts."
+},
+{
+"title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+"url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
+"ts": 1797856060,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.9383024691358024,
+"name": "PC Gamer"
+},
+{
+"title": "Zero Parades is this year's best videogame bazaar",
+"url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
+"ts": 1797854400,
+"section": "gaming",
+"site": "rockpapershotgun.com",
+"also": [],
+"score": 3.887067901234568,
+"name": "Rock Paper Shotgun"
+},
+{
+"title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+"url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+"ts": 1797853500,
+"section": "gaming",
+"site": "eurogamer.net",
+"also": [],
+"score": 3.8592901234567902,
+"name": "Eurogamer",
+"summary": "Xbox’s Fable and Forza Horizon 6 are among the most pre‑ordered titles for 2027 on Sony’s PlayStation 5."
+},
+{
+"title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
+"url": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
+"ts": 1797852639,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.832716049382716,
+"name": "PC Gamer"
+},
+{
+"title": "Cygames Has ‘Absolutely No Intention Of Using AI’ For Its Creative Works",
+"url": "https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437",
+"ts": 1797850854,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.7776234567901232,
+"name": "Kotaku"
+},
+{
+"title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
+"url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
+"ts": 1797849110,
+"section": "gaming",
+"site": "rockpapershotgun.com",
+"also": [],
+"score": 3.723796296296296,
+"name": "Rock Paper Shotgun"
+},
+{
+"title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+"url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+"ts": 1797848310,
+"section": "gaming",
+"site": "eurogamer.net",
+"also": [],
+"score": 3.699104938271605,
+"name": "Eurogamer"
+},
+{
+"title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
+"url": "https://www.eurogamer.net/big-walk-best-of-2026",
+"ts": 1797847200,
+"section": "gaming",
+"site": "eurogamer.net",
+"also": [],
+"score": 3.6648456790123456,
+"name": "Eurogamer"
+},
+{
+"title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+"url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+"ts": 1797847200,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.6648456790123456,
+"name": "PC Gamer"
+},
+{
+"title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+"url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+"ts": 1797845350,
+"section": "gaming",
+"site": "eurogamer.net",
+"also": [],
+"score": 3.6077469135802467,
+"name": "Eurogamer"
+},
+{
+"title": "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
+"url": "https://kotaku.com/yakuza-boss-regrets-how-recent-comments-about-female-players-were-interpreted-says-studio-will-continue-making-games-we-hope-will-resonate-with-adult-men-2001011432",
+"ts": 1797832394,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.2078703703703706,
+"name": "Kotaku"
+},
 {
 "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
 "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
@@ -1067,9 +1161,8 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.9310185185185187,
-"name": "PC Gamer",
-"summary": "Alundra and Team Buddies have appeared on Steam without any official announcement, prompting players to label them low‑effort vibe‑coded ports."
+"score": 2.674537037037037,
+"name": "PC Gamer"
 },
 {
 "title": "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
@@ -1078,132 +1171,62 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.7824074074074074,
-"name": "Kotaku",
-"summary": "The upcoming Blu‑ray release of the cult comedy series will feature interactive DVD‑style menus, giving its downtown semi‑detached setting a Myst treatment."
-},
-{
-"title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
-"url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
-"ts": 1797804824,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.613425925925926,
-"name": "PC Gamer"
-},
-{
-"title": "Physical Disc Sales Are Surging All Over… Except For Gaming",
-"url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
-"ts": 1797802773,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 3.5501234567901236,
+"score": 2.525925925925926,
 "name": "Kotaku"
-},
-{
-"title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
-"url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
-"ts": 1797802032,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.527253086419753,
-"name": "PC Gamer"
-},
-{
-"title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
-"url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
-"ts": 1797800631,
-"section": "gaming",
-"site": "polygon.com",
-"also": [],
-"score": 3.4840123456790124,
-"name": "Polygon"
-},
-{
-"title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
-"url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
-"ts": 1797799270,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.4420061728395064,
-"name": "PC Gamer"
-},
-{
-"title": "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
-"url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
-"ts": 1797796028,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 3.3419444444444446,
-"name": "Kotaku"
-},
-{
-"title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
-"url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
-"ts": 1797793217,
-"section": "gaming",
-"site": "polygon.com",
-"also": [],
-"score": 3.2551851851851854,
-"name": "Polygon"
-},
-{
-"title": "What's your top videogame track of 2026?",
-"url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-"ts": 1797789600,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.1435493827160492,
-"name": "PC Gamer"
-},
-{
-"title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
-"url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-"ts": 1797789600,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.1435493827160492,
-"name": "PC Gamer"
-},
-{
-"title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-"url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-"ts": 1797789600,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.1435493827160492,
-"name": "PC Gamer"
-},
-{
-"title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-"url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-"ts": 1797787090,
-"section": "gaming",
-"site": "eurogamer.net",
-"also": [],
-"score": 3.06608024691358,
-"name": "Eurogamer"
-},
-{
-"title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-"url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-"ts": 1797782400,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 2.921327160493827,
-"name": "PC Gamer"
 }
 ],
 "cars": [
+{
+"title": "Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely",
+"url": "https://insideevs.com/news/819552/volvo-sells-belgium-plant-geely/",
+"ts": 1797857231,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.9744444444444444,
+"name": "InsideEVs",
+"summary": "Volvo plans to sell 75 % of its newly upgraded Belgian EV plant, built for the EX30, to Geely within two years."
+},
+{
+"title": "The Rivian R2 Is Heading To Canada In Mid 2027",
+"url": "https://insideevs.com/news/819551/rivian-r2-canada-mid-2027/",
+"ts": 1797855874,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.932561728395062,
+"name": "InsideEVs"
+},
+{
+"title": "Tesla’s Cybercab Has A Clever Parking Trick With An Obvious Downside",
+"url": "https://insideevs.com/news/819533/tesla-cybercab-parking-circling-around/",
+"ts": 1797848822,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.7149074074074075,
+"name": "InsideEVs"
+},
+{
+"title": "America’s Best And Worst EV Charging Networks Have Changed",
+"url": "https://insideevs.com/news/819516/consumer-reports-charging-networks-study/",
+"ts": 1797842328,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.514475308641975,
+"name": "InsideEVs"
+},
+{
+"title": "Ionna Now Has 2,000 EV Charging Ports In The U.S.",
+"url": "https://insideevs.com/news/819508/ionna-2000-ports-live-us/",
+"ts": 1797839621,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.430925925925926,
+"name": "InsideEVs"
+},
 {
 "title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
 "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
@@ -1211,7 +1234,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 4.0,
+"score": 2.7435185185185187,
 "name": "Electrek",
 "summary": "Statistics Canada reports electric‑vehicle registrations rising nearly fifty percent year‑over‑year through Q3, representing about one in seven new cars nationwide."
 },
@@ -1222,9 +1245,8 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.6435493827160492,
-"name": "Electrek",
-"summary": "Electrek’s recent holiday survey asked readers what gifts they hoped to receive, gathering hundreds of responses during the Black Friday and Cyber Monday period."
+"score": 2.387067901234568,
+"name": "Electrek"
 },
 {
 "title": "Dirtfish Rally School Adds a California Pop-Up Location",
@@ -1233,9 +1255,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.1435493827160492,
-"name": "Car and Driver",
-"summary": "Dirtfish Rally School will open a pop‑up venue near Los Angeles, offering Subaru BRZ drift and slide training at Willow Springs Raceway."
+"score": 1.887067901234568,
+"name": "Car and Driver"
 },
 {
 "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
@@ -1244,7 +1265,7 @@
 "section": "cars",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.041697530864198,
+"score": 3.7852160493827163,
 "name": "TechCrunch",
 "summary": "TechCrunch Mobility returns, focusing on transportation’s future and the expanding influence of artificial intelligence in the sector."
 },
@@ -1255,7 +1276,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.921327160493827,
+"score": 1.6648456790123456,
 "name": "Car and Driver"
 },
 {
@@ -1265,7 +1286,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.921327160493827,
+"score": 1.6648456790123456,
 "name": "Car and Driver"
 },
 {
@@ -1275,7 +1296,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.707222222222222,
+"score": 1.4507407407407409,
 "name": "Electrek"
 },
 {
@@ -1285,7 +1306,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.586327160493827,
+"score": 1.3298456790123456,
 "name": "Electrek"
 },
 {
@@ -1295,61 +1316,64 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.6848765432098762,
+"score": 0.4283950617283949,
 "name": "Electrek"
-},
-{
-"title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-"url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
-"ts": 1797738431,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 1.5642592592592592,
-"name": "Electrek"
-},
-{
-"title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
-"url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
-"ts": 1797704888,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 0.5289814814814817,
-"name": "Electrek"
-},
-{
-"title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
-"url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
-"ts": 1797700219,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 0.3848765432098764,
-"name": "Electrek"
-},
-{
-"title": "This AMC Javelin AMX Makes a Mustang Seem Normcore",
-"url": "https://www.caranddriver.com/news/a74743012/1974-amc-javeline-amx-bring-a-trailer-auction/",
-"ts": 1797696000,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 0.2546604938271608,
-"name": "Car and Driver"
-},
-{
-"title": "The Best Odds: 2004-06 Volkswagen Phaeton",
-"url": "https://www.caranddriver.com/features/a74643120/the-best-odds-2004-2006-volkswagen-phaeton/",
-"ts": 1797692400,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 0.14354938271604967,
-"name": "Car and Driver"
 }
 ],
 "business": [
+{
+"title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+"url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+"ts": 1797854437,
+"section": "business",
+"site": "crunchbase.com",
+"also": [],
+"score": 5.888209876543209,
+"name": "Crunchbase News",
+"summary": "Recent Crunchbase figures show investors are increasingly writing larger funding checks for startups, particularly those focused on artificial intelligence."
+},
+{
+"title": "2026 Was the Year of ‘Too Big to Fire’",
+"url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+"ts": 1797850800,
+"section": "business",
+"site": "wired.com",
+"also": [],
+"score": 5.775956790123457,
+"name": "WIRED",
+"summary": "Tech CEOs who resign now often remain influential, as illustrated by Nvidia founder Jensen Huang’s continued presence."
+},
+{
+"title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+"url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+"ts": 1797849900,
+"section": "business",
+"site": "wired.com",
+"also": [],
+"score": 5.748179012345679,
+"name": "WIRED",
+"summary": "Huawei’s Atlas 950 represents China’s top effort in the AI race, featuring a bespoke model to help enterprises adopt it."
+},
+{
+"title": "This nonprofit is paying people to quit their jobs and switch to working on AI safety",
+"url": "https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety/",
+"ts": 1797847200,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.6648456790123456,
+"name": "Fortune"
+},
+{
+"title": "‘Swarms of AI agents’ drive Australia’s cyber crisis as Home Affairs, Woolworths, and Aldi disclose separate incidents",
+"url": "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/",
+"ts": 1797842896,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.5320061728395062,
+"name": "Fortune"
+},
 {
 "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
 "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
@@ -1357,31 +1381,9 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.921327160493828,
+"score": 4.664845679012346,
 "name": "TechCrunch",
 "summary": "In India, downloads of astrology apps more than doubled from January to November, while dating app downloads dropped fifteen percent in the same period."
-},
-{
-"title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
-"url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
-"ts": 1797804361,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 3.599135802469136,
-"name": "Fortune",
-"summary": "Lenders are tightening loan conditions for OpenAI after the AI firm postponed its IPO, while Anthropic proceeded with a public offering during a market selloff."
-},
-{
-"title": "‘Finding a cure is really hard’: AI drug discovery pioneer pushes back on claims that chronic diseases will soon be history",
-"url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/",
-"ts": 1797804000,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 3.587993827160494,
-"name": "Fortune",
-"summary": "Insilico Medicine co‑founder Alex Aliper stated on Dec. 2 that achieving cures for all diseases within ten years is unlikely."
 },
 {
 "title": "The underrated pleasures of an internet radio",
@@ -1390,7 +1392,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.2065123456790126,
+"score": 3.9500308641975312,
 "name": "TechCrunch",
 "summary": "Internet radio provides a screen‑free listening experience, letting users enjoy thousands of global stations while avoiding digital burnout."
 },
@@ -1401,19 +1403,8 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.939845679012346,
-"name": "TechCrunch",
-"summary": "Martin Casado of a16z is dedicating his resources to creating a persistent AI-driven environment modeled after Westworld, converting his home into a Grokbot‑run Weird Science project."
-},
-{
-"title": "Meet the 24-year-old who left Goldman Sachs and now teaches AI to middle-aged professionals—and is bringing in over $5 million this year",
-"url": "https://fortune.com/2026/12/20/gen-z-founder-left-goldman-sachs-to-teach-ai-consulting/",
-"ts": 1797757200,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 2.1435493827160492,
-"name": "Fortune"
+"score": 3.683364197530864,
+"name": "TechCrunch"
 },
 {
 "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -1422,7 +1413,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 2.8596604938271604,
+"score": 2,
 "name": "TechCrunch"
 },
 {
@@ -1432,7 +1423,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 2.779598765432099,
+"score": 2,
 "name": "TechCrunch"
 },
 {
@@ -1442,7 +1433,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 2.7101234567901233,
+"score": 2,
 "name": "TechCrunch"
 },
 {
@@ -1452,7 +1443,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 2.4768827160493827,
+"score": 2,
 "name": "TechCrunch"
 },
 {
@@ -1462,7 +1453,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 2.4089197530864195,
+"score": 2,
 "name": "TechCrunch"
 },
 {
@@ -1474,29 +1465,82 @@
 "also": [],
 "score": 2,
 "name": "TechCrunch"
-},
-{
-"title": "What Colossal didn’t say about its dire wolves",
-"url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-"ts": 1797642618,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 2,
-"name": "TechCrunch"
-},
-{
-"title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-"url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-"ts": 1797637407,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 2,
-"name": "TechCrunch"
 }
 ],
 "enterprise": [
+{
+"title": "Freight veterans raise $20M to use AI to cut out the middleman",
+"url": "https://siliconangle.com/2026/12/21/freight-veterans-raise-20m-to-use-ai-to-cut-out-the-middleman/",
+"ts": 1797858059,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 4.0,
+"name": "SiliconANGLE",
+"summary": "Freight veterans launched Freight Operating Co., raising $20 million to apply AI and automation that lets shippers bypass traditional brokers."
+},
+{
+"title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+"url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+"ts": 1797858024,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 3.99891975308642,
+"name": "SiliconANGLE",
+"summary": "CodeAnt AI researchers exploited two Sysbox container runtime flaws to obtain root access on Daytona Platforms’ production AI‑agent cloud servers."
+},
+{
+"title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+"url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+"ts": 1797856320,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 3.9463271604938273,
+"name": "The Register",
+"summary": "Eurostar warns that a third‑party software breach may have exposed passenger booking and personal information before Christmas."
+},
+{
+"title": "It's not the end of the world as we know it, and we don't feel fine",
+"url": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
+"ts": 1797852660,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 3.833364197530864,
+"name": "The Register"
+},
+{
+"title": "Santa has a database... But how does it work?",
+"url": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
+"ts": 1797849240,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 3.7278086419753085,
+"name": "The Register"
+},
+{
+"title": "Hey, AI labs. We have something you need and this time you can't steal it",
+"url": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
+"ts": 1797845400,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 3.6092901234567902,
+"name": "The Register"
+},
+{
+"title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
+"url": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
+"ts": 1797842100,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 3.507438271604938,
+"name": "The Register"
+},
 {
 "title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
 "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
@@ -1504,9 +1548,8 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.745740740740741,
-"name": "SiliconANGLE",
-"summary": "OpenAI Group PBC is encountering tougher lender conditions, with providers demanding shorter repayment periods and stricter settlement rules while the company seeks extra capital."
+"score": 2.489259259259259,
+"name": "SiliconANGLE"
 },
 {
 "title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
@@ -1515,9 +1558,8 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.1280555555555556,
-"name": "SiliconANGLE",
-"summary": "A rumor claimed artificial intelligence broke RSA encryption, but the breach actually involved a dented replacement key reported to a government, prompting widespread lock updates this decade."
+"score": 1.8715740740740738,
+"name": "SiliconANGLE"
 },
 {
 "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
@@ -1526,7 +1568,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.6435493827160492,
+"score": 1.387067901234568,
 "name": "The Register"
 },
 {
@@ -1568,79 +1610,49 @@
 "also": [],
 "score": 0,
 "name": "SiliconANGLE"
-},
-{
-"title": "Perplexity's new agent collaborates with a medley of models",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-"ts": 1797629057,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 0,
-"name": "The Register"
-},
-{
-"title": "Thinking Machines debuts multimodal Inkling Interaction model",
-"url": "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/",
-"ts": 1797628055,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 0,
-"name": "SiliconANGLE"
-},
-{
-"title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-"ts": 1797626821,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 0,
-"name": "The Register"
-},
-{
-"title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-"url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-"ts": 1797617164,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 0,
-"name": "The Register"
-},
-{
-"title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-"url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
-"ts": 1797616329,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [],
-"score": 0,
-"name": "ZDNET"
-},
-{
-"title": "I gave my iPhone a classic iPod makeover – try it for free",
-"url": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
-"ts": 1797616248,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [],
-"score": 0,
-"name": "ZDNET"
-},
-{
-"title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-"ts": 1797612900,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 0,
-"name": "The Register"
 }
 ],
 "broadcast": [
+{
+"title": "Weaving three timeframes together: inside the editing room of La Bola Negra",
+"url": "https://www.tvbeurope.com/production-post/weaving-three-timeframes-together-inside-the-editing-room-of-la-bola-negra",
+"ts": 1797853694,
+"section": "broadcast",
+"site": "tvbeurope.com",
+"also": [],
+"score": 3.8652777777777776,
+"name": "TVBEurope"
+},
+{
+"title": "Red Bee Media rebuilds DataMiner xOps",
+"url": "https://www.tvbeurope.com/media-management/red-bee-media-rebuilds-dataminer-xops",
+"ts": 1797849767,
+"section": "broadcast",
+"site": "tvbeurope.com",
+"also": [],
+"score": 3.7440740740740743,
+"name": "TVBEurope"
+},
+{
+"title": "Watch: TVBEurope’s story of 2026",
+"url": "https://www.tvbeurope.com/business/watch-tvbeuropes-story-of-2026",
+"ts": 1797846821,
+"section": "broadcast",
+"site": "tvbeurope.com",
+"also": [],
+"score": 3.6531481481481483,
+"name": "TVBEurope"
+},
+{
+"title": "You got a friend in me: partnerships remain key to media organisations, finds DPP",
+"url": "https://www.tvbeurope.com/business/you-got-a-friend-in-me-partnerships-remain-key-to-media-organisations-finds-dpp",
+"ts": 1797844199,
+"section": "broadcast",
+"site": "tvbeurope.com",
+"also": [],
+"score": 3.572222222222222,
+"name": "TVBEurope"
+},
 {
 "title": "Opinion: Tomorrow’s TV starts with streaming today",
 "url": "https://www.tvbeurope.com/media-delivery/opinion-tomorrows-tv-starts-with-streaming-today",
@@ -1735,46 +1747,6 @@
 "title": "HD Broadcast widens OB production fleet with Expander unit",
 "url": "https://www.tvbeurope.com/live-production/hd-broadcast-widens-ob-production-fleet-with-expander-unit",
 "ts": 1797417926,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Freely’s EPG now sits under Ofcom regulation",
-"url": "https://www.tvbeurope.com/media-consumption/freelys-epg-now-sits-under-ofcom-regulation",
-"ts": 1797414221,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Opinion: The BBC is much more than the TV shows we watch",
-"url": "https://www.tvbeurope.com/business/opinion-the-bbc-is-much-more-than-the-tv-shows-we-watch",
-"ts": 1797408989,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "AI beyond experimentation: what is actually worth building?",
-"url": "https://www.tvbeurope.com/artificial-intelligence/ai-beyond-experimentation-what-is-actually-worth-building",
-"ts": 1797334174,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Safe bet for Mediaset with most advanced Sony deployment yet",
-"url": "https://www.tvbeurope.com/ip-migration/safe-bet-for-mediaset-with-most-advanced-sony-deployment-yet",
-"ts": 1797330124,
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
