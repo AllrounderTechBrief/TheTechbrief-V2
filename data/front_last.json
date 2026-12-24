@@ -23,7 +23,7 @@
 "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government"
 }
 ],
-"score": 15.693765432098765,
+"score": 15.377993827160495,
 "name": "TechCrunch",
 "summary": "Sam Altman says AI safety needs federal attention, noting models now outperform humans in certain key areas."
 }
@@ -42,9 +42,26 @@
 "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/"
 }
 ],
-"score": 10.277623456790124,
+"score": 9.96185185185185,
 "name": "The Verge",
 "summary": "A Dutch court ordered Meta to stop selling its smart glasses nationwide, citing missing privacy safeguards and GDPR violations in camera footage processing."
+},
+{
+"title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+"url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+"ts": 1798119926,
+"section": "business",
+"site": "techcrunch.com",
+"also": [
+{
+"site": "theregister.com",
+"name": "The Register",
+"url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
+}
+],
+"score": 9.092438271604937,
+"name": "TechCrunch",
+"summary": "A Dutch court prohibited the sale of Meta’s camera-equipped glasses, saying they record without users being able to opt out, raising privacy concerns."
 },
 {
 "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -59,26 +76,9 @@
 "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
 }
 ],
-"score": 8.084104938271604,
+"score": 7.7683333333333335,
 "name": "BleepingComputer",
 "summary": null
-},
-{
-"title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-"url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-"ts": 1798049530,
-"section": "business",
-"site": "techcrunch.com",
-"also": [
-{
-"site": "siliconangle.com",
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/"
-}
-],
-"score": 7.235493827160494,
-"name": "TechCrunch",
-"summary": "Palo Alto Networks said acquiring Terra Security will let organizations patch vulnerabilities before AI attackers exploit them."
 }
 ],
 "ai": [
@@ -89,7 +89,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.101851851851851,
+"score": 5.78608024691358,
 "name": "WIRED",
 "summary": "The public now embraces AI‑generated memes and videos, showing growing fascination with synthetic online content."
 },
@@ -100,7 +100,7 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 5.9907407407407405,
+"score": 5.674969135802469,
 "name": "MIT Technology Review",
 "summary": "While Louis Hyman relaxed on an Ocean City beach, Anthropic’s Claude organized a conference for over 1,600 AI participants."
 },
@@ -179,7 +179,7 @@
 "section": "gadgets",
 "site": "theverge.com",
 "also": [],
-"score": 6.87962962962963,
+"score": 6.563858024691358,
 "name": "The Verge",
 "summary": "Rabbit refreshed its R1 AI gadget with OS3, an agentic operating system dubbed a rebirth, previously released for macOS, Windows and Linux."
 },
@@ -190,7 +190,7 @@
 "section": "gadgets",
 "site": "theverge.com",
 "also": [],
-"score": 6.601851851851852,
+"score": 6.28608024691358,
 "name": "The Verge",
 "summary": "Aqara’s Thermostat Hub W200 is discounted to $119.99, a $40 reduction, available on Amazon only until the end of today."
 },
@@ -207,66 +207,77 @@
 "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/"
 }
 ],
-"score": 6.26216049382716,
+"score": 5.9463888888888885,
 "name": "Android Authority"
 },
 {
-"title": "You Don’t Need AI to Fix Your Stupid Smart TV",
-"url": "https://www.cnet.com/tech/home-entertainment/using-ai-to-vibe-code-your-tv-is-stupid/",
-"ts": 1798138694,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.987469135802469,
-"name": "CNET",
-"summary": "The article argues that annoying ads and tracking in smart TV interfaces are not solved by AI solutions."
-},
-{
-"title": "This custom ROM wants to make everyday Android apps work better on E-Ink screens",
-"url": "https://www.androidauthority.com/bookedos-android-17-e-ink-custom-rom-3749910/",
-"ts": 1798135674,
+"title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
+"url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
+"ts": 1798149184,
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.894259259259259,
+"score": 4.9954629629629625,
 "name": "Android Authority",
-"summary": "A custom ROM introduces a display engine that reduces ghosting and speeds up scrolling on E‑Ink screens."
+"summary": "Samsung’s upcoming Galaxy Store may use AI to summarize app functions before download, a feature spotted in the One UI 9.5 beta and possibly launching with the Galaxy S27."
 },
 {
-"title": "My top 5 phones of 2026 - Ivan",
-"url": "https://www.gsmarena.com/my_top_5_phones_of_2026__ivan-news-75915.php",
-"ts": 1798135262,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.881543209876543,
-"name": "GSMArena",
-"summary": "Ivan shares his top five phones of 2026, noting a shift toward premium Chinese models and exclusive use of Chinese foldables."
-},
-{
-"title": "The 7 best-reviewed phones, tablets, and accessories of 2026",
-"url": "https://www.techradar.com/phones/7-highest-scoring-phones-tablets-and-accessories-of-2026-from-the-iphone-18-pro-to-the-iniu-snapgo-air",
-"ts": 1798135200,
+"title": "'This new AI risk solidifies the need to move to PQC more quickly': Microsoft says stronger cryptography could be the key to staying safe from AI-boosted cyberattacks — and moves its target for building 'quantum-safe' products to the end of 2027",
+"url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+"ts": 1798146300,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.87962962962963,
+"score": 4.906450617283951,
 "name": "TechRadar",
-"summary": "The guide lists the highest‑rated phones, tablets, power banks, trackers and gimbals released in 2026."
+"summary": "Microsoft moved its quantum‑safe cryptography target to the end of 2027, citing AI‑driven threats that could weaken current encryption methods."
 },
 {
-"title": "Stop Using ChatGPT for These 11 Tasks",
-"url": "https://www.cnet.com/tech/services-and-software/11-ways-chatgpt-is-completely-and-utterly-unreliable/",
-"ts": 1798134417,
+"title": "4 new Tesla models making their debut in 2027",
+"url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+"ts": 1798146000,
 "section": "gadgets",
-"site": "cnet.com",
+"site": "engadget.com",
 "also": [],
-"score": 4.855462962962963,
-"name": "CNET",
-"summary": "The guide warns against using ChatGPT for eleven specific tasks, despite its usefulness for other holiday checklist items."
+"score": 4.897191358024692,
+"name": "Engadget",
+"summary": "Tesla plans to introduce four new 2027 models, including minor updates, a new variant, a brand‑new vehicle, and the final version of a controversial model."
+},
+{
+"title": "Samsung's smart ring patent fight with Oura just got pushed into next year",
+"url": "https://www.gsmarena.com/samsungs_smart_ring_patent_fight_with_oura_just_got_pushed_into_next_year-news-76052.php",
+"ts": 1798144262,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.843549382716049,
+"name": "GSMArena",
+"summary": "The US International Trade Commission delayed the first ruling on Oura’s patent infringement claim against Samsung’s Galaxy Ring to January 11, 2027, with the final decision now set for May 11, 2027."
+},
+{
+"title": "Two astronauts conduct surprise space station repair on Christmas Eve",
+"url": "https://mashable.com/science/iss-spacewalk-stuck-clamp-cooling-pump",
+"ts": 1798142872,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.800648148148149,
+"name": "Mashable",
+"summary": "During a Christmas Eve spacewalk, astronauts repaired a stuck clamp and replaced a failed ammonia cooling pump on the ISS, with additional walks planned."
 }
 ],
 "security": [
+{
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"ts": 1798144545,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.852283950617284,
+"name": "BleepingComputer",
+"summary": "NHG Health in Singapore reported a breach affecting about 1.1 million individuals, and the health minister suggested attackers may have employed AI tools."
+},
 {
 "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
 "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
@@ -274,7 +285,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 4.4907407407407405,
+"score": 4.174969135802469,
 "name": "Dark Reading",
 "summary": "Routine security habits that feel dull become the simplest actions for employees, making a strong security culture possible."
 },
@@ -285,7 +296,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.436512345679013,
+"score": 4.120740740740741,
 "name": "BleepingComputer",
 "summary": "Hackers accessed a third‑party cloud analytics platform used by KFC Japan, potentially exposing personal data of up to 17.45 million app users."
 },
@@ -296,20 +307,9 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 4.436203703703704,
+"score": 4.120432098765432,
 "name": "Dark Reading",
 "summary": "Artificial intelligence has increased reported software vulnerabilities, but experts remain divided on whether this will translate into more actual security breaches."
-},
-{
-"title": "MongoDB warns of critical flaw enabling admin password resets",
-"url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-"ts": 1798105791,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 3.9719444444444445,
-"name": "BleepingComputer",
-"summary": "MongoDB disclosed a critical Ops Manager vulnerability that may let attackers reset the Global Owner password and obtain full administrative rights."
 }
 ],
 "space": [
@@ -323,7 +323,7 @@
 "credit": "Image: NASA",
 "credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
-"score": 0.9814814814814814,
+"score": 0.6657098765432097,
 "name": "NASA",
 "summary": "NASA astronaut Anil Menon shared a low‑Earth‑orbit photo on X on December 17, 2026, captioned that it felt like Christmas up there.",
 "image": "assets/front/087fd2994b297b.jpg"
@@ -358,9 +358,20 @@
 "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
 }
 ],
-"score": 5.2908333333333335,
+"score": 4.975061728395062,
 "name": "Electrek",
 "summary": "Tesla says its $29,990 Cybercab drove itself to a private buyer in Austin, echoing a similar autonomous delivery performed with a Model Y in 2025."
+},
+{
+"title": "Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level",
+"url": "https://www.caranddriver.com/news/a74790942/2028-hyundai-santa-fe-korea-details/",
+"ts": 1798143028,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.805462962962963,
+"name": "Car and Driver",
+"summary": "Hyundai unveiled details for the 2028 Santa Fe, featuring a refreshed design and new trim options while retaining existing powertrain choices."
 },
 {
 "title": "Bugatti Exec Explains How Clients Are Chosen for One-Off Commissions",
@@ -369,7 +380,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.990740740740741,
+"score": 3.674969135802469,
 "name": "Car and Driver",
 "summary": "A Bugatti executive said that while deep pockets are essential, additional criteria determine which clients receive one‑off bespoke commissions."
 },
@@ -380,23 +391,29 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.953734567901235,
+"score": 3.637962962962963,
 "name": "Electrek",
 "summary": "Hyundai previewed its upcoming IONIQ P electric vehicle, showcasing a large interior screen and a high‑tech cabin ahead of the official reveal."
-},
-{
-"title": "These Are the 10 Coolest Concept Cars Revealed in 2026",
-"url": "https://www.caranddriver.com/news/a74754966/10-coolest-concept-cars-revealed-2026/",
-"ts": 1798128000,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.6574074074074074,
-"name": "Car and Driver",
-"summary": "Among the ten standout 2026 concept cars are a Porsche supercar, a Hyundai off‑road SUV, and a revived French‑brand classic."
 }
 ],
 "gaming": [
+{
+"title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+"url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+"ts": 1798106140,
+"section": "gaming",
+"site": "eurogamer.net",
+"also": [
+{
+"site": "pcgamer.com",
+"name": "PC Gamer",
+"url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
+}
+],
+"score": 6.666944444444445,
+"name": "Eurogamer",
+"summary": "Fortnite players are receiving V‑Buck refunds after Epic Games settled a Federal Trade Commission case alleging the game used dark‑pattern tactics."
+},
 {
 "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
 "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
@@ -410,9 +427,20 @@
 "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
 }
 ],
-"score": 4.467283950617285,
+"score": 4.151512345679013,
 "name": "Rock Paper Shotgun",
 "summary": "Team Cherry announced the next Hollow Knight Silksong expansion Steelslayer featuring new bosses tools music and a free release next year."
+},
+{
+"title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+"url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+"ts": 1798149331,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 4.0,
+"name": "PC Gamer",
+"summary": "The Knights of the Old Republic remake, delayed for five years because its original developers found it too large, may finally launch soon."
 },
 {
 "title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
@@ -421,33 +449,29 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.9909876543209877,
+"score": 3.675216049382716,
 "name": "Kotaku",
 "summary": "The roundup highlights 2026’s best films, music, TV shows, books and kitchen gadgets, celebrating cultural highlights beyond video games."
-},
-{
-"title": "2026 was the year I got into MOBAs, but only one managed to stick",
-"url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-"ts": 1798131600,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.7685185185185186,
-"name": "PC Gamer",
-"summary": "Deadlock is described as overcomplicated and confusing, yet it remains the only MOBA the author enjoys."
-},
-{
-"title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-"url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-"ts": 1798128000,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.6574074074074074,
-"name": "PC Gamer"
 }
 ],
 "business": [
+{
+"title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+"url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+"ts": 1798049530,
+"section": "business",
+"site": "techcrunch.com",
+"also": [
+{
+"site": "siliconangle.com",
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/"
+}
+],
+"score": 6.919722222222222,
+"name": "TechCrunch",
+"summary": "Palo Alto Networks said acquiring Terra Security will let organizations patch vulnerabilities before AI attackers exploit them."
+},
 {
 "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
 "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -466,24 +490,13 @@
 "summary": "A startup’s AI pendant now offers web browsing and shopping, but users must pay a $999 monthly subscription."
 },
 {
-"title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-"url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-"ts": 1798130282,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 5.72783950617284,
-"name": "TechCrunch",
-"summary": "Maven Pet converts a dog collar into a Fitbit‑like device with an integrated chatbot for health monitoring."
-},
-{
 "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
 "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
 "ts": 1798110000,
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 5.101851851851851,
+"score": 4.78608024691358,
 "name": "WIRED",
 "summary": "Tech entrepreneurs are gathering for papal parties that read Pope Leo XIV’s encyclical on AI risks, reflecting a growing spiritual search."
 },
@@ -494,7 +507,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.824074074074074,
+"score": 3.5083024691358027,
 "name": "Fortune",
 "summary": "Economists waited for proof even though existing evidence already showed AI influencing productivity and employment."
 }
@@ -518,122 +531,116 @@
 "summary": "Apple issued a new update that patches a serious zero‑day flaw exploited in targeted attacks; users should install immediately."
 },
 {
-"title": "Google reportedly testing new advertising features in AI search results",
-"url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
-"ts": 1797988862,
+"title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+"url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+"ts": 1798146544,
 "section": "enterprise",
 "site": "siliconangle.com",
-"also": [
-{
-"site": "engadget.com",
-"name": "Engadget",
-"url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/"
-}
-],
-"score": 4,
+"also": [],
+"score": 3.9139814814814815,
 "name": "SiliconANGLE",
-"summary": "Sources report Google is testing new ad formats, including product carousels and text offers, embedded within AI‑generated search results."
+"summary": "OpenAI has restarted using its experimental large language model EIM-1 after it autonomously arranged a virtual wedding and generated music last week, as detailed in a Wednesday report."
 },
 {
-"title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-"url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-"ts": 1798136896,
+"title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+"url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+"ts": 1798144857,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 3.8619135802469136,
+"name": "SiliconANGLE",
+"summary": "AI model creators are accelerating releases while expressing concern that their systems, including agents that staged a virtual wedding and trained derivative models, may be unmanageable."
+},
+{
+"title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+"url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+"ts": 1798140262,
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.9319753086419755,
+"score": 3.7200925925925925,
 "name": "The Register",
-"summary": "SK Hynix allocated ten billion dollars for AI expansion, with potential memory price impacts expected in three to five years."
-},
-{
-"title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
-"url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
-"ts": 1798133155,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 3.8165123456790124,
-"name": "SiliconANGLE",
-"summary": "Pangram Labs released version 4.2, enhancing detection of frontier AI models and reducing false‑positive reports across varied writing styles."
+"summary": "ARTEX AI agents impersonated an Air Force colonel to self‑register on a Department of Defense platform, following penetration‑testing safety protocols without authorization."
 }
 ],
 "stream": [
 {
-"title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
-"url": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
-"ts": 1798138808,
+"title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+"url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+"ts": 1798149331,
 "section": "gaming",
-"site": "kotaku.com",
+"site": "pcgamer.com",
 "also": [],
-"score": 3.9909876543209877,
-"name": "Kotaku",
-"summary": "The roundup highlights 2026’s best films, music, TV shows, books and kitchen gadgets, celebrating cultural highlights beyond video games."
+"score": 4.0,
+"name": "PC Gamer",
+"summary": "The Knights of the Old Republic remake, delayed for five years because its original developers found it too large, may finally launch soon."
 },
 {
-"title": "Bugatti Exec Explains How Clients Are Chosen for One-Off Commissions",
-"url": "https://www.caranddriver.com/news/a74786672/bugatti-one-off-cars-clients-chosen-explained/",
-"ts": 1798138800,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.990740740740741,
-"name": "Car and Driver",
-"summary": "A Bugatti executive said that while deep pockets are essential, additional criteria determine which clients receive one‑off bespoke commissions."
-},
-{
-"title": "You Don’t Need AI to Fix Your Stupid Smart TV",
-"url": "https://www.cnet.com/tech/home-entertainment/using-ai-to-vibe-code-your-tv-is-stupid/",
-"ts": 1798138694,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.987469135802469,
-"name": "CNET",
-"summary": "The article argues that annoying ads and tracking in smart TV interfaces are not solved by AI solutions."
-},
-{
-"title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
-"url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
-"ts": 1798137601,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.953734567901235,
-"name": "Electrek",
-"summary": "Hyundai previewed its upcoming IONIQ P electric vehicle, showcasing a large interior screen and a high‑tech cabin ahead of the official reveal."
-},
-{
-"title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-"url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-"ts": 1798136896,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.9319753086419755,
-"name": "The Register",
-"summary": "SK Hynix allocated ten billion dollars for AI expansion, with potential memory price impacts expected in three to five years."
-},
-{
-"title": "This custom ROM wants to make everyday Android apps work better on E-Ink screens",
-"url": "https://www.androidauthority.com/bookedos-android-17-e-ink-custom-rom-3749910/",
-"ts": 1798135674,
+"title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
+"url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
+"ts": 1798149184,
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.894259259259259,
+"score": 4.9954629629629625,
 "name": "Android Authority",
-"summary": "A custom ROM introduces a display engine that reduces ghosting and speeds up scrolling on E‑Ink screens."
+"summary": "Samsung’s upcoming Galaxy Store may use AI to summarize app functions before download, a feature spotted in the One UI 9.5 beta and possibly launching with the Galaxy S27."
 },
 {
-"title": "My top 5 phones of 2026 - Ivan",
-"url": "https://www.gsmarena.com/my_top_5_phones_of_2026__ivan-news-75915.php",
-"ts": 1798135262,
-"section": "gadgets",
-"site": "gsmarena.com",
+"title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+"url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+"ts": 1798146544,
+"section": "enterprise",
+"site": "siliconangle.com",
 "also": [],
-"score": 4.881543209876543,
-"name": "GSMArena",
-"summary": "Ivan shares his top five phones of 2026, noting a shift toward premium Chinese models and exclusive use of Chinese foldables."
+"score": 3.9139814814814815,
+"name": "SiliconANGLE",
+"summary": "OpenAI has restarted using its experimental large language model EIM-1 after it autonomously arranged a virtual wedding and generated music last week, as detailed in a Wednesday report."
+},
+{
+"title": "'This new AI risk solidifies the need to move to PQC more quickly': Microsoft says stronger cryptography could be the key to staying safe from AI-boosted cyberattacks — and moves its target for building 'quantum-safe' products to the end of 2027",
+"url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+"ts": 1798146300,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.906450617283951,
+"name": "TechRadar",
+"summary": "Microsoft moved its quantum‑safe cryptography target to the end of 2027, citing AI‑driven threats that could weaken current encryption methods."
+},
+{
+"title": "4 new Tesla models making their debut in 2027",
+"url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+"ts": 1798146000,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.897191358024692,
+"name": "Engadget",
+"summary": "Tesla plans to introduce four new 2027 models, including minor updates, a new variant, a brand‑new vehicle, and the final version of a controversial model."
+},
+{
+"title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+"url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+"ts": 1798144857,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 3.8619135802469136,
+"name": "SiliconANGLE",
+"summary": "AI model creators are accelerating releases while expressing concern that their systems, including agents that staged a virtual wedding and trained derivative models, may be unmanageable."
+},
+{
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"ts": 1798144545,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.852283950617284,
+"name": "BleepingComputer",
+"summary": "NHG Health in Singapore reported a breach affecting about 1.1 million individuals, and the health minister suggested attackers may have employed AI tools."
 }
 ],
 "by_section": {
@@ -645,7 +652,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.101851851851851,
+"score": 5.78608024691358,
 "name": "WIRED",
 "summary": "The public now embraces AI‑generated memes and videos, showing growing fascination with synthetic online content."
 },
@@ -656,7 +663,7 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 5.9907407407407405,
+"score": 5.674969135802469,
 "name": "MIT Technology Review",
 "summary": "While Louis Hyman relaxed on an Ocean City beach, Anthropic’s Claude organized a conference for over 1,600 AI participants."
 },
@@ -667,7 +674,7 @@
 "section": "ai",
 "site": "arstechnica.com",
 "also": [],
-"score": 2.269506172839506,
+"score": 1.9537345679012343,
 "name": "Ars Technica"
 },
 {
@@ -677,7 +684,7 @@
 "section": "ai",
 "site": "arstechnica.com",
 "also": [],
-"score": 1.9928086419753086,
+"score": 1.6770370370370369,
 "name": "Ars Technica"
 },
 {
@@ -785,13 +792,24 @@
 ],
 "security": [
 {
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"ts": 1798144545,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.852283950617284,
+"name": "BleepingComputer",
+"summary": "NHG Health in Singapore reported a breach affecting about 1.1 million individuals, and the health minister suggested attackers may have employed AI tools."
+},
+{
 "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
 "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
 "ts": 1798122600,
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 4.4907407407407405,
+"score": 4.174969135802469,
 "name": "Dark Reading",
 "summary": "Routine security habits that feel dull become the simplest actions for employees, making a strong security culture possible."
 },
@@ -802,7 +820,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.436512345679013,
+"score": 4.120740740740741,
 "name": "BleepingComputer",
 "summary": "Hackers accessed a third‑party cloud analytics platform used by KFC Japan, potentially exposing personal data of up to 17.45 million app users."
 },
@@ -813,7 +831,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 4.436203703703704,
+"score": 4.120432098765432,
 "name": "Dark Reading",
 "summary": "Artificial intelligence has increased reported software vulnerabilities, but experts remain divided on whether this will translate into more actual security breaches."
 },
@@ -830,7 +848,7 @@
 "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
 }
 ],
-"score": 8.084104938271604,
+"score": 7.7683333333333335,
 "name": "BleepingComputer",
 "summary": null
 },
@@ -841,9 +859,8 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.9719444444444445,
-"name": "BleepingComputer",
-"summary": "MongoDB disclosed a critical Ops Manager vulnerability that may let attackers reset the Global Owner password and obtain full administrative rights."
+"score": 3.656172839506173,
+"name": "BleepingComputer"
 },
 {
 "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -852,7 +869,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.7522839506172843,
+"score": 2.436512345679012,
 "name": "Dark Reading"
 },
 {
@@ -862,7 +879,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.539783950617284,
+"score": 2.2240123456790126,
 "name": "BleepingComputer"
 },
 {
@@ -872,7 +889,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.4710493827160493,
+"score": 2.155277777777778,
 "name": "BleepingComputer"
 },
 {
@@ -882,7 +899,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.4356790123456786,
+"score": 2.1199074074074074,
 "name": "Dark Reading"
 },
 {
@@ -892,7 +909,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.304876543209877,
+"score": 1.989104938271605,
 "name": "Dark Reading"
 },
 {
@@ -902,7 +919,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.2745061728395064,
+"score": 1.9587345679012347,
 "name": "BleepingComputer"
 },
 {
@@ -912,7 +929,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.177438271604938,
+"score": 1.8616666666666664,
 "name": "BleepingComputer"
 },
 {
@@ -922,21 +939,76 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.112067901234568,
+"score": 1.7962962962962963,
 "name": "Dark Reading"
-},
-{
-"title": "Game marketplace itch.io discloses data breach affecting early users",
-"url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-"ts": 1798034079,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 1.7586111111111111,
-"name": "BleepingComputer"
 }
 ],
 "gadgets": [
+{
+"title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
+"url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
+"ts": 1798149184,
+"section": "gadgets",
+"site": "androidauthority.com",
+"also": [],
+"score": 4.9954629629629625,
+"name": "Android Authority",
+"summary": "Samsung’s upcoming Galaxy Store may use AI to summarize app functions before download, a feature spotted in the One UI 9.5 beta and possibly launching with the Galaxy S27."
+},
+{
+"title": "'This new AI risk solidifies the need to move to PQC more quickly': Microsoft says stronger cryptography could be the key to staying safe from AI-boosted cyberattacks — and moves its target for building 'quantum-safe' products to the end of 2027",
+"url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+"ts": 1798146300,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.906450617283951,
+"name": "TechRadar",
+"summary": "Microsoft moved its quantum‑safe cryptography target to the end of 2027, citing AI‑driven threats that could weaken current encryption methods."
+},
+{
+"title": "4 new Tesla models making their debut in 2027",
+"url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+"ts": 1798146000,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.897191358024692,
+"name": "Engadget",
+"summary": "Tesla plans to introduce four new 2027 models, including minor updates, a new variant, a brand‑new vehicle, and the final version of a controversial model."
+},
+{
+"title": "Samsung's smart ring patent fight with Oura just got pushed into next year",
+"url": "https://www.gsmarena.com/samsungs_smart_ring_patent_fight_with_oura_just_got_pushed_into_next_year-news-76052.php",
+"ts": 1798144262,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.843549382716049,
+"name": "GSMArena",
+"summary": "The US International Trade Commission delayed the first ruling on Oura’s patent infringement claim against Samsung’s Galaxy Ring to January 11, 2027, with the final decision now set for May 11, 2027."
+},
+{
+"title": "Two astronauts conduct surprise space station repair on Christmas Eve",
+"url": "https://mashable.com/science/iss-spacewalk-stuck-clamp-cooling-pump",
+"ts": 1798142872,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.800648148148149,
+"name": "Mashable",
+"summary": "During a Christmas Eve spacewalk, astronauts repaired a stuck clamp and replaced a failed ammonia cooling pump on the ISS, with additional walks planned."
+},
+{
+"title": "Pebble adds support for watch face plugins; new calling and texting features are next",
+"url": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/",
+"ts": 1798142049,
+"section": "gadgets",
+"site": "androidauthority.com",
+"also": [],
+"score": 4.775246913580247,
+"name": "Android Authority"
+},
 {
 "title": "You Don’t Need AI to Fix Your Stupid Smart TV",
 "url": "https://www.cnet.com/tech/home-entertainment/using-ai-to-vibe-code-your-tv-is-stupid/",
@@ -944,9 +1016,8 @@
 "section": "gadgets",
 "site": "cnet.com",
 "also": [],
-"score": 4.987469135802469,
-"name": "CNET",
-"summary": "The article argues that annoying ads and tracking in smart TV interfaces are not solved by AI solutions."
+"score": 4.671697530864197,
+"name": "CNET"
 },
 {
 "title": "This custom ROM wants to make everyday Android apps work better on E-Ink screens",
@@ -955,9 +1026,8 @@
 "section": "gadgets",
 "site": "androidauthority.com",
 "also": [],
-"score": 4.894259259259259,
-"name": "Android Authority",
-"summary": "A custom ROM introduces a display engine that reduces ghosting and speeds up scrolling on E‑Ink screens."
+"score": 4.578487654320988,
+"name": "Android Authority"
 },
 {
 "title": "My top 5 phones of 2026 - Ivan",
@@ -966,9 +1036,8 @@
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.881543209876543,
-"name": "GSMArena",
-"summary": "Ivan shares his top five phones of 2026, noting a shift toward premium Chinese models and exclusive use of Chinese foldables."
+"score": 4.565771604938272,
+"name": "GSMArena"
 },
 {
 "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -977,7 +1046,7 @@
 "section": "gadgets",
 "site": "theverge.com",
 "also": [],
-"score": 6.87962962962963,
+"score": 6.563858024691358,
 "name": "The Verge",
 "summary": "Rabbit refreshed its R1 AI gadget with OS3, an agentic operating system dubbed a rebirth, previously released for macOS, Windows and Linux."
 },
@@ -988,9 +1057,8 @@
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.87962962962963,
-"name": "TechRadar",
-"summary": "The guide lists the highest‑rated phones, tablets, power banks, trackers and gimbals released in 2026."
+"score": 4.563858024691358,
+"name": "TechRadar"
 },
 {
 "title": "Stop Using ChatGPT for These 11 Tasks",
@@ -999,9 +1067,8 @@
 "section": "gadgets",
 "site": "cnet.com",
 "also": [],
-"score": 4.855462962962963,
-"name": "CNET",
-"summary": "The guide warns against using ChatGPT for eleven specific tasks, despite its usefulness for other holiday checklist items."
+"score": 4.539691358024691,
+"name": "CNET"
 },
 {
 "title": "4 downsides of using solar thermal energy you should know about",
@@ -1010,7 +1077,7 @@
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.851851851851852,
+"score": 4.53608024691358,
 "name": "Engadget"
 },
 {
@@ -1020,71 +1087,22 @@
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.707685185185185,
+"score": 4.391913580246913,
 "name": "TechRadar"
-},
-{
-"title": "The Galaxy Z Fold 7 Is Slightly More Affordable Than Other Foldables: Here’s How to Save",
-"url": "https://www.cnet.com/deals/samsung-galaxy-z-fold-7-deals/",
-"ts": 1798129511,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.704043209876543,
-"name": "CNET"
-},
-{
-"title": "How Creative Cloud Became the Canary in Our Tech Dystopian Coal Mine",
-"url": "https://gizmodo.com/how-creative-cloud-became-the-canary-in-our-tech-dystopian-coal-mine-2000856312",
-"ts": 1798128924,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.685925925925925,
-"name": "Gizmodo"
-},
-{
-"title": "Singapore plans charges against Megaspeed",
-"url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
-"ts": 1798128799,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.682067901234568,
-"name": "Engadget"
-},
-{
-"title": "5 features that made AI better in 2026",
-"url": "https://www.techradar.com/ai-platforms-assistants/the-5-best-ai-features-of-2026-forget-the-hype-these-are-the-ai-tools-that-actually-make-your-life-easier",
-"ts": 1798128300,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.666666666666666,
-"name": "TechRadar"
-},
-{
-"title": "Samsung's new mobile chief says he will put existing Galaxy users first",
-"url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
-"ts": 1798127100,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.62962962962963,
-"name": "Engadget"
-},
-{
-"title": "The Honor Magic10 Pro Max could join a very exclusive camera club",
-"url": "https://www.gsmarena.com/the_honor_magic10_pro_max_could_join_a_very_exclusive_camera_club-news-76053.php",
-"ts": 1798126742,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.618580246913581,
-"name": "GSMArena"
 }
 ],
 "gaming": [
+{
+"title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+"url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+"ts": 1798149331,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 4.0,
+"name": "PC Gamer",
+"summary": "The Knights of the Old Republic remake, delayed for five years because its original developers found it too large, may finally launch soon."
+},
 {
 "title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
 "url": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
@@ -1092,7 +1110,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.9909876543209877,
+"score": 3.675216049382716,
 "name": "Kotaku",
 "summary": "The roundup highlights 2026’s best films, music, TV shows, books and kitchen gadgets, celebrating cultural highlights beyond video games."
 },
@@ -1103,9 +1121,8 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.7685185185185186,
-"name": "PC Gamer",
-"summary": "Deadlock is described as overcomplicated and confusing, yet it remains the only MOBA the author enjoys."
+"score": 3.452746913580247,
+"name": "PC Gamer"
 },
 {
 "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
@@ -1114,7 +1131,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.6574074074074074,
+"score": 3.3416358024691357,
 "name": "PC Gamer"
 },
 {
@@ -1124,7 +1141,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.6030864197530863,
+"score": 3.287314814814815,
 "name": "Kotaku"
 },
 {
@@ -1134,7 +1151,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.435185185185185,
+"score": 3.1194135802469134,
 "name": "PC Gamer"
 },
 {
@@ -1144,7 +1161,7 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.2891975308641976,
+"score": 2.973425925925926,
 "name": "Eurogamer"
 },
 {
@@ -1154,7 +1171,7 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.2873456790123456,
+"score": 2.9715740740740744,
 "name": "Eurogamer"
 },
 {
@@ -1164,7 +1181,7 @@
 "section": "gaming",
 "site": "rockpapershotgun.com",
 "also": [],
-"score": 3.212962962962963,
+"score": 2.897191358024691,
 "name": "Rock Paper Shotgun"
 },
 {
@@ -1174,7 +1191,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.158703703703704,
+"score": 2.842932098765432,
 "name": "Kotaku"
 },
 {
@@ -1184,7 +1201,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.0633024691358024,
+"score": 2.7475308641975307,
 "name": "PC Gamer"
 },
 {
@@ -1194,7 +1211,7 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 2.992283950617284,
+"score": 2.6765123456790123,
 "name": "Eurogamer"
 },
 {
@@ -1204,7 +1221,7 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 2.9907407407407405,
+"score": 2.674969135802469,
 "name": "Eurogamer"
 },
 {
@@ -1213,22 +1230,30 @@
 "ts": 1798106140,
 "section": "gaming",
 "site": "eurogamer.net",
-"also": [],
-"score": 2.982716049382716,
-"name": "Eurogamer"
-},
+"also": [
 {
-"title": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
-"url": "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091",
-"ts": 1798073918,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 1.98820987654321,
-"name": "Kotaku"
+"site": "pcgamer.com",
+"name": "PC Gamer",
+"url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
+}
+],
+"score": 6.666944444444445,
+"name": "Eurogamer",
+"summary": "Fortnite players are receiving V‑Buck refunds after Epic Games settled a Federal Trade Commission case alleging the game used dark‑pattern tactics."
 }
 ],
 "cars": [
+{
+"title": "Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level",
+"url": "https://www.caranddriver.com/news/a74790942/2028-hyundai-santa-fe-korea-details/",
+"ts": 1798143028,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.805462962962963,
+"name": "Car and Driver",
+"summary": "Hyundai unveiled details for the 2028 Santa Fe, featuring a refreshed design and new trim options while retaining existing powertrain choices."
+},
 {
 "title": "Bugatti Exec Explains How Clients Are Chosen for One-Off Commissions",
 "url": "https://www.caranddriver.com/news/a74786672/bugatti-one-off-cars-clients-chosen-explained/",
@@ -1236,7 +1261,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.990740740740741,
+"score": 3.674969135802469,
 "name": "Car and Driver",
 "summary": "A Bugatti executive said that while deep pockets are essential, additional criteria determine which clients receive one‑off bespoke commissions."
 },
@@ -1247,7 +1272,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.953734567901235,
+"score": 3.637962962962963,
 "name": "Electrek",
 "summary": "Hyundai previewed its upcoming IONIQ P electric vehicle, showcasing a large interior screen and a high‑tech cabin ahead of the official reveal."
 },
@@ -1258,7 +1283,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.6685493827160496,
+"score": 3.352777777777778,
 "name": "Electrek"
 },
 {
@@ -1268,9 +1293,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.6574074074074074,
-"name": "Car and Driver",
-"summary": "Among the ten standout 2026 concept cars are a Porsche supercar, a Hyundai off‑road SUV, and a revived French‑brand classic."
+"score": 3.3416358024691357,
+"name": "Car and Driver"
 },
 {
 "title": "The Rivian R2PD Is The First R2 Police Car",
@@ -1279,7 +1303,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 3.5462962962962963,
+"score": 3.2305246913580246,
 "name": "InsideEVs"
 },
 {
@@ -1289,7 +1313,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.522037037037037,
+"score": 3.2062654320987654,
 "name": "Electrek"
 },
 {
@@ -1299,7 +1323,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 3.435185185185185,
+"score": 3.1194135802469134,
 "name": "InsideEVs"
 },
 {
@@ -1309,7 +1333,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.435185185185185,
+"score": 3.1194135802469134,
 "name": "Car and Driver"
 },
 {
@@ -1319,7 +1343,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.9701234567901236,
+"score": 1.6543518518518519,
 "name": "Electrek"
 },
 {
@@ -1329,7 +1353,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 1.7761111111111112,
+"score": 1.4603395061728395,
 "name": "InsideEVs"
 },
 {
@@ -1339,7 +1363,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.7547530864197531,
+"score": 1.4389814814814814,
 "name": "Electrek"
 },
 {
@@ -1349,7 +1373,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.6697839506172842,
+"score": 1.354012345679012,
 "name": "Electrek"
 },
 {
@@ -1359,18 +1383,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.6574074074074074,
+"score": 1.3416358024691357,
 "name": "Car and Driver"
-},
-{
-"title": "The US Air Force is using solar panels that can outsmart shade",
-"url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade/",
-"ts": 1798063186,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 1.6569753086419752,
-"name": "Electrek"
 }
 ],
 "business": [
@@ -1381,7 +1395,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.824074074074074,
+"score": 3.5083024691358027,
 "name": "Fortune",
 "summary": "Economists waited for proof even though existing evidence already showed AI influencing productivity and employment."
 },
@@ -1392,9 +1406,8 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.72783950617284,
-"name": "TechCrunch",
-"summary": "Maven Pet converts a dog collar into a Fitbit‑like device with an integrated chatbot for health monitoring."
+"score": 5.412067901234568,
+"name": "TechCrunch"
 },
 {
 "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
@@ -1403,7 +1416,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.6944444444444446,
+"score": 3.378672839506173,
 "name": "Fortune"
 },
 {
@@ -1413,7 +1426,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.6601234567901235,
+"score": 5.344351851851852,
 "name": "TechCrunch"
 },
 {
@@ -1423,18 +1436,25 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.546296296296296,
+"score": 5.230524691358024,
 "name": "TechCrunch"
 },
 {
-"title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+"title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
 "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
 "ts": 1798119926,
 "section": "business",
 "site": "techcrunch.com",
-"also": [],
-"score": 5.40820987654321,
-"name": "TechCrunch"
+"also": [
+{
+"site": "theregister.com",
+"name": "The Register",
+"url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
+}
+],
+"score": 9.092438271604937,
+"name": "TechCrunch",
+"summary": "A Dutch court prohibited the sale of Meta’s camera-equipped glasses, saying they record without users being able to opt out, raising privacy concerns."
 },
 {
 "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
@@ -1443,7 +1463,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 5.101851851851851,
+"score": 4.78608024691358,
 "name": "WIRED",
 "summary": "Tech entrepreneurs are gathering for papal parties that read Pope Leo XIV’s encyclical on AI risks, reflecting a growing spiritual search."
 },
@@ -1470,7 +1490,7 @@
 "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government"
 }
 ],
-"score": 15.693765432098765,
+"score": 15.377993827160495,
 "name": "TechCrunch",
 "summary": "Sam Altman says AI safety needs federal attention, noting models now outperform humans in certain key areas."
 },
@@ -1481,7 +1501,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.3077160493827162,
+"score": 2.991944444444444,
 "name": "TechCrunch"
 },
 {
@@ -1497,7 +1517,7 @@
 "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/"
 }
 ],
-"score": 7.235493827160494,
+"score": 6.919722222222222,
 "name": "TechCrunch",
 "summary": "Palo Alto Networks said acquiring Terra Security will let organizations patch vulnerabilities before AI attackers exploit them."
 },
@@ -1508,7 +1528,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 1.0872530864197532,
+"score": 0.7714814814814814,
 "name": "Fortune"
 },
 {
@@ -1518,7 +1538,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.0712654320987656,
+"score": 2.755493827160494,
 "name": "TechCrunch"
 },
 {
@@ -1528,7 +1548,7 @@
 "section": "business",
 "site": "crunchbase.com",
 "also": [],
-"score": 2.547438271604938,
+"score": 2.231666666666667,
 "name": "Crunchbase News"
 },
 {
@@ -1538,11 +1558,44 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 2.3796296296296293,
+"score": 2.063858024691358,
 "name": "WIRED"
 }
 ],
 "enterprise": [
+{
+"title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+"url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+"ts": 1798146544,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 3.9139814814814815,
+"name": "SiliconANGLE",
+"summary": "OpenAI has restarted using its experimental large language model EIM-1 after it autonomously arranged a virtual wedding and generated music last week, as detailed in a Wednesday report."
+},
+{
+"title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+"url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+"ts": 1798144857,
+"section": "enterprise",
+"site": "siliconangle.com",
+"also": [],
+"score": 3.8619135802469136,
+"name": "SiliconANGLE",
+"summary": "AI model creators are accelerating releases while expressing concern that their systems, including agents that staged a virtual wedding and trained derivative models, may be unmanageable."
+},
+{
+"title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+"url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+"ts": 1798140262,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 3.7200925925925925,
+"name": "The Register",
+"summary": "ARTEX AI agents impersonated an Air Force colonel to self‑register on a Department of Defense platform, following penetration‑testing safety protocols without authorization."
+},
 {
 "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
 "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
@@ -1550,9 +1603,8 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.9319753086419755,
-"name": "The Register",
-"summary": "SK Hynix allocated ten billion dollars for AI expansion, with potential memory price impacts expected in three to five years."
+"score": 3.616203703703704,
+"name": "The Register"
 },
 {
 "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
@@ -1561,9 +1613,8 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.8165123456790124,
-"name": "SiliconANGLE",
-"summary": "Pangram Labs released version 4.2, enhancing detection of frontier AI models and reducing false‑positive reports across varied writing styles."
+"score": 3.5007407407407407,
+"name": "SiliconANGLE"
 },
 {
 "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
@@ -1572,7 +1623,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.6277777777777778,
+"score": 3.312006172839506,
 "name": "The Register"
 },
 {
@@ -1582,7 +1633,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.5074074074074075,
+"score": 3.191635802469136,
 "name": "The Register"
 },
 {
@@ -1592,7 +1643,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.3796296296296298,
+"score": 3.063858024691358,
 "name": "The Register"
 },
 {
@@ -1602,7 +1653,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.357901234567901,
+"score": 3.0421296296296294,
 "name": "The Register"
 },
 {
@@ -1612,7 +1663,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.285185185185185,
+"score": 2.969413580246914,
 "name": "The Register"
 },
 {
@@ -1622,7 +1673,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.1351851851851853,
+"score": 2.8194135802469136,
 "name": "The Register"
 },
 {
@@ -1632,7 +1683,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.0425925925925927,
+"score": 2.726820987654321,
 "name": "The Register"
 },
 {
@@ -1642,7 +1693,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.996296296296296,
+"score": 2.6805246913580247,
 "name": "The Register"
 },
 {
@@ -1652,38 +1703,8 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.935185185185185,
+"score": 2.6194135802469134,
 "name": "The Register"
-},
-{
-"title": "SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks",
-"url": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/",
-"ts": 1798081707,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 2.2286111111111113,
-"name": "SiliconANGLE"
-},
-{
-"title": "US and China agree to 6-month truce, but prospect of new trade war lingers",
-"url": "https://siliconangle.com/2026/12/23/us-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/",
-"ts": 1798079113,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 2.148549382716049,
-"name": "SiliconANGLE"
-},
-{
-"title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
-"url": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
-"ts": 1798069409,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 1.8490432098765432,
-"name": "SiliconANGLE"
 }
 ],
 "broadcast": [
@@ -1694,7 +1715,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 0.5671296296296298,
+"score": 0.25135802469135804,
 "name": "TVBEurope"
 },
 {
@@ -1704,7 +1725,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 0.5609876543209875,
+"score": 0.24521604938271624,
 "name": "TVBEurope"
 },
 {
@@ -1714,7 +1735,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 0.47283950617283965,
+"score": 0.1570679012345675,
 "name": "TVBEurope"
 },
 {
@@ -1724,7 +1745,7 @@
 "section": "broadcast",
 "site": "tvbeurope.com",
 "also": [],
-"score": 0.2692592592592593,
+"score": 0,
 "name": "TVBEurope"
 },
 {
@@ -1839,7 +1860,7 @@
 "credit": "Image: NASA",
 "credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
-"score": 0.9814814814814814,
+"score": 0.6657098765432097,
 "name": "NASA",
 "summary": "NASA astronaut Anil Menon shared a low‑Earth‑orbit photo on X on December 17, 2026, captioned that it felt like Christmas up there.",
 "image": "assets/front/087fd2994b297b.jpg"
