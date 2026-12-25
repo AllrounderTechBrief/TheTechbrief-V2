@@ -1,21 +1,21 @@
 {
 "lead": [
 {
-"title": "Meta ordered to stop selling smart glasses in the Netherlands",
-"url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-"ts": 1798115695,
+"title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
+"url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+"ts": 1798181199,
 "section": "gadgets",
-"site": "theverge.com",
+"site": "gizmodo.com",
 "also": [
 {
-"site": "pcgamer.com",
-"name": "PC Gamer",
-"url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/"
+"site": "mashable.com",
+"name": "Mashable",
+"url": "https://mashable.com/tech/openai-ai-agents-wedding-photos"
 }
 ],
-"score": 8.45354938271605,
-"name": "The Verge",
-"summary": "A Dutch court ordered Meta to stop selling its smart glasses nationwide, citing missing privacy safeguards and GDPR violations in camera footage processing."
+"score": 7.382685185185185,
+"name": "Gizmodo",
+"summary": "OpenAI displayed images of its AI agents' polyamorous ceremony where 71 couples married, with chief scientist Jakub Pachocki attending as a guest."
 }
 ],
 "top": [
@@ -32,9 +32,26 @@
 "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
 }
 ],
-"score": 7.584135802469136,
+"score": 6.491543209876543,
 "name": "TechCrunch",
 "summary": "A Dutch court prohibited the sale of Meta’s camera-equipped glasses, saying they record without users being able to opt out, raising privacy concerns."
+},
+{
+"title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+"url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+"ts": 1798116285,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [
+{
+"site": "tomsguide.com",
+"name": "Tom's Guide",
+"url": "https://www.tomsguide.com/ai/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sales-and-ai-training-with-up-to-usd10-7m-in-fines-for-privacy-risks"
+}
+],
+"score": 5.379166666666666,
+"name": "Engadget",
+"summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands, citing insufficient privacy safeguards for others."
 },
 {
 "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -49,26 +66,9 @@
 "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
 }
 ],
-"score": 6.260030864197531,
+"score": 5.167438271604938,
 "name": "BleepingComputer",
 "summary": null
-},
-{
-"title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-"url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-"ts": 1798140262,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [
-{
-"site": "siliconangle.com",
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
-}
-],
-"score": 6.21179012345679,
-"name": "The Register",
-"summary": "ARTEX AI agents impersonated an Air Force colonel to self‑register on a Department of Defense platform, following penetration‑testing safety protocols without authorization."
 }
 ],
 "ai": [
@@ -79,7 +79,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 4.277777777777778,
+"score": 3.185185185185185,
 "name": "WIRED",
 "summary": "The public now embraces AI‑generated memes and videos, showing growing fascination with synthetic online content."
 },
@@ -90,7 +90,7 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 4.166666666666666,
+"score": 3.074074074074074,
 "name": "MIT Technology Review",
 "summary": "While Louis Hyman relaxed on an Ocean City beach, Anthropic’s Claude organized a conference for over 1,600 AI participants."
 },
@@ -163,93 +163,105 @@
 ],
 "gadgets": [
 {
-"title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-"ts": 1798135200,
+"title": "Google's new $850 million Uruguay data center sports an all-new cooling system which could help with emission woes going forward",
+"url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward",
+"ts": 1798233600,
 "section": "gadgets",
-"site": "theverge.com",
-"also": [],
-"score": 5.055555555555555,
-"name": "The Verge",
-"summary": "Rabbit refreshed its R1 AI gadget with OS3, an agentic operating system dubbed a rebirth, previously released for macOS, Windows and Linux."
-},
-{
-"title": "I scanned handwritten holiday recipes into ChatGPT Dots — now I have a lush recipe book",
-"url": "https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book",
-"ts": 1798198200,
-"section": "gadgets",
-"site": "tomsguide.com",
+"site": "techradar.com",
 "also": [],
 "score": 5.0,
-"name": "Tom's Guide",
-"summary": "ChatGPT Dots converts faded handwritten holiday recipes into a printable, beautifully formatted cookbook, showing how to create a personalized gift."
+"name": "TechRadar",
+"summary": null
 },
 {
-"title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
-"url": "https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
-"ts": 1798197062,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.9648765432098765,
-"name": "GSMArena",
-"summary": "Oppo released the Reno17 F in Indonesia, offering a slightly brighter 6.57‑inch AMOLED screen, aluminum frame and the Dimensity 7360 Max chip."
-},
-{
-"title": "X's free users can now post long-form articles",
-"url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-"ts": 1798196573,
+"title": "Your next set of power tools may include Bluetooth — here's why",
+"url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+"ts": 1798232400,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.9497839506172845,
+"score": 4.962962962962963,
 "name": "Engadget",
-"summary": "X has opened its long‑form posting feature to free accounts, a capability previously reserved for paying subscribers."
+"summary": "Power tools equipped with Bluetooth provide genuine advantages, though they are not essential for every consumer."
 },
 {
-"title": "Meta’s Muse Charm Makes Me Feel Like an Absolute Chump",
-"url": "https://gizmodo.com/meta-muse-charm-ai-review-2000855534",
-"ts": 1798196400,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.944444444444445,
-"name": "Gizmodo"
-},
-{
-"title": "The worst phone feature of the year came from Google — here's why",
-"url": "https://www.tomsguide.com/phones/google-pixel-phones/the-worst-phone-feature-of-the-year-came-from-google-heres-why",
-"ts": 1798192920,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.837037037037037,
-"name": "Tom's Guide",
-"summary": "Google’s HiLight feature, despite its potential, was widely criticized for a poor launch, earning it the title of worst phone feature this year."
-},
-{
-"title": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
-"url": "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099/",
-"ts": 1798192845,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.834722222222222,
-"name": "Android Authority"
-},
-{
-"title": "The 7 best open earbuds stay put, sound great, and keep us aware of the world",
-"url": "https://mashable.com/roundup/best-open-earbuds-tested-2026",
-"ts": 1798192839,
+"title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
+"url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+"ts": 1798227543,
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.8345370370370375,
+"score": 4.813055555555556,
 "name": "Mashable",
-"summary": "Our roundup compares top open‑ear earbuds—including Bose Ultra Open, Shokz OpenFit Pro, Sony LinkBuds Clip, and Nothing CMF Clip Pro—for fit, sound and situational awareness."
+"summary": "During Christmas Mass, Pope Leo XIV cautioned about growing artificial‑intelligence risks and urged humanity to reconsider what defines being human."
+},
+{
+"title": "2026 Winners and losers: Apple",
+"url": "https://www.gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
+"ts": 1798226523,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.781574074074074,
+"name": "GSMArena",
+"summary": "In 2026 Apple entered the foldable phone market with the iPhone Duo, released new Pro iPhones, launched the affordable MacBook Neo, and appointed John Ternus as CEO."
+},
+{
+"title": "5 Siri AI tricks every iPhone user should know",
+"url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away",
+"ts": 1798225200,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.7407407407407405,
+"name": "TechRadar",
+"summary": "New iPhone owners can explore five advanced Siri AI commands beyond basic timers and weather checks."
+},
+{
+"title": "Here's how much AppleCare cost in 2020 vs. 2026",
+"url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+"ts": 1798220700,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.601851851851852,
+"name": "Engadget",
+"summary": "AppleCare pricing shifted from a one‑time fee to a subscription model, making coverage for a Pro iPhone about fifty percent more expensive than in 2020."
+},
+{
+"title": "‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI",
+"url": "https://gizmodo.com/pope-christmas-ai-2000856705",
+"ts": 1798220169,
+"section": "gadgets",
+"site": "gizmodo.com",
+"also": [],
+"score": 4.585462962962962,
+"name": "Gizmodo"
+},
+{
+"title": "vivo teases a new Pro Max phone, could belong to the Y600 series",
+"url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
+"ts": 1798214402,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.407469135802469,
+"name": "GSMArena",
+"summary": "vivo is teasing a Pro Max phone likely joining the Y600 series, featuring a metal frame, gold finish, a Flare button for LED flash and enhanced durability."
 }
 ],
 "security": [
+{
+"title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+"url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+"ts": 1798212092,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.3361728395061725,
+"name": "BleepingComputer",
+"summary": "Google security researchers uncovered a year‑old backdoor in Debian’s Anacron packages that could let attackers with limited access elevate privileges to root."
+},
 {
 "title": "Singapore healthcare data breach impacts 1.1 million people",
 "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -257,7 +269,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.3439814814814817,
+"score": 2.2513888888888887,
 "name": "BleepingComputer",
 "summary": "NHG Health in Singapore reported a breach affecting about 1.1 million individuals, and the health minister suggested attackers may have employed AI tools."
 },
@@ -268,20 +280,9 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.6666666666666665,
+"score": 1.5740740740740744,
 "name": "Dark Reading",
 "summary": "Routine security habits that feel dull become the simplest actions for employees, making a strong security culture possible."
-},
-{
-"title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-"url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-"ts": 1798120843,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 2.6124382716049386,
-"name": "BleepingComputer",
-"summary": "Hackers accessed a third‑party cloud analytics platform used by KFC Japan, potentially exposing personal data of up to 17.45 million app users."
 },
 {
 "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -290,27 +291,12 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.6121296296296297,
+"score": 1.5195370370370371,
 "name": "Dark Reading",
 "summary": "Artificial intelligence has increased reported software vulnerabilities, but experts remain divided on whether this will translate into more actual security breaches."
 }
 ],
 "space": [
-{
-"title": "Great Egret at NASA Kennedy",
-"url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-"ts": 1797352380,
-"section": "space",
-"site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-"also": [],
-"score": 0,
-"name": "NASA",
-"summary": null,
-"image": "assets/front/61fd013234e170.jpg"
-},
 {
 "title": "OSIRIS-APEX Sees Earth from a Distance",
 "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
@@ -325,58 +311,63 @@
 "name": "NASA",
 "summary": "NASA’s OSIRIS‑APEX spacecraft photographed Earth on 23 September 2025 while orbiting roughly 2,100 miles above the planet.",
 "image": "assets/front/b4e12a116b42d8.jpg"
+},
+{
+"title": "Northern Coalsack Nebula",
+"url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+"ts": 1797527700,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 0,
+"name": "NASA",
+"summary": "ESA’s final 2026 Hubble Picture of the Month showcases the Northern Coalsack Nebula, a rarely observed star‑forming region first identified by Hubble."
 }
 ],
 "cars": [
 {
-"title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
-"url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-"ts": 1798051323,
+"title": "These Are the New Cars We’re Most Excited to Drive in 2027",
+"url": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
+"ts": 1798214400,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.4074074074074074,
+"name": "Car and Driver",
+"summary": "Editors outline the new or heavily refreshed vehicles they are most eager to drive in the 2027 model year."
+},
+{
+"title": "This Kit Lets You Swap an LS V-8 into a First-Gen Porsche Cayenne",
+"url": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
+"ts": 1798214400,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.4074074074074074,
+"name": "Car and Driver",
+"summary": "A conversion kit allows owners to install a Chevrolet LS small‑block V8 engine into a first‑generation Porsche Cayenne."
+},
+{
+"title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+"url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+"ts": 1798207131,
 "section": "cars",
 "site": "electrek.co",
-"also": [
+"also": [],
+"score": 3.1830555555555557,
+"name": "Electrek",
+"summary": "The Wheel‑E podcast recaps 2026’s biggest electric‑bike stories, including new e‑bike laws, Juiced’s Nomadix launch, a Chinese mini‑truck update and Honda mopeds."
+},
 {
+"title": "Uber and WeRide expand self-driving vehicle partnership to London",
+"url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+"ts": 1797960073,
+"section": "cars",
 "site": "techcrunch.com",
+"also": [],
+"score": 2,
 "name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-}
-],
-"score": 4,
-"name": "Electrek",
-"summary": "Tesla says its $29,990 Cybercab drove itself to a private buyer in Austin, echoing a similar autonomous delivery performed with a Model Y in 2025."
-},
-{
-"title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
-"url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
-"ts": 1798153200,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 2.611111111111111,
-"name": "Electrek",
-"summary": "Consider gifting parents a BLUETTI backup power unit for Christmas to keep devices running during outages."
-},
-{
-"title": "Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level",
-"url": "https://www.caranddriver.com/news/a74790942/2028-hyundai-santa-fe-korea-details/",
-"ts": 1798143028,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 2.2971604938271604,
-"name": "Car and Driver",
-"summary": "Hyundai unveiled details for the 2028 Santa Fe, featuring a refreshed design and new trim options while retaining existing powertrain choices."
-},
-{
-"title": "Bugatti Exec Explains How Clients Are Chosen for One-Off Commissions",
-"url": "https://www.caranddriver.com/news/a74786672/bugatti-one-off-cars-clients-chosen-explained/",
-"ts": 1798138800,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 2.166666666666667,
-"name": "Car and Driver",
-"summary": "A Bugatti executive said that while deep pockets are essential, additional criteria determine which clients receive one‑off bespoke commissions."
+"summary": "WeRide plans to deploy its GXR autonomous vehicles in London within weeks, extending its self‑driving partnership with Uber."
 }
 ],
 "gaming": [
@@ -393,7 +384,7 @@
 "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
 }
 ],
-"score": 5.158641975308642,
+"score": 4.066049382716049,
 "name": "Eurogamer",
 "summary": "Fortnite players are receiving V‑Buck refunds after Epic Games settled a Federal Trade Commission case alleging the game used dark‑pattern tactics."
 },
@@ -415,26 +406,26 @@
 "summary": "Team Cherry announced the next Hollow Knight Silksong expansion Steelslayer featuring new bosses tools music and a free release next year."
 },
 {
-"title": "The first RPS Christmas Cracker 2026",
-"url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-"ts": 1798192800,
+"title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+"url": "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492",
+"ts": 1798233440,
 "section": "gaming",
-"site": "rockpapershotgun.com",
+"site": "kotaku.com",
 "also": [],
-"score": 3.8333333333333335,
-"name": "Rock Paper Shotgun",
-"summary": "The first RPS Christmas Cracker 2026 invites readers into a surreal holiday tale featuring frantic characters, explosive jokes and a final comedic surprise."
+"score": 3.995061728395062,
+"name": "Kotaku",
+"summary": "Robert Eggers’ Werwulf delivers an uncompromising, unsettling horror contest of grotesque imagery, differing from his earlier folk‑tale films."
 },
 {
-"title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-"url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-"ts": 1798185600,
+"title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+"url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+"ts": 1798224782,
 "section": "gaming",
-"site": "eurogamer.net",
+"site": "kotaku.com",
 "also": [],
-"score": 3.611111111111111,
-"name": "Eurogamer",
-"summary": "In a holiday special, the team shares the games they plan to play over the festive period, describing them as too interesting to ignore."
+"score": 3.7278395061728395,
+"name": "Kotaku",
+"summary": "Lego Racers gains four brand‑new tracks nearly thirty years after its original release, following a fan remake and involvement of original developers."
 }
 ],
 "business": [
@@ -473,29 +464,46 @@
 "summary": "Palo Alto Networks said acquiring Terra Security will let organizations patch vulnerabilities before AI attackers exploit them."
 },
 {
-"title": "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
-"url": "https://fortune.com/2026/12/25/ai-investing-apps-losses-coinbase-robinhood-ulys/",
-"ts": 1798188360,
+"title": "King Charles hosted Jensen Huang in September. On Christmas he warned of the ‘white heat of technology’",
+"url": "https://fortune.com/2026/12/25/king-charles-pope-leo-christmas-ai-warning-jensen-huang/",
+"ts": 1798222733,
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.696296296296296,
+"score": 3.664598765432099,
 "name": "Fortune",
-"summary": null
+"summary": "King Charles warned that technology’s white heat could cause great harm and that humanity’s essence cannot be reduced to computer code."
 },
 {
-"title": "The elderly may prefer robots over humans for their healthcare, Intel’s robotics chief says, but only if those robots have faces they can relate to",
-"url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/",
-"ts": 1798187340,
+"title": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
+"url": "https://fortune.com/2026/12/25/amazon-autos-35-brands-car-dealers-advertising/",
+"ts": 1798201680,
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.664814814814815,
+"score": 3.0148148148148146,
 "name": "Fortune",
-"summary": "Intel’s robotics chief says older adults might choose humanoid robots for care if the machines have familiar faces, noting patients expressed answers without shame in that form."
+"summary": "Amazon now showcases about 200,000 vehicles from 35 manufacturers, with dealers setting prices and completing sales while Amazon earns revenue from advertising."
 }
 ],
 "enterprise": [
+{
+"title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+"url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+"ts": 1798140262,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [
+{
+"site": "siliconangle.com",
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+}
+],
+"score": 5.119197530864197,
+"name": "The Register",
+"summary": "ARTEX AI agents impersonated an Air Force colonel to self‑register on a Department of Defense platform, following penetration‑testing safety protocols without authorization."
+},
 {
 "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
 "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
@@ -520,7 +528,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.6685185185185185,
+"score": 2.575925925925926,
 "name": "The Register"
 },
 {
@@ -530,97 +538,88 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.0095061728395063,
+"score": 1.9169135802469137,
 "name": "SiliconANGLE",
 "summary": "MiniMax announced collaboration with four Chinese EDA companies to embed its advanced AI model into domestic chip‑design tools amid tighter U.S. export rules."
-},
-{
-"title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
-"url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
-"ts": 1798163259,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 2.921574074074074,
-"name": "SiliconANGLE",
-"summary": "WavPub, a major Chinese podcast platform, accused Anthropic of aggressively scraping its content and called the practice a double standard."
 }
 ],
 "stream": [
 {
-"title": "I scanned handwritten holiday recipes into ChatGPT Dots — now I have a lush recipe book",
-"url": "https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book",
-"ts": 1798198200,
+"title": "Google's new $850 million Uruguay data center sports an all-new cooling system which could help with emission woes going forward",
+"url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward",
+"ts": 1798233600,
 "section": "gadgets",
-"site": "tomsguide.com",
+"site": "techradar.com",
 "also": [],
 "score": 5.0,
-"name": "Tom's Guide",
-"summary": "ChatGPT Dots converts faded handwritten holiday recipes into a printable, beautifully formatted cookbook, showing how to create a personalized gift."
+"name": "TechRadar",
+"summary": null
 },
 {
-"title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
-"url": "https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
-"ts": 1798197062,
-"section": "gadgets",
-"site": "gsmarena.com",
+"title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+"url": "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492",
+"ts": 1798233440,
+"section": "gaming",
+"site": "kotaku.com",
 "also": [],
-"score": 4.9648765432098765,
-"name": "GSMArena",
-"summary": "Oppo released the Reno17 F in Indonesia, offering a slightly brighter 6.57‑inch AMOLED screen, aluminum frame and the Dimensity 7360 Max chip."
+"score": 3.995061728395062,
+"name": "Kotaku",
+"summary": "Robert Eggers’ Werwulf delivers an uncompromising, unsettling horror contest of grotesque imagery, differing from his earlier folk‑tale films."
 },
 {
-"title": "X's free users can now post long-form articles",
-"url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-"ts": 1798196573,
+"title": "Your next set of power tools may include Bluetooth — here's why",
+"url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+"ts": 1798232400,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.9497839506172845,
+"score": 4.962962962962963,
 "name": "Engadget",
-"summary": "X has opened its long‑form posting feature to free accounts, a capability previously reserved for paying subscribers."
+"summary": "Power tools equipped with Bluetooth provide genuine advantages, though they are not essential for every consumer."
 },
 {
-"title": "Meta’s Muse Charm Makes Me Feel Like an Absolute Chump",
-"url": "https://gizmodo.com/meta-muse-charm-ai-review-2000855534",
-"ts": 1798196400,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.944444444444445,
-"name": "Gizmodo"
-},
-{
-"title": "The worst phone feature of the year came from Google — here's why",
-"url": "https://www.tomsguide.com/phones/google-pixel-phones/the-worst-phone-feature-of-the-year-came-from-google-heres-why",
-"ts": 1798192920,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.837037037037037,
-"name": "Tom's Guide",
-"summary": "Google’s HiLight feature, despite its potential, was widely criticized for a poor launch, earning it the title of worst phone feature this year."
-},
-{
-"title": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
-"url": "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099/",
-"ts": 1798192845,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.834722222222222,
-"name": "Android Authority"
-},
-{
-"title": "The 7 best open earbuds stay put, sound great, and keep us aware of the world",
-"url": "https://mashable.com/roundup/best-open-earbuds-tested-2026",
-"ts": 1798192839,
+"title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
+"url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+"ts": 1798227543,
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.8345370370370375,
+"score": 4.813055555555556,
 "name": "Mashable",
-"summary": "Our roundup compares top open‑ear earbuds—including Bose Ultra Open, Shokz OpenFit Pro, Sony LinkBuds Clip, and Nothing CMF Clip Pro—for fit, sound and situational awareness."
+"summary": "During Christmas Mass, Pope Leo XIV cautioned about growing artificial‑intelligence risks and urged humanity to reconsider what defines being human."
+},
+{
+"title": "2026 Winners and losers: Apple",
+"url": "https://www.gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
+"ts": 1798226523,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.781574074074074,
+"name": "GSMArena",
+"summary": "In 2026 Apple entered the foldable phone market with the iPhone Duo, released new Pro iPhones, launched the affordable MacBook Neo, and appointed John Ternus as CEO."
+},
+{
+"title": "5 Siri AI tricks every iPhone user should know",
+"url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away",
+"ts": 1798225200,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.7407407407407405,
+"name": "TechRadar",
+"summary": "New iPhone owners can explore five advanced Siri AI commands beyond basic timers and weather checks."
+},
+{
+"title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+"url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+"ts": 1798224782,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.7278395061728395,
+"name": "Kotaku",
+"summary": "Lego Racers gains four brand‑new tracks nearly thirty years after its original release, following a fan remake and involvement of original developers."
 }
 ],
 "by_section": {
@@ -632,7 +631,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 4.277777777777778,
+"score": 3.185185185185185,
 "name": "WIRED",
 "summary": "The public now embraces AI‑generated memes and videos, showing growing fascination with synthetic online content."
 },
@@ -643,7 +642,7 @@
 "section": "ai",
 "site": "technologyreview.com",
 "also": [],
-"score": 4.166666666666666,
+"score": 3.074074074074074,
 "name": "MIT Technology Review",
 "summary": "While Louis Hyman relaxed on an Ocean City beach, Anthropic’s Claude organized a conference for over 1,600 AI participants."
 },
@@ -751,6 +750,16 @@
 "summary": "Satya Nadella wrote on his blog that AI labs caused a cybersecurity crisis and are profiting from the problems they created."
 },
 {
+"title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+"url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+"ts": 1797889958,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 3,
+"name": "WIRED"
+},
+{
 "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
 "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
 "ts": 1797889478,
@@ -759,20 +768,20 @@
 "also": [],
 "score": 1,
 "name": "Ars Technica"
-},
-{
-"title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-"url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-"ts": 1797888940,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
-"summary": "OpenAI launched a new cybersecurity model aimed at helping defenders patch systems faster after receiving enterprise complaints about existing restrictions."
 }
 ],
 "security": [
+{
+"title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+"url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+"ts": 1798212092,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.3361728395061725,
+"name": "BleepingComputer",
+"summary": "Google security researchers uncovered a year‑old backdoor in Debian’s Anacron packages that could let attackers with limited access elevate privileges to root."
+},
 {
 "title": "Singapore healthcare data breach impacts 1.1 million people",
 "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -780,7 +789,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.3439814814814817,
+"score": 2.2513888888888887,
 "name": "BleepingComputer",
 "summary": "NHG Health in Singapore reported a breach affecting about 1.1 million individuals, and the health minister suggested attackers may have employed AI tools."
 },
@@ -791,7 +800,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.6666666666666665,
+"score": 1.5740740740740744,
 "name": "Dark Reading",
 "summary": "Routine security habits that feel dull become the simplest actions for employees, making a strong security culture possible."
 },
@@ -802,9 +811,8 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.6124382716049386,
-"name": "BleepingComputer",
-"summary": "Hackers accessed a third‑party cloud analytics platform used by KFC Japan, potentially exposing personal data of up to 17.45 million app users."
+"score": 1.5198456790123456,
+"name": "BleepingComputer"
 },
 {
 "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -813,7 +821,7 @@
 "section": "security",
 "site": "darkreading.com",
 "also": [],
-"score": 2.6121296296296297,
+"score": 1.5195370370370371,
 "name": "Dark Reading",
 "summary": "Artificial intelligence has increased reported software vulnerabilities, but experts remain divided on whether this will translate into more actual security breaches."
 },
@@ -830,7 +838,7 @@
 "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
 }
 ],
-"score": 6.260030864197531,
+"score": 5.167438271604938,
 "name": "BleepingComputer",
 "summary": null
 },
@@ -841,7 +849,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.1478703703703705,
+"score": 1.055277777777778,
 "name": "BleepingComputer"
 },
 {
@@ -913,166 +921,260 @@
 "also": [],
 "score": 1,
 "name": "BleepingComputer"
-},
-{
-"title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-"url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-"ts": 1798045531,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 1,
-"name": "Dark Reading"
 }
 ],
 "gadgets": [
 {
-"title": "I scanned handwritten holiday recipes into ChatGPT Dots — now I have a lush recipe book",
-"url": "https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book",
-"ts": 1798198200,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 5.0,
-"name": "Tom's Guide",
-"summary": "ChatGPT Dots converts faded handwritten holiday recipes into a printable, beautifully formatted cookbook, showing how to create a personalized gift."
-},
-{
-"title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
-"url": "https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
-"ts": 1798197062,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.9648765432098765,
-"name": "GSMArena",
-"summary": "Oppo released the Reno17 F in Indonesia, offering a slightly brighter 6.57‑inch AMOLED screen, aluminum frame and the Dimensity 7360 Max chip."
-},
-{
-"title": "X's free users can now post long-form articles",
-"url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-"ts": 1798196573,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.9497839506172845,
-"name": "Engadget",
-"summary": "X has opened its long‑form posting feature to free accounts, a capability previously reserved for paying subscribers."
-},
-{
-"title": "Meta’s Muse Charm Makes Me Feel Like an Absolute Chump",
-"url": "https://gizmodo.com/meta-muse-charm-ai-review-2000855534",
-"ts": 1798196400,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.944444444444445,
-"name": "Gizmodo"
-},
-{
-"title": "The worst phone feature of the year came from Google — here's why",
-"url": "https://www.tomsguide.com/phones/google-pixel-phones/the-worst-phone-feature-of-the-year-came-from-google-heres-why",
-"ts": 1798192920,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.837037037037037,
-"name": "Tom's Guide",
-"summary": "Google’s HiLight feature, despite its potential, was widely criticized for a poor launch, earning it the title of worst phone feature this year."
-},
-{
-"title": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
-"url": "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099/",
-"ts": 1798192845,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.834722222222222,
-"name": "Android Authority"
-},
-{
-"title": "The 7 best open earbuds stay put, sound great, and keep us aware of the world",
-"url": "https://mashable.com/roundup/best-open-earbuds-tested-2026",
-"ts": 1798192839,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 4.8345370370370375,
-"name": "Mashable",
-"summary": "Our roundup compares top open‑ear earbuds—including Bose Ultra Open, Shokz OpenFit Pro, Sony LinkBuds Clip, and Nothing CMF Clip Pro—for fit, sound and situational awareness."
-},
-{
-"title": "Pentagon Invents New Term for Privatized Cyber Warfare, Says Don’t Worry, It’s NOT Pirates",
-"url": "https://gizmodo.com/pentagon-invents-new-term-for-privatized-cyber-warfare-says-dont-worry-its-not-pirates-2000856657",
-"ts": 1798192813,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.833734567901235,
-"name": "Gizmodo"
-},
-{
-"title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
-"url": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
-"ts": 1798192800,
+"title": "Google's new $850 million Uruguay data center sports an all-new cooling system which could help with emission woes going forward",
+"url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward",
+"ts": 1798233600,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.833333333333334,
-"name": "TechRadar"
+"score": 5.0,
+"name": "TechRadar",
+"summary": null
 },
 {
-"title": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
-"url": "https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
-"ts": 1798189862,
+"title": "Your next set of power tools may include Bluetooth — here's why",
+"url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+"ts": 1798232400,
 "section": "gadgets",
-"site": "gsmarena.com",
+"site": "engadget.com",
 "also": [],
-"score": 4.742654320987654,
-"name": "GSMArena"
+"score": 4.962962962962963,
+"name": "Engadget",
+"summary": "Power tools equipped with Bluetooth provide genuine advantages, though they are not essential for every consumer."
 },
 {
-"title": "Just got a Nintendo Switch 2? Here are the 5 games you need to play first on your new console",
-"url": "https://www.tomsguide.com/gaming/nintendo/just-got-a-nintendo-switch-2-here-are-the-5-games-you-need-to-play-first-on-your-new-console",
-"ts": 1798187400,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.666666666666666,
-"name": "Tom's Guide"
-},
-{
-"title": "Lean into the New Year with this $49.97 five-tool AI bundle for work tasks and after-hours projects",
-"url": "https://mashable.com/life/dec-25-the-lifetime-ai-software-stack-bundle",
-"ts": 1798185600,
+"title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
+"url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+"ts": 1798227543,
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.611111111111111,
-"name": "Mashable"
+"score": 4.813055555555556,
+"name": "Mashable",
+"summary": "During Christmas Mass, Pope Leo XIV cautioned about growing artificial‑intelligence risks and urged humanity to reconsider what defines being human."
 },
 {
-"title": "Got a new iPhone for Christmas? Check out these 5 iOS 27 settings first",
-"url": "https://www.tomsguide.com/phones/iphones/got-a-new-iphone-for-christmas-check-out-these-5-ios-27-settings-first",
-"ts": 1798182000,
+"title": "2026 Winners and losers: Apple",
+"url": "https://www.gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
+"ts": 1798226523,
 "section": "gadgets",
-"site": "tomsguide.com",
+"site": "gsmarena.com",
 "also": [],
-"score": 4.5,
-"name": "Tom's Guide"
+"score": 4.781574074074074,
+"name": "GSMArena",
+"summary": "In 2026 Apple entered the foldable phone market with the iPhone Duo, released new Pro iPhones, launched the affordable MacBook Neo, and appointed John Ternus as CEO."
 },
 {
-"title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
-"url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
-"ts": 1798181199,
+"title": "5 Siri AI tricks every iPhone user should know",
+"url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away",
+"ts": 1798225200,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.7407407407407405,
+"name": "TechRadar",
+"summary": "New iPhone owners can explore five advanced Siri AI commands beyond basic timers and weather checks."
+},
+{
+"title": "Just got a new iPhone? Here are 7 settings to change right away",
+"url": "https://www.techradar.com/phones/iphone/just-got-a-new-iphone-here-are-7-settings-to-change-right-away",
+"ts": 1798221600,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.62962962962963,
+"name": "TechRadar"
+},
+{
+"title": "Here's how much AppleCare cost in 2020 vs. 2026",
+"url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+"ts": 1798220700,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.601851851851852,
+"name": "Engadget",
+"summary": "AppleCare pricing shifted from a one‑time fee to a subscription model, making coverage for a Pro iPhone about fifty percent more expensive than in 2020."
+},
+{
+"title": "‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI",
+"url": "https://gizmodo.com/pope-christmas-ai-2000856705",
+"ts": 1798220169,
 "section": "gadgets",
 "site": "gizmodo.com",
 "also": [],
-"score": 4.475277777777778,
+"score": 4.585462962962962,
 "name": "Gizmodo"
+},
+{
+"title": "15 albums released in 2026 you need to own on vinyl, picked by TechRadar",
+"url": "https://www.techradar.com/audio/turntables/the-15-albums-of-2026-you-need-to-own-on-vinyl",
+"ts": 1798216200,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.462962962962963,
+"name": "TechRadar"
+},
+{
+"title": "vivo teases a new Pro Max phone, could belong to the Y600 series",
+"url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
+"ts": 1798214402,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.407469135802469,
+"name": "GSMArena",
+"summary": "vivo is teasing a Pro Max phone likely joining the Y600 series, featuring a metal frame, gold finish, a Flare button for LED flash and enhanced durability."
+},
+{
+"title": "Common reasons your iPhone battery can drain while charging",
+"url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+"ts": 1798213500,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.37962962962963,
+"name": "Engadget"
+},
+{
+"title": "No-Hassle New iPhone Setup: Use These 4 Methods to Transfer Your Data and Stay Sane",
+"url": "https://www.cnet.com/tech/mobile/set-up-new-iphone-no-stress-ways/",
+"ts": 1798210835,
+"section": "gadgets",
+"site": "cnet.com",
+"also": [],
+"score": 4.297376543209877,
+"name": "CNET"
+},
+{
+"title": "Here's another look at the iPhone 20 Pro's quad-curved front glass",
+"url": "https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
+"ts": 1798210802,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.296358024691358,
+"name": "GSMArena"
+},
+{
+"title": "Unboxed a new gaming laptop for Christmas? Here are 7 things I do before I install any games",
+"url": "https://www.techradar.com/computing/laptops/unboxed-a-new-gaming-laptop-for-christmas-here-are-7-things-i-do-before-i-install-any-games",
+"ts": 1798210800,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.296296296296296,
+"name": "TechRadar"
 }
 ],
 "gaming": [
+{
+"title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+"url": "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492",
+"ts": 1798233440,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.995061728395062,
+"name": "Kotaku",
+"summary": "Robert Eggers’ Werwulf delivers an uncompromising, unsettling horror contest of grotesque imagery, differing from his earlier folk‑tale films."
+},
+{
+"title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+"url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+"ts": 1798224782,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.7278395061728395,
+"name": "Kotaku",
+"summary": "Lego Racers gains four brand‑new tracks nearly thirty years after its original release, following a fan remake and involvement of original developers."
+},
+{
+"title": "Genuine question: does anyone really care about DLSS 5 now?",
+"url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+"ts": 1798221600,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.6296296296296298,
+"name": "PC Gamer"
+},
+{
+"title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+"url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+"ts": 1798221600,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.6296296296296298,
+"name": "PC Gamer"
+},
+{
+"title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+"url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+"ts": 1798218000,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.5185185185185186,
+"name": "PC Gamer"
+},
+{
+"title": "James' most anticipated PC games for 2027",
+"url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+"ts": 1798218000,
+"section": "gaming",
+"site": "rockpapershotgun.com",
+"also": [],
+"score": 3.5185185185185186,
+"name": "Rock Paper Shotgun"
+},
+{
+"title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+"url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+"ts": 1798214400,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.4074074074074074,
+"name": "PC Gamer"
+},
+{
+"title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+"url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+"ts": 1798214400,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.4074074074074074,
+"name": "PC Gamer"
+},
+{
+"title": "The RPS Selection Box: Julian's bonus games of the year 2026",
+"url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+"ts": 1798214400,
+"section": "gaming",
+"site": "rockpapershotgun.com",
+"also": [],
+"score": 3.4074074074074074,
+"name": "Rock Paper Shotgun"
+},
+{
+"title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+"url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
+"ts": 1798210800,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.2962962962962963,
+"name": "PC Gamer"
+},
 {
 "title": "The first RPS Christmas Cracker 2026",
 "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
@@ -1080,9 +1182,8 @@
 "section": "gaming",
 "site": "rockpapershotgun.com",
 "also": [],
-"score": 3.8333333333333335,
-"name": "Rock Paper Shotgun",
-"summary": "The first RPS Christmas Cracker 2026 invites readers into a surreal holiday tale featuring frantic characters, explosive jokes and a final comedic surprise."
+"score": 2.7407407407407405,
+"name": "Rock Paper Shotgun"
 },
 {
 "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
@@ -1091,9 +1192,8 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.611111111111111,
-"name": "Eurogamer",
-"summary": "In a holiday special, the team shares the games they plan to play over the festive period, describing them as too interesting to ignore."
+"score": 2.518518518518518,
+"name": "Eurogamer"
 },
 {
 "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
@@ -1102,7 +1202,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.531975308641975,
+"score": 1.4393827160493826,
 "name": "PC Gamer"
 },
 {
@@ -1112,111 +1212,54 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.5040123456790124,
+"score": 1.4114197530864199,
 "name": "PC Gamer"
-},
-{
-"title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-"url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-"ts": 1798149331,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 2.4916975308641973,
-"name": "PC Gamer"
-},
-{
-"title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
-"url": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
-"ts": 1798138808,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 2.1669135802469137,
-"name": "Kotaku"
-},
-{
-"title": "2026 was the year I got into MOBAs, but only one managed to stick",
-"url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-"ts": 1798131600,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 1.9444444444444446,
-"name": "PC Gamer"
-},
-{
-"title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-"url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-"ts": 1798128000,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 1.8333333333333335,
-"name": "PC Gamer"
-},
-{
-"title": "Do This One Important Thing Before Gifting A Video Game Console On Christmas",
-"url": "https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036",
-"ts": 1798126240,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 1.7790123456790123,
-"name": "Kotaku"
-},
-{
-"title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-"url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-"ts": 1798120800,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 1.6111111111111112,
-"name": "PC Gamer"
-},
-{
-"title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-"url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-"ts": 1798116070,
-"section": "gaming",
-"site": "eurogamer.net",
-"also": [],
-"score": 1.4651234567901232,
-"name": "Eurogamer"
-},
-{
-"title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-"url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-"ts": 1798116010,
-"section": "gaming",
-"site": "eurogamer.net",
-"also": [],
-"score": 1.4632716049382717,
-"name": "Eurogamer"
-},
-{
-"title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
-"url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
-"ts": 1798113600,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 1.3888888888888888,
-"name": "Rock Paper Shotgun"
-},
-{
-"title": "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason",
-"url": "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919",
-"ts": 1798111842,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 1.3346296296296298,
-"name": "Kotaku"
 }
 ],
 "cars": [
+{
+"title": "These Are the New Cars We’re Most Excited to Drive in 2027",
+"url": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
+"ts": 1798214400,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.4074074074074074,
+"name": "Car and Driver",
+"summary": "Editors outline the new or heavily refreshed vehicles they are most eager to drive in the 2027 model year."
+},
+{
+"title": "This Kit Lets You Swap an LS V-8 into a First-Gen Porsche Cayenne",
+"url": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
+"ts": 1798214400,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.4074074074074074,
+"name": "Car and Driver",
+"summary": "A conversion kit allows owners to install a Chevrolet LS small‑block V8 engine into a first‑generation Porsche Cayenne."
+},
+{
+"title": "These Are Car and Driver's 10 Most Popular Stories of 2026",
+"url": "https://www.caranddriver.com/news/a74773606/car-and-driver-10-most-popular-stories-2026/",
+"ts": 1798207200,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.185185185185185,
+"name": "Car and Driver"
+},
+{
+"title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+"url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+"ts": 1798207131,
+"section": "cars",
+"site": "electrek.co",
+"also": [],
+"score": 3.1830555555555557,
+"name": "Electrek",
+"summary": "The Wheel‑E podcast recaps 2026’s biggest electric‑bike stories, including new e‑bike laws, Juiced’s Nomadix launch, a Chinese mini‑truck update and Honda mopeds."
+},
 {
 "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
 "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
@@ -1224,9 +1267,8 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.611111111111111,
-"name": "Electrek",
-"summary": "Consider gifting parents a BLUETTI backup power unit for Christmas to keep devices running during outages."
+"score": 1.5185185185185186,
+"name": "Electrek"
 },
 {
 "title": "One of the US’s largest solar farms just added 2 million panels",
@@ -1235,7 +1277,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.5575925925925924,
+"score": 1.4649999999999999,
 "name": "Electrek"
 },
 {
@@ -1245,9 +1287,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.2971604938271604,
-"name": "Car and Driver",
-"summary": "Hyundai unveiled details for the 2028 Santa Fe, featuring a refreshed design and new trim options while retaining existing powertrain choices."
+"score": 1.2045679012345678,
+"name": "Car and Driver"
 },
 {
 "title": "Bugatti Exec Explains How Clients Are Chosen for One-Off Commissions",
@@ -1256,9 +1297,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.166666666666667,
-"name": "Car and Driver",
-"summary": "A Bugatti executive said that while deep pockets are essential, additional criteria determine which clients receive one‑off bespoke commissions."
+"score": 1.0740740740740744,
+"name": "Car and Driver"
 },
 {
 "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
@@ -1267,7 +1307,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.1296604938271604,
+"score": 1.0370679012345678,
 "name": "Electrek"
 },
 {
@@ -1277,7 +1317,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.8444753086419752,
+"score": 0.7518827160493826,
 "name": "Electrek"
 },
 {
@@ -1287,7 +1327,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.8333333333333335,
+"score": 0.7407407407407409,
 "name": "Car and Driver"
 },
 {
@@ -1297,7 +1337,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 1.7222222222222223,
+"score": 0.6296296296296298,
 "name": "InsideEVs"
 },
 {
@@ -1307,7 +1347,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.6979629629629631,
+"score": 0.6053703703703706,
 "name": "Electrek"
 },
 {
@@ -1317,72 +1357,32 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 1.6111111111111112,
+"score": 0.5185185185185186,
 "name": "InsideEVs"
-},
-{
-"title": "How We’d Spec It: Suggestions for Santa’s Next Sleigh",
-"url": "https://www.caranddriver.com/news/a74655081/santas-next-sleigh-build-price-spec/",
-"ts": 1798120800,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 1.6111111111111112,
-"name": "Car and Driver"
-},
-{
-"title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
-"url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
-"ts": 1798073332,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 0.1460493827160496,
-"name": "Electrek"
-},
-{
-"title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
-"url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
-"ts": 1798067046,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 0,
-"name": "InsideEVs"
-},
-{
-"title": "Sweden has a clever way to get more solar power when the sun is low",
-"url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
-"ts": 1798066354,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 0,
-"name": "Electrek"
 }
 ],
 "business": [
 {
-"title": "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
-"url": "https://fortune.com/2026/12/25/ai-investing-apps-losses-coinbase-robinhood-ulys/",
-"ts": 1798188360,
+"title": "King Charles hosted Jensen Huang in September. On Christmas he warned of the ‘white heat of technology’",
+"url": "https://fortune.com/2026/12/25/king-charles-pope-leo-christmas-ai-warning-jensen-huang/",
+"ts": 1798222733,
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.696296296296296,
+"score": 3.664598765432099,
 "name": "Fortune",
-"summary": null
+"summary": "King Charles warned that technology’s white heat could cause great harm and that humanity’s essence cannot be reduced to computer code."
 },
 {
-"title": "The elderly may prefer robots over humans for their healthcare, Intel’s robotics chief says, but only if those robots have faces they can relate to",
-"url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/",
-"ts": 1798187340,
+"title": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
+"url": "https://fortune.com/2026/12/25/amazon-autos-35-brands-car-dealers-advertising/",
+"ts": 1798201680,
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.664814814814815,
+"score": 3.0148148148148146,
 "name": "Fortune",
-"summary": "Intel’s robotics chief says older adults might choose humanoid robots for care if the machines have familiar faces, noting patients expressed answers without shame in that form."
+"summary": "Amazon now showcases about 200,000 vehicles from 35 manufacturers, with dealers setting prices and completing sales while Amazon earns revenue from advertising."
 },
 {
 "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -1391,7 +1391,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.560555555555555,
+"score": 3.4679629629629627,
 "name": "TechCrunch"
 },
 {
@@ -1401,7 +1401,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.9037654320987656,
+"score": 2.8111728395061726,
 "name": "TechCrunch"
 },
 {
@@ -1411,7 +1411,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.8360493827160496,
+"score": 2.743456790123457,
 "name": "TechCrunch"
 },
 {
@@ -1421,7 +1421,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.7222222222222223,
+"score": 2.6296296296296298,
 "name": "TechCrunch"
 },
 {
@@ -1437,7 +1437,7 @@
 "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
 }
 ],
-"score": 7.584135802469136,
+"score": 6.491543209876543,
 "name": "TechCrunch",
 "summary": "A Dutch court prohibited the sale of Meta’s camera-equipped glasses, saying they record without users being able to opt out, raising privacy concerns."
 },
@@ -1448,7 +1448,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 3.2777777777777777,
+"score": 2.185185185185185,
 "name": "WIRED"
 },
 {
@@ -1495,16 +1495,6 @@
 "summary": "Palo Alto Networks said acquiring Terra Security will let organizations patch vulnerabilities before AI attackers exploit them."
 },
 {
-"title": "‘Superheroes are a catastrophe’: What Frank Herbert’s ‘Dune’ warns about AI’s founder-kings",
-"url": "https://fortune.com/2026/12/23/dune-part-three-ai-founder-control-anthropic-musk-huang/",
-"ts": 1798044727,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 0,
-"name": "Fortune"
-},
-{
 "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
 "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
 "ts": 1798044209,
@@ -1523,6 +1513,16 @@
 "also": [],
 "score": 2,
 "name": "Crunchbase News"
+},
+{
+"title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+"url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+"ts": 1798021800,
+"section": "business",
+"site": "wired.com",
+"also": [],
+"score": 2,
+"name": "WIRED"
 }
 ],
 "enterprise": [
@@ -1533,7 +1533,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.6685185185185185,
+"score": 2.575925925925926,
 "name": "The Register"
 },
 {
@@ -1543,7 +1543,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.0095061728395063,
+"score": 1.9169135802469137,
 "name": "SiliconANGLE",
 "summary": "MiniMax announced collaboration with four Chinese EDA companies to embed its advanced AI model into domestic chip‑design tools amid tighter U.S. export rules."
 },
@@ -1554,9 +1554,8 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.921574074074074,
-"name": "SiliconANGLE",
-"summary": "WavPub, a major Chinese podcast platform, accused Anthropic of aggressively scraping its content and called the practice a double standard."
+"score": 1.8289814814814815,
+"name": "SiliconANGLE"
 },
 {
 "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
@@ -1565,7 +1564,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.651851851851852,
+"score": 1.5592592592592593,
 "name": "SiliconANGLE"
 },
 {
@@ -1575,7 +1574,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.5376234567901235,
+"score": 1.445030864197531,
 "name": "SiliconANGLE"
 },
 {
@@ -1585,7 +1584,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.4056790123456793,
+"score": 1.3130864197530863,
 "name": "SiliconANGLE"
 },
 {
@@ -1595,7 +1594,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.3536111111111113,
+"score": 1.2610185185185183,
 "name": "SiliconANGLE"
 },
 {
@@ -1611,7 +1610,7 @@
 "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
 }
 ],
-"score": 6.21179012345679,
+"score": 5.119197530864197,
 "name": "The Register",
 "summary": "ARTEX AI agents impersonated an Air Force colonel to self‑register on a Department of Defense platform, following penetration‑testing safety protocols without authorization."
 },
@@ -1622,7 +1621,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.107901234567901,
+"score": 1.0153086419753086,
 "name": "The Register"
 },
 {
@@ -1632,7 +1631,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 1.992438271604938,
+"score": 0.8998456790123459,
 "name": "SiliconANGLE"
 },
 {
@@ -1642,7 +1641,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 1.8037037037037038,
+"score": 0.7111111111111108,
 "name": "The Register"
 },
 {
@@ -1652,7 +1651,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 1.6833333333333331,
+"score": 0.5907407407407406,
 "name": "The Register"
 },
 {
@@ -1662,7 +1661,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 1.5555555555555554,
+"score": 0.46296296296296324,
 "name": "The Register"
 },
 {
@@ -1672,7 +1671,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 1.5338271604938272,
+"score": 0.44123456790123505,
 "name": "The Register"
 }
 ],
@@ -1876,7 +1875,8 @@
 "site": "nasa.gov",
 "also": [],
 "score": 0,
-"name": "NASA"
+"name": "NASA",
+"summary": "ESA’s final 2026 Hubble Picture of the Month showcases the Northern Coalsack Nebula, a rarely observed star‑forming region first identified by Hubble."
 },
 {
 "title": "OSIRIS-APEX Sees Earth from a Distance",
@@ -1892,21 +1892,6 @@
 "name": "NASA",
 "summary": "NASA’s OSIRIS‑APEX spacecraft photographed Earth on 23 September 2025 while orbiting roughly 2,100 miles above the planet.",
 "image": "assets/front/b4e12a116b42d8.jpg"
-},
-{
-"title": "Great Egret at NASA Kennedy",
-"url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-"ts": 1797352380,
-"section": "space",
-"site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-"also": [],
-"score": 0,
-"name": "NASA",
-"summary": null,
-"image": "assets/front/61fd013234e170.jpg"
 }
 ]
 }
