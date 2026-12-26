@@ -33,7 +33,8 @@
   "tag": "Private by design",
   "cta": "See how it works",
   "img": "daymapper",
-  "url": "https://daymapper.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=front"
+  "url": "https://daymapper.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=front",
+  "hidden": true
  },
  {
   "id": "mobiarchive",
@@ -43,5 +44,23 @@
   "cta": "Get notified",
   "img": "mobiarchive",
   "url": "https://mobiarchive.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=front"
+ },
+ {
+  "id": "my-desktop-hub",
+  "name": "My Desktop Hub",
+  "line": "Mail, calendar, tasks, files and your apps on one calm Windows screen. Join calls and put three apps side by side.",
+  "tag": "Free for Windows",
+  "cta": "Get it free",
+  "img": "my-desktop-hub",
+  "url": "https://mydesktophub.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=front"
+ },
+ {
+  "id": "vista-recorder",
+  "name": "Vista Recorder",
+  "line": "Record your screen, camera and voice. Auto-zoom follows your clicks, and you cut mistakes by deleting words.",
+  "tag": "€10 once, no subscription",
+  "cta": "See it in action",
+  "img": "vista-recorder",
+  "url": "https://vistarecorder.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=front"
  }
 ]

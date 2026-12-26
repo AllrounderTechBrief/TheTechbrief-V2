@@ -64,7 +64,7 @@
 
 <section class="apps" id="apps"><div class="wrap">
   <div class="head"><h2>Made by us</h2><p>Our own apps, shown in a new order every day.</p></div>
-  <div class="appgrid">{% for a in apps %}<a class="app" href="{{ a.url }}" rel="noopener"><img src="assets/apps/{{ a.img }}.webp" alt="" loading="lazy"><span class="tag">{{ a.tag }}</span><strong>{{ a.name }}</strong><span class="line">{{ a.line }}</span><span class="go">{{ a.cta }}</span></a>{% endfor %}</div>
+  <div class="appgrid{{ ' many' if apps|length > 5 }}">{% for a in apps %}<a class="app" href="{{ a.url }}" rel="noopener"><img src="assets/apps/{{ a.img }}.webp" alt="" loading="lazy"><span class="tag">{{ a.tag }}</span><strong>{{ a.name }}</strong><span class="line">{{ a.line }}</span><span class="go">{{ a.cta }}</span></a>{% endfor %}</div>
 </div></section>
 
 {% if d.security %}<section class="wrap sec">
