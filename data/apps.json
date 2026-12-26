@@ -28,6 +28,8 @@
  },
  {
   "id": "daymapper",
+  "hidden": true,
+  "hidden_reason": "daymapper.thestreamic.in has no site yet; unhide when DayMapper is built and tested",
   "name": "DayMapper",
   "line": "Finds where you were on any date, from your own photos, on your own device.",
   "tag": "Private by design",

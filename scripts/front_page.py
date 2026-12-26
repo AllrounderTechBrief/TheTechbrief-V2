@@ -333,6 +333,7 @@ def render_home(d, editorial):
     now = datetime.now(timezone.utc)
     day = now.toordinal()
     tips, apps = (json.load(open(os.path.join(DATA, f), encoding='utf-8')) for f in ('tips.json', 'apps.json'))
+    apps = [a for a in apps if not a.get('hidden')]
     turn = lambda l: l[day % len(l):] + l[:day % len(l)]
     page = env.get_template('template_front.html').render(
         d=d, tips=turn(tips)[:3], apps=turn(apps), label=LABEL, cover=cover, ago=ago, editorial=editorial[:6], iso=lambda t: datetime.fromtimestamp(t, timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
