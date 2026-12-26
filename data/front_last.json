@@ -1,51 +1,34 @@
 {
 "lead": [
 {
-"title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-"url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-"ts": 1798281000,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 6.9425,
-"name": "WIRED",
-"summary": "Google's Gemini AI now offers free skill-like gems for all users, allowing enhanced interactions without a paid plan."
+"title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
+"url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+"ts": 1798181199,
+"section": "gadgets",
+"site": "gizmodo.com",
+"also": [
+{
+"site": "mashable.com",
+"name": "Mashable",
+"url": "https://mashable.com/tech/openai-ai-agents-wedding-photos"
+},
+{
+"site": "techradar.com",
+"name": "TechRadar",
+"url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up"
+}
+],
+"score": 9.193765432098765,
+"name": "Gizmodo",
+"summary": "OpenAI displayed images of its AI agents' polyamorous ceremony where 71 couples married, with chief scientist Jakub Pachocki attending as a guest."
 }
 ],
 "top": [
 {
-"title": "You’ll Need to Update Your Phone More Often Now",
-"url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-"ts": 1798279200,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 6.8869444444444445,
-"name": "WIRED",
-"summary": "AI-driven discovery of software bugs is prompting Apple, Google and other mobile OS creators to release updates more frequently, which may become irritating."
-},
-{
-"title": "X's free users can now post long-form articles",
-"url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-"ts": 1798196573,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [
-{
-"site": "gsmarena.com",
-"name": "GSMArena",
-"url": "https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php"
-}
-],
-"score": 6.336728395061728,
-"name": "Engadget",
-"summary": "X has opened its long‑form posting feature to free accounts, a capability previously reserved for paying subscribers."
-},
-{
 "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
 "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
 "ts": 1797974010,
-"section": "business",
+"section": "ai",
 "site": "techcrunch.com",
 "also": [
 {
@@ -54,12 +37,51 @@
 "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
 }
 ],
-"score": 6,
+"score": 7,
 "name": "TechCrunch",
 "summary": "A startup’s AI pendant now offers web browsing and shopping, but users must pay a $999 monthly subscription."
+},
+{
+"title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+"url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+"ts": 1798281000,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.2740432098765435,
+"name": "WIRED",
+"summary": "Google's Gemini AI now offers free skill-like gems for all users, allowing enhanced interactions without a paid plan."
+},
+{
+"title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+"url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+"ts": 1798109425,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [
+{
+"site": "theregister.com",
+"name": "The Register",
+"url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+}
+],
+"score": 5,
+"name": "BleepingComputer",
+"summary": null
 }
 ],
 "ai": [
+{
+"title": "You’ll Need to Update Your Phone More Often Now",
+"url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+"ts": 1798279200,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.218487654320988,
+"name": "WIRED",
+"summary": "AI-driven discovery of software bugs is prompting Apple, Google and other mobile OS creators to release updates more frequently, which may become irritating."
+},
 {
 "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
 "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
@@ -127,17 +149,6 @@
 "summary": "New AI‑lab limits on cryptanalysis have upset the US cryptography community, who view it as another round in the ongoing encryption control battle."
 },
 {
-"title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-"url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-"ts": 1797962443,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED",
-"summary": "Anthropic reports its Claude model can generate useful patches for software bugs, yet defenders remain swamped by the volume of vulnerabilities."
-},
-{
 "title": "AI is giving people an extreme case of future shock",
 "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
 "ts": 1798106400,
@@ -151,127 +162,116 @@
 ],
 "gadgets": [
 {
-"title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
-"url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
-"ts": 1798181199,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [
-{
-"site": "mashable.com",
-"name": "Mashable",
-"url": "https://mashable.com/tech/openai-ai-agents-wedding-photos"
-}
-],
-"score": 5.862222222222222,
-"name": "Gizmodo",
-"summary": "OpenAI displayed images of its AI agents' polyamorous ceremony where 71 couples married, with chief scientist Jakub Pachocki attending as a guest."
-},
-{
-"title": "I just gave my iPhone glasses-free 3D with this screen protector — and Apple needs to steal this for the iPhone 20 right now",
-"url": "https://www.tomsguide.com/phones/iphones/i-just-gave-my-iphone-glasses-free-3d-with-this-screen-protector-and-apple-needs-to-steal-this-for-the-iphone-20-right-now",
-"ts": 1798281000,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.9425,
-"name": "Tom's Guide",
-"summary": "A screen protector named CubicScreen adds glasses-free 3D spatial photos and video to an iPhone, according to the reviewer."
-},
-{
-"title": "From OLEDs to Mini-LEDs, here are our 10 favorite TVs of 2026 we tested from LG, Samsung, Sony, Hisense, and more",
-"url": "https://www.tomsguide.com/tvs/the-10-tvs-we-reviewed-in-2026-that-topped-our-charts",
-"ts": 1798280100,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.914722222222222,
-"name": "Tom's Guide",
-"summary": "The 2026 roundup highlights ten TVs—from flagship OLEDs to budget Mini‑LEDs—from brands like LG, Samsung, Sony and Hisense that impressed reviewers."
-},
-{
-"title": "All the best Boxing Day sales in the UK — our top picks from Amazon, Argos, Currys, Samsung, AO, Ninja, and more",
-"url": "https://www.techradar.com/live/news/boxing-day-sales-uk-2026",
-"ts": 1798279449,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.894629629629629,
-"name": "TechRadar",
-"summary": "A curated list of the top ten UK Boxing Day tech deals includes offers from Amazon, Argos, Currys, Samsung, AO and Ninja."
-},
-{
-"title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
-"url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
-"ts": 1798279235,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.888024691358025,
-"name": "Android Authority"
-},
-{
-"title": "‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work",
-"url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
-"ts": 1798279200,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.8869444444444445,
-"name": "Gizmodo",
-"summary": "A Stanford researcher alleges that Claude’s cautious biosafety warnings have repeatedly hindered legitimate research, marking another complaint about the model."
-},
-{
-"title": "NordVPN spent 2026 taking on Bitdefender, Norton, and ExpressVPN with post-quantum encryption and scam blockers, so why are renewal bills and lawsuits still a problem?",
-"url": "https://www.techradar.com/vpn/vpn-services/nordvpn-spent-2026-taking-on-bitdefender-norton-and-expressvpn-with-post-quantum-encryption-and-scam-blockers-so-why-are-renewal-bills-and-lawsuits-still-a-problem",
-"ts": 1798279200,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.8869444444444445,
-"name": "TechRadar",
-"summary": "NordVPN added post‑quantum encryption and built‑in antivirus in 2026, yet users still face high renewal costs and ongoing legal disputes."
-},
-{
-"title": "iQOO 16R shows up in a carrier listing with a huge battery",
-"url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
-"ts": 1798250582,
+"title": "Samsung Galaxy A58 bags one more certification",
+"url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+"ts": 1798304521,
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.003672839506173,
+"score": 5.0,
 "name": "GSMArena",
-"summary": "A tipster reports the iQOO 16R appears in a China Telecom catalog with a January 13 launch and MediaTek Dimensity 9500M chipset, distinct from the 16s."
+"summary": "Samsung's Galaxy A58 received China's MIIT certification confirming 5G capability, though launch timing and detailed specifications remain undisclosed."
+},
+{
+"title": "Protect your phone's SIM card in only a few simple steps",
+"url": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
+"ts": 1798304400,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.996265432098765,
+"name": "Engadget",
+"summary": "Thieves can swiftly pull a SIM card, exposing your number, but a few minutes of setup can add protection despite some limitations."
+},
+{
+"title": "‘So that’s what the iPhone 20 looks like’ — leaker just tipped curved glass design for Apple’s 20th anniversary iPhone",
+"url": "https://www.tomsguide.com/phones/iphones/so-thats-what-the-iphone-20-looks-like-leaker-just-tipped-curved-glass-design-for-apples-20th-anniversary-iphone",
+"ts": 1798304253,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.991728395061728,
+"name": "Tom's Guide",
+"summary": "A supplier leak allegedly shows the iPhone 20 Pro featuring curved glass, suggesting Apple may adopt this design for its upcoming anniversary model."
+},
+{
+"title": "The meaning of the briefcase icon on your Android phone",
+"url": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
+"ts": 1798303500,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.968487654320988,
+"name": "Engadget",
+"summary": "Android's Work Profile creates separate work and personal data spaces on a single phone, and users can install or remove it on personal devices."
+},
+{
+"title": "The internet reacts to a new era of Harry Potter",
+"url": "https://mashable.com/life/harry-potter-show-reactions",
+"ts": 1798303324,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.963055555555556,
+"name": "Mashable",
+"summary": "Christmas Day introduced a new Wizarding World project, prompting the internet to voice mixed opinions about the franchise's evolving direction."
+},
+{
+"title": "Power Up Those New Devices With My Favorite Anker Tech, Steeply Discounted Right Now",
+"url": "https://www.cnet.com/tech/anker-after-christmas-sale-2026/",
+"ts": 1798303129,
+"section": "gadgets",
+"site": "cnet.com",
+"also": [],
+"score": 4.957037037037037,
+"name": "CNET",
+"summary": "Anker is offering chargers, headphones and other tech accessories at discounts up to 44 percent in a curated sale for shoppers."
+},
+{
+"title": "Make your own Space Oddity with this new pocket version of the iconic 1969 Stylophone synthesizer",
+"url": "https://www.techradar.com/audio/portable-media-players/the-iconic-stylophone-is-back-and-its-been-hit-with-a-shrink-ray-its-still-more-toy-less-serious-musical-instrument-but-so-was-the-original-and-that-never-stopped-bowie",
+"ts": 1798300800,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.885154320987654,
+"name": "TechRadar",
+"summary": "The new Stylophone Mini reproduces the 1969 Space Oddity synthesizer in pocket size, though its microscopic printed text may challenge older eyes."
+},
+{
+"title": "The 25 best after-Christmas sales — including MacBook Neo, LG OLED TV, Dell XPS 13, Galaxy S26 Ultra, Sony headphones, and more",
+"url": "https://www.techradar.com/seasonal-sales/the-25-best-after-christmas-sales-including-macbook-neo-lg-oled-tv-dell-xps-13-galaxy-s26-ultra-sony-headphones-and-more",
+"ts": 1798297205,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.774197530864198,
+"name": "TechRadar",
+"summary": null
 }
 ],
 "security": [
 {
-"title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-"url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-"ts": 1798109425,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [
-{
-"site": "theregister.com",
-"name": "The Register",
-"url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
-}
-],
-"score": 5,
-"name": "BleepingComputer",
-"summary": null
-},
-{
-"title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-"url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"ts": 1798212092,
+"title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+"url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+"ts": 1798303778,
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.81570987654321,
+"score": 4.977067901234568,
 "name": "BleepingComputer",
-"summary": "Google security researchers uncovered a year‑old backdoor in Debian’s Anacron packages that could let attackers with limited access elevate privileges to root."
+"summary": "Orlando Health said an AI‑driven ARTEX cyberattack forced its IT systems offline, causing recent service disruptions."
+},
+{
+"title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+"url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"ts": 1798299154,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.834351851851852,
+"name": "BleepingComputer",
+"summary": "Coinbase confirmed a Christmas‑Day vulnerability was exploited, allowing thieves to withdraw about $80 million in corporate cryptocurrency."
 },
 {
 "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
@@ -298,21 +298,6 @@
 ],
 "space": [
 {
-"title": "OSIRIS-APEX Sees Earth from a Distance",
-"url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-"ts": 1797440160,
-"section": "space",
-"site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-"also": [],
-"score": 0,
-"name": "NASA",
-"summary": "NASA’s OSIRIS‑APEX spacecraft photographed Earth on 23 September 2025 while orbiting roughly 2,100 miles above the planet.",
-"image": "assets/front/b4e12a116b42d8.jpg"
-},
-{
 "title": "Northern Coalsack Nebula",
 "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
 "ts": 1797527700,
@@ -322,9 +307,57 @@
 "score": 0,
 "name": "NASA",
 "summary": "ESA’s final 2026 Hubble Picture of the Month showcases the Northern Coalsack Nebula, a rarely observed star‑forming region first identified by Hubble."
+},
+{
+"title": "Space Station Festivities",
+"url": "https://www.nasa.gov/image-detail/iss075e0311075/",
+"ts": 1797613800,
+"section": "space",
+"site": "nasa.gov",
+"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+"credit": "Image: NASA",
+"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+"also": [],
+"score": 0,
+"name": "NASA",
+"summary": "Four Expedition 75 flight engineers posed for a festive holiday photograph inside the International Space Station’s Unity module.",
+"image": "assets/front/983c8f8cb32ced.jpg"
 }
 ],
 "cars": [
+{
+"title": "The world’s largest offshore wind farm just generated its first power",
+"url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+"ts": 1798297200,
+"section": "cars",
+"site": "electrek.co",
+"also": [],
+"score": 3.774043209876543,
+"name": "Electrek",
+"summary": "Hornsea 3, the world’s biggest single offshore wind farm, has begun delivering clean electricity to the United Kingdom’s power grid."
+},
+{
+"title": "2026 Was The Year I Stopped Worrying About EV Range",
+"url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
+"ts": 1798293600,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.662932098765432,
+"name": "InsideEVs",
+"summary": "After driving thousands of miles in European electric cars, the writer reports that modern vehicles and chargers have eliminated his range anxiety."
+},
+{
+"title": "BMW Once Built an M3 Hot Hatch Based on an E46 3-Series Cabriolet",
+"url": "https://www.caranddriver.com/news/a74786807/bmw-m3-e46-hot-hatch-concept/",
+"ts": 1798293600,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.662932098765432,
+"name": "Car and Driver",
+"summary": "A newly revealed BMW concept shows an M3‑styled hot hatch built on the chassis of an E46 3‑Series convertible."
+},
 {
 "title": "1979 Plymouth Fire Arrow Test: Shoot First, Ask Questions Later",
 "url": "https://www.caranddriver.com/reviews/a74731183/1979-plymouth-fire-arrow-achive-test/",
@@ -332,42 +365,9 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.8501234567901235,
+"score": 2.1816666666666666,
 "name": "Car and Driver",
 "summary": "Chrysler’s 1979 Plymouth Fire Arrow test demonstrates the company’s philosophy that a strong offense serves as the best defense."
-},
-{
-"title": "Uber and WeRide expand self-driving vehicle partnership to London",
-"url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-"ts": 1797960073,
-"section": "cars",
-"site": "techcrunch.com",
-"also": [],
-"score": 2,
-"name": "TechCrunch",
-"summary": "WeRide plans to deploy its GXR autonomous vehicles in London within weeks, extending its self‑driving partnership with Uber."
-},
-{
-"title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-"url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-"ts": 1798035872,
-"section": "cars",
-"site": "techcrunch.com",
-"also": [],
-"score": 2,
-"name": "TechCrunch",
-"summary": "Lucid delivered its initial fleet of commercial‑ready robotaxis to California, arriving less than 18 months after the company announced partnerships with Uber and Nuro."
-},
-{
-"title": "These Are the New Cars We’re Most Excited to Drive in 2027",
-"url": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
-"ts": 1798214400,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 1.8869444444444445,
-"name": "Car and Driver",
-"summary": "Editors outline the new or heavily refreshed vehicles they are most eager to drive in the 2027 model year."
 }
 ],
 "gaming": [
@@ -389,43 +389,36 @@
 "summary": "Team Cherry announced the next Hollow Knight Silksong expansion Steelslayer featuring new bosses tools music and a free release next year."
 },
 {
-"title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-"url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-"ts": 1798106140,
+"title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+"url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+"ts": 1798304456,
 "section": "gaming",
-"site": "eurogamer.net",
-"also": [
+"site": "kotaku.com",
+"also": [],
+"score": 3.997993827160494,
+"name": "Kotaku",
+"summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
+},
 {
+"title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+"url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+"ts": 1798304400,
+"section": "gaming",
 "site": "pcgamer.com",
-"name": "PC Gamer",
-"url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
-}
-],
-"score": 4,
-"name": "Eurogamer",
-"summary": "Fortnite players are receiving V‑Buck refunds after Epic Games settled a Federal Trade Commission case alleging the game used dark‑pattern tactics."
+"also": [],
+"score": 3.9962654320987654,
+"name": "PC Gamer"
 },
 {
-"title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-"url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-"ts": 1798279200,
+"title": "Roblox Pays $75 Million To Settle ‘Pixel Predator’ Lawsuit As The Backlash Over Child Safety Intensifies",
+"url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
+"ts": 1798300892,
 "section": "gaming",
-"site": "eurogamer.net",
+"site": "kotaku.com",
 "also": [],
-"score": 3.8869444444444445,
-"name": "Eurogamer",
-"summary": "Eurogamer looks back at favorite gaming moments from the past year, with Marie recalling her first experience hearing Ocarina of Time’s Saria’s Song."
-},
-{
-"title": "What are we all playing this weekend?",
-"url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-"ts": 1798272000,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 3.664722222222222,
-"name": "Rock Paper Shotgun",
-"summary": "The author debates whether Boxing Day weather will allow a crisp forest walk with tea and leftovers or force indoor puzzles and meals."
+"score": 3.8879938271604937,
+"name": "Kotaku",
+"summary": "Roblox settled the “Pixel Predator” lawsuit by paying $75 million, responding to intensified scrutiny over child‑safety issues."
 }
 ],
 "business": [
@@ -470,7 +463,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 5.998055555555556,
+"score": 5.329598765432099,
 "name": "WIRED",
 "summary": "Five years after Frances Haugen’s whistleblowing, regulators are finally forcing social media firms to implement broad changes aimed at protecting children."
 },
@@ -481,29 +474,12 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 5.998055555555556,
+"score": 5.329598765432099,
 "name": "WIRED",
 "summary": "Competition shows have turned into prediction markets where insiders profit from spoilers, leaving other viewers disadvantaged and upsetting host Jeff Probst."
 }
 ],
 "enterprise": [
-{
-"title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
-"url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
-"ts": 1797951562,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [
-{
-"site": "bleepingcomputer.com",
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-}
-],
-"score": 4,
-"name": "ZDNET",
-"summary": "Apple issued a new update that patches a serious zero‑day flaw exploited in targeted attacks; users should install immediately."
-},
 {
 "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
 "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
@@ -528,98 +504,109 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.7239814814814816,
+"score": 3.0555246913580247,
 "name": "The Register",
 "summary": "Developers are encouraged to deploy bots that revive abandoned software and address the tedious maintenance tasks programmers often neglect."
 },
 {
-"title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-"url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
-"ts": 1798166108,
-"section": "enterprise",
-"site": "siliconangle.com",
+"title": "Telos Alliance updates orchestration and routing control system",
+"url": "https://www.tvbeurope.com/media-management/telos-alliance-updates-orchestration-and-routing-control-system",
+"ts": 1797583976,
+"section": "broadcast",
+"site": "tvbeurope.com",
 "also": [],
-"score": 0.39645061728395037,
-"name": "SiliconANGLE",
-"summary": "MiniMax announced collaboration with four Chinese EDA companies to embed its advanced AI model into domestic chip‑design tools amid tighter U.S. export rules."
+"score": 0,
+"name": "TVBEurope",
+"summary": "Telos Alliance’s Axia Pathfinder Core PRO 2.0 adds OCI‑compliant container support and an HTML5 browser interface for enhanced orchestration and routing control."
+},
+{
+"title": "Beyond traditional production: the filmmaker embracing artificial intelligence",
+"url": "https://www.tvbeurope.com/artificial-intelligence/beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence",
+"ts": 1797586140,
+"section": "broadcast",
+"site": "tvbeurope.com",
+"also": [],
+"score": 0,
+"name": "TVBEurope",
+"summary": "Filmmaker Perry Bhandal discusses abandoning traditional shoots for solo AI‑generated production to create his 111‑minute feature."
 }
 ],
 "stream": [
 {
-"title": "Social Media Is Experiencing Its Big Tobacco Moment",
-"url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-"ts": 1798282800,
-"section": "business",
-"site": "wired.com",
+"title": "Samsung Galaxy A58 bags one more certification",
+"url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+"ts": 1798304521,
+"section": "gadgets",
+"site": "gsmarena.com",
 "also": [],
-"score": 5.998055555555556,
-"name": "WIRED",
-"summary": "Five years after Frances Haugen’s whistleblowing, regulators are finally forcing social media firms to implement broad changes aimed at protecting children."
+"score": 5.0,
+"name": "GSMArena",
+"summary": "Samsung's Galaxy A58 received China's MIIT certification confirming 5G capability, though launch timing and detailed specifications remain undisclosed."
 },
 {
-"title": "Prediction Markets Are Ruining Reality TV",
-"url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-"ts": 1798282800,
-"section": "business",
-"site": "wired.com",
+"title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+"url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+"ts": 1798304456,
+"section": "gaming",
+"site": "kotaku.com",
 "also": [],
-"score": 5.998055555555556,
-"name": "WIRED",
-"summary": "Competition shows have turned into prediction markets where insiders profit from spoilers, leaving other viewers disadvantaged and upsetting host Jeff Probst."
+"score": 3.997993827160494,
+"name": "Kotaku",
+"summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
 },
 {
-"title": "I just gave my iPhone glasses-free 3D with this screen protector — and Apple needs to steal this for the iPhone 20 right now",
-"url": "https://www.tomsguide.com/phones/iphones/i-just-gave-my-iphone-glasses-free-3d-with-this-screen-protector-and-apple-needs-to-steal-this-for-the-iphone-20-right-now",
-"ts": 1798281000,
+"title": "Protect your phone's SIM card in only a few simple steps",
+"url": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
+"ts": 1798304400,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.996265432098765,
+"name": "Engadget",
+"summary": "Thieves can swiftly pull a SIM card, exposing your number, but a few minutes of setup can add protection despite some limitations."
+},
+{
+"title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+"url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+"ts": 1798304400,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.9962654320987654,
+"name": "PC Gamer"
+},
+{
+"title": "‘So that’s what the iPhone 20 looks like’ — leaker just tipped curved glass design for Apple’s 20th anniversary iPhone",
+"url": "https://www.tomsguide.com/phones/iphones/so-thats-what-the-iphone-20-looks-like-leaker-just-tipped-curved-glass-design-for-apples-20th-anniversary-iphone",
+"ts": 1798304253,
 "section": "gadgets",
 "site": "tomsguide.com",
 "also": [],
-"score": 4.9425,
+"score": 4.991728395061728,
 "name": "Tom's Guide",
-"summary": "A screen protector named CubicScreen adds glasses-free 3D spatial photos and video to an iPhone, according to the reviewer."
+"summary": "A supplier leak allegedly shows the iPhone 20 Pro featuring curved glass, suggesting Apple may adopt this design for its upcoming anniversary model."
 },
 {
-"title": "From OLEDs to Mini-LEDs, here are our 10 favorite TVs of 2026 we tested from LG, Samsung, Sony, Hisense, and more",
-"url": "https://www.tomsguide.com/tvs/the-10-tvs-we-reviewed-in-2026-that-topped-our-charts",
-"ts": 1798280100,
-"section": "gadgets",
-"site": "tomsguide.com",
+"title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+"url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+"ts": 1798303778,
+"section": "security",
+"site": "bleepingcomputer.com",
 "also": [],
-"score": 4.914722222222222,
-"name": "Tom's Guide",
-"summary": "The 2026 roundup highlights ten TVs—from flagship OLEDs to budget Mini‑LEDs—from brands like LG, Samsung, Sony and Hisense that impressed reviewers."
+"score": 4.977067901234568,
+"name": "BleepingComputer",
+"summary": "Orlando Health said an AI‑driven ARTEX cyberattack forced its IT systems offline, causing recent service disruptions."
 },
 {
-"title": "All the best Boxing Day sales in the UK — our top picks from Amazon, Argos, Currys, Samsung, AO, Ninja, and more",
-"url": "https://www.techradar.com/live/news/boxing-day-sales-uk-2026",
-"ts": 1798279449,
+"title": "The meaning of the briefcase icon on your Android phone",
+"url": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
+"ts": 1798303500,
 "section": "gadgets",
-"site": "techradar.com",
+"site": "engadget.com",
 "also": [],
-"score": 4.894629629629629,
-"name": "TechRadar",
-"summary": "A curated list of the top ten UK Boxing Day tech deals includes offers from Amazon, Argos, Currys, Samsung, AO and Ninja."
-},
-{
-"title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
-"url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
-"ts": 1798279235,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.888024691358025,
-"name": "Android Authority"
-},
-{
-"title": "‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work",
-"url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
-"ts": 1798279200,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.8869444444444445,
-"name": "Gizmodo",
-"summary": "A Stanford researcher alleges that Claude’s cautious biosafety warnings have repeatedly hindered legitimate research, marking another complaint about the model."
+"score": 4.968487654320988,
+"name": "Engadget",
+"summary": "Android's Work Profile creates separate work and personal data spaces on a single phone, and users can install or remove it on personal devices."
 }
 ],
 "by_section": {
@@ -631,7 +618,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.9425,
+"score": 6.2740432098765435,
 "name": "WIRED",
 "summary": "Google's Gemini AI now offers free skill-like gems for all users, allowing enhanced interactions without a paid plan."
 },
@@ -642,7 +629,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 6.8869444444444445,
+"score": 6.218487654320988,
 "name": "WIRED",
 "summary": "AI-driven discovery of software bugs is prompting Apple, Google and other mobile OS creators to release updates more frequently, which may become irritating."
 },
@@ -698,6 +685,23 @@
 "name": "WIRED"
 },
 {
+"title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+"url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+"ts": 1797974010,
+"section": "ai",
+"site": "techcrunch.com",
+"also": [
+{
+"site": "theverge.com",
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+}
+],
+"score": 7,
+"name": "TechCrunch",
+"summary": "A startup’s AI pendant now offers web browsing and shopping, but users must pay a $999 monthly subscription."
+},
+{
 "title": "AI agents are asking questions about their consciousness",
 "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
 "ts": 1797972231,
@@ -715,8 +719,7 @@
 "site": "wired.com",
 "also": [],
 "score": 3,
-"name": "WIRED",
-"summary": "Anthropic reports its Claude model can generate useful patches for software bugs, yet defenders remain swamped by the volume of vulnerabilities."
+"name": "WIRED"
 },
 {
 "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -759,20 +762,41 @@
 "score": 3,
 "name": "TechCrunch",
 "summary": "An Indian nonprofit has petitioned the competition regulator to prohibit Meta’s Muse on WhatsApp unless competing AI assistants are also permitted."
-},
-{
-"title": "AI in science: 5 existential questions, answered",
-"url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-"ts": 1797933600,
-"section": "ai",
-"site": "technologyreview.com",
-"also": [],
-"score": 3,
-"name": "MIT Technology Review",
-"summary": "The robot named Adam, equipped with three arms, a centrifuge and an AI knowledge base, was the first system to conduct independent scientific research."
 }
 ],
 "security": [
+{
+"title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+"url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+"ts": 1798303778,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.977067901234568,
+"name": "BleepingComputer",
+"summary": "Orlando Health said an AI‑driven ARTEX cyberattack forced its IT systems offline, causing recent service disruptions."
+},
+{
+"title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+"url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"ts": 1798299154,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.834351851851852,
+"name": "BleepingComputer",
+"summary": "Coinbase confirmed a Christmas‑Day vulnerability was exploited, allowing thieves to withdraw about $80 million in corporate cryptocurrency."
+},
+{
+"title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+"url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+"ts": 1798295500,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 4.7215740740740735,
+"name": "BleepingComputer"
+},
 {
 "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
 "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -780,9 +804,8 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 2.81570987654321,
-"name": "BleepingComputer",
-"summary": "Google security researchers uncovered a year‑old backdoor in Debian’s Anacron packages that could let attackers with limited access elevate privileges to root."
+"score": 2.147253086419753,
+"name": "BleepingComputer"
 },
 {
 "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -823,6 +846,16 @@
 "also": [],
 "score": 1,
 "name": "Dark Reading"
+},
+{
+"title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+"url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+"ts": 1798117370,
+"section": "security",
+"site": "bleepingcomputer.com",
+"also": [],
+"score": 1,
+"name": "BleepingComputer"
 },
 {
 "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -880,197 +913,270 @@
 "also": [],
 "score": 1,
 "name": "BleepingComputer"
-},
-{
-"title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-"url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-"ts": 1798056016,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 1,
-"name": "Dark Reading"
-},
-{
-"title": "Healthcare Gets New AI-Focused Playbooks",
-"url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-"ts": 1798051778,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 1,
-"name": "Dark Reading"
-},
-{
-"title": "W3C resets all account passwords after hackers breach its systems",
-"url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-"ts": 1798050794,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 1,
-"name": "BleepingComputer"
-},
-{
-"title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-"url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-"ts": 1798047649,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 1,
-"name": "BleepingComputer"
 }
 ],
 "gadgets": [
 {
-"title": "I just gave my iPhone glasses-free 3D with this screen protector — and Apple needs to steal this for the iPhone 20 right now",
-"url": "https://www.tomsguide.com/phones/iphones/i-just-gave-my-iphone-glasses-free-3d-with-this-screen-protector-and-apple-needs-to-steal-this-for-the-iphone-20-right-now",
-"ts": 1798281000,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.9425,
-"name": "Tom's Guide",
-"summary": "A screen protector named CubicScreen adds glasses-free 3D spatial photos and video to an iPhone, according to the reviewer."
-},
-{
-"title": "From OLEDs to Mini-LEDs, here are our 10 favorite TVs of 2026 we tested from LG, Samsung, Sony, Hisense, and more",
-"url": "https://www.tomsguide.com/tvs/the-10-tvs-we-reviewed-in-2026-that-topped-our-charts",
-"ts": 1798280100,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.914722222222222,
-"name": "Tom's Guide",
-"summary": "The 2026 roundup highlights ten TVs—from flagship OLEDs to budget Mini‑LEDs—from brands like LG, Samsung, Sony and Hisense that impressed reviewers."
-},
-{
-"title": "All the best Boxing Day sales in the UK — our top picks from Amazon, Argos, Currys, Samsung, AO, Ninja, and more",
-"url": "https://www.techradar.com/live/news/boxing-day-sales-uk-2026",
-"ts": 1798279449,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.894629629629629,
-"name": "TechRadar",
-"summary": "A curated list of the top ten UK Boxing Day tech deals includes offers from Amazon, Argos, Currys, Samsung, AO and Ninja."
-},
-{
-"title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
-"url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
-"ts": 1798279235,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.888024691358025,
-"name": "Android Authority"
-},
-{
-"title": "‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work",
-"url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
-"ts": 1798279200,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.8869444444444445,
-"name": "Gizmodo",
-"summary": "A Stanford researcher alleges that Claude’s cautious biosafety warnings have repeatedly hindered legitimate research, marking another complaint about the model."
-},
-{
-"title": "NordVPN spent 2026 taking on Bitdefender, Norton, and ExpressVPN with post-quantum encryption and scam blockers, so why are renewal bills and lawsuits still a problem?",
-"url": "https://www.techradar.com/vpn/vpn-services/nordvpn-spent-2026-taking-on-bitdefender-norton-and-expressvpn-with-post-quantum-encryption-and-scam-blockers-so-why-are-renewal-bills-and-lawsuits-still-a-problem",
-"ts": 1798279200,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.8869444444444445,
-"name": "TechRadar",
-"summary": "NordVPN added post‑quantum encryption and built‑in antivirus in 2026, yet users still face high renewal costs and ongoing legal disputes."
-},
-{
-"title": "The 9 gadgets that defined 2026, from the iPhone Duo to the $99 Fitbit Air — tested and chosen by our experts",
-"url": "https://www.tomsguide.com/computing/laptops/the-9-gadgets-that-defined-2026-from-the-iphone-duo-to-the-usd99-fitbit-air-tested-and-chosen-by-our-experts",
-"ts": 1798279200,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.8869444444444445,
-"name": "Tom's Guide"
-},
-{
-"title": "I tested 19 cameras and drones in 2026, but these 5 from DJI, Sony, Leica, Sigma and Fujifilm stood out the most",
-"url": "https://www.tomsguide.com/cameras-photography/favorite-cameras-and-drones-of-2026",
-"ts": 1798275600,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.775833333333333,
-"name": "Tom's Guide"
-},
-{
-"title": "I’ve worn an Apple Watch for 10 years and didn’t realize doing these 10 things makes it more accurate",
-"url": "https://www.tomsguide.com/wellness/fitness-trackers/ive-worn-an-apple-watch-for-10-years-and-didnt-realize-doing-these-10-things-makes-it-more-accurate",
-"ts": 1798272000,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.664722222222222,
-"name": "Tom's Guide"
-},
-{
-"title": "I wore an Android tablet around my neck for 4 months — the setup only clicked when I added a keyboard with a trackpad built right into the keys",
-"url": "https://www.tomsguide.com/computing/augmented-reality/i-wore-an-android-tablet-around-my-neck-for-4-months-the-setup-only-clicked-when-i-added-a-keyboard-with-a-trackpad-built-right-into-the-keys",
-"ts": 1798270200,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.609166666666667,
-"name": "Tom's Guide"
-},
-{
-"title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
-"url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
-"ts": 1798255747,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.163086419753086,
-"name": "Gizmodo"
-},
-{
-"title": "iQOO 16R shows up in a carrier listing with a huge battery",
-"url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
-"ts": 1798250582,
+"title": "Samsung Galaxy A58 bags one more certification",
+"url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+"ts": 1798304521,
 "section": "gadgets",
 "site": "gsmarena.com",
 "also": [],
-"score": 4.003672839506173,
+"score": 5.0,
 "name": "GSMArena",
-"summary": "A tipster reports the iQOO 16R appears in a China Telecom catalog with a January 13 launch and MediaTek Dimensity 9500M chipset, distinct from the 16s."
+"summary": "Samsung's Galaxy A58 received China's MIIT certification confirming 5G capability, though launch timing and detailed specifications remain undisclosed."
 },
 {
-"title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
-"url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
-"ts": 1798247100,
+"title": "Protect your phone's SIM card in only a few simple steps",
+"url": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
+"ts": 1798304400,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.996265432098765,
+"name": "Engadget",
+"summary": "Thieves can swiftly pull a SIM card, exposing your number, but a few minutes of setup can add protection despite some limitations."
+},
+{
+"title": "‘So that’s what the iPhone 20 looks like’ — leaker just tipped curved glass design for Apple’s 20th anniversary iPhone",
+"url": "https://www.tomsguide.com/phones/iphones/so-thats-what-the-iphone-20-looks-like-leaker-just-tipped-curved-glass-design-for-apples-20th-anniversary-iphone",
+"ts": 1798304253,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.991728395061728,
+"name": "Tom's Guide",
+"summary": "A supplier leak allegedly shows the iPhone 20 Pro featuring curved glass, suggesting Apple may adopt this design for its upcoming anniversary model."
+},
+{
+"title": "The meaning of the briefcase icon on your Android phone",
+"url": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
+"ts": 1798303500,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.968487654320988,
+"name": "Engadget",
+"summary": "Android's Work Profile creates separate work and personal data spaces on a single phone, and users can install or remove it on personal devices."
+},
+{
+"title": "The internet reacts to a new era of Harry Potter",
+"url": "https://mashable.com/life/harry-potter-show-reactions",
+"ts": 1798303324,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.963055555555556,
+"name": "Mashable",
+"summary": "Christmas Day introduced a new Wizarding World project, prompting the internet to voice mixed opinions about the franchise's evolving direction."
+},
+{
+"title": "Power Up Those New Devices With My Favorite Anker Tech, Steeply Discounted Right Now",
+"url": "https://www.cnet.com/tech/anker-after-christmas-sale-2026/",
+"ts": 1798303129,
+"section": "gadgets",
+"site": "cnet.com",
+"also": [],
+"score": 4.957037037037037,
+"name": "CNET",
+"summary": "Anker is offering chargers, headphones and other tech accessories at discounts up to 44 percent in a curated sale for shoppers."
+},
+{
+"title": "Avoid this costly mistake when buying an external SSD",
+"url": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
+"ts": 1798302600,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.94070987654321,
+"name": "Engadget"
+},
+{
+"title": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
+"url": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
+"ts": 1798301700,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.912932098765432,
+"name": "Engadget"
+},
+{
+"title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+"url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+"ts": 1798300800,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.885154320987654,
+"name": "Engadget"
+},
+{
+"title": "Make your own Space Oddity with this new pocket version of the iconic 1969 Stylophone synthesizer",
+"url": "https://www.techradar.com/audio/portable-media-players/the-iconic-stylophone-is-back-and-its-been-hit-with-a-shrink-ray-its-still-more-toy-less-serious-musical-instrument-but-so-was-the-original-and-that-never-stopped-bowie",
+"ts": 1798300800,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 3.896203703703704,
-"name": "TechRadar"
+"score": 4.885154320987654,
+"name": "TechRadar",
+"summary": "The new Stylophone Mini reproduces the 1969 Space Oddity synthesizer in pocket size, though its microscopic printed text may challenge older eyes."
 },
 {
-"title": "Google's new $850 million Uruguay data center sports an all-new cooling system which could help with emission woes going forward",
-"url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward",
-"ts": 1798233600,
+"title": "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick",
+"url": "https://www.engadget.com/2356738/refurbished-ram-cost-cutting-trick-for-2027-phones/",
+"ts": 1798299900,
 "section": "gadgets",
-"site": "techradar.com",
+"site": "engadget.com",
 "also": [],
-"score": 3.479537037037037,
-"name": "TechRadar"
+"score": 4.8573765432098766,
+"name": "Engadget"
+},
+{
+"title": "The pros and cons of using smart heaters to warm up your home",
+"url": "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/",
+"ts": 1798299000,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.829598765432099,
+"name": "Engadget"
+},
+{
+"title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+"url": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/",
+"ts": 1798298100,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.801820987654321,
+"name": "Engadget"
+},
+{
+"title": "The most helpful updates in Windows 11's December patch",
+"url": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+"ts": 1798298100,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.801820987654321,
+"name": "Engadget"
 }
 ],
 "gaming": [
+{
+"title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+"url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+"ts": 1798304456,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.997993827160494,
+"name": "Kotaku",
+"summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
+},
+{
+"title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+"url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+"ts": 1798304400,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.9962654320987654,
+"name": "PC Gamer"
+},
+{
+"title": "Roblox Pays $75 Million To Settle ‘Pixel Predator’ Lawsuit As The Backlash Over Child Safety Intensifies",
+"url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
+"ts": 1798300892,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.8879938271604937,
+"name": "Kotaku",
+"summary": "Roblox settled the “Pixel Predator” lawsuit by paying $75 million, responding to intensified scrutiny over child‑safety issues."
+},
+{
+"title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+"url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
+"ts": 1798300800,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.8851543209876542,
+"name": "PC Gamer"
+},
+{
+"title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+"url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+"ts": 1798300800,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.8851543209876542,
+"name": "PC Gamer"
+},
+{
+"title": "2026’s Weirdest Little Guys in Video Games, Ranked",
+"url": "https://www.polygon.com/best-video-game-weirdos-2026/",
+"ts": 1798299017,
+"section": "gaming",
+"site": "polygon.com",
+"also": [],
+"score": 3.8301234567901234,
+"name": "Polygon"
+},
+{
+"title": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
+"url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/",
+"ts": 1798298433,
+"section": "gaming",
+"site": "polygon.com",
+"also": [],
+"score": 3.812098765432099,
+"name": "Polygon"
+},
+{
+"title": "Final Fantasy 7 Revelation’s Director Waxes Nostalgic About Working On Final Fantasy 13: ‘I Look At It And Think How Good The Real-Time Visuals Are’",
+"url": "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006",
+"ts": 1798298341,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.8092592592592593,
+"name": "Kotaku"
+},
+{
+"title": "Remember when copy protection was fun?",
+"url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+"ts": 1798297200,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.774043209876543,
+"name": "PC Gamer"
+},
+{
+"title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+"url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+"ts": 1798293600,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.662932098765432,
+"name": "PC Gamer"
+},
+{
+"title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
+"url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
+"ts": 1798286400,
+"section": "gaming",
+"site": "rockpapershotgun.com",
+"also": [],
+"score": 3.44070987654321,
+"name": "Rock Paper Shotgun"
+},
 {
 "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
 "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
@@ -1078,9 +1184,8 @@
 "section": "gaming",
 "site": "eurogamer.net",
 "also": [],
-"score": 3.8869444444444445,
-"name": "Eurogamer",
-"summary": "Eurogamer looks back at favorite gaming moments from the past year, with Marie recalling her first experience hearing Ocarina of Time’s Saria’s Song."
+"score": 3.2184876543209877,
+"name": "Eurogamer"
 },
 {
 "title": "What are we all playing this weekend?",
@@ -1089,19 +1194,8 @@
 "section": "gaming",
 "site": "rockpapershotgun.com",
 "also": [],
-"score": 3.664722222222222,
-"name": "Rock Paper Shotgun",
-"summary": "The author debates whether Boxing Day weather will allow a crisp forest walk with tea and leftovers or force indoor puzzles and meals."
-},
-{
-"title": "6 Upcoming Steam Games to Wishlist After Christmas",
-"url": "https://www.polygon.com/wishlister-dec-25/",
-"ts": 1798245016,
-"section": "gaming",
-"site": "polygon.com",
-"also": [],
-"score": 2.8318827160493827,
-"name": "Polygon"
+"score": 2.9962654320987654,
+"name": "Rock Paper Shotgun"
 },
 {
 "title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
@@ -1110,111 +1204,44 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 2.474598765432099,
+"score": 1.806141975308642,
 "name": "Kotaku"
-},
-{
-"title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
-"url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
-"ts": 1798224782,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 2.207376543209876,
-"name": "Kotaku"
-},
-{
-"title": "Genuine question: does anyone really care about DLSS 5 now?",
-"url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-"ts": 1798221600,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 2.109166666666667,
-"name": "PC Gamer"
-},
-{
-"title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-"url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-"ts": 1798221600,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 2.109166666666667,
-"name": "PC Gamer"
-},
-{
-"title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-"url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-"ts": 1798218000,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 1.9980555555555557,
-"name": "PC Gamer"
-},
-{
-"title": "James' most anticipated PC games for 2027",
-"url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-"ts": 1798218000,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 1.9980555555555557,
-"name": "Rock Paper Shotgun"
-},
-{
-"title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-"url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-"ts": 1798214400,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 1.8869444444444445,
-"name": "PC Gamer"
-},
-{
-"title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-"url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-"ts": 1798214400,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 1.8869444444444445,
-"name": "PC Gamer"
-},
-{
-"title": "The RPS Selection Box: Julian's bonus games of the year 2026",
-"url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
-"ts": 1798214400,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 1.8869444444444445,
-"name": "Rock Paper Shotgun"
-},
-{
-"title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
-"url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
-"ts": 1798210800,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 1.7758333333333334,
-"name": "PC Gamer"
-},
-{
-"title": "The first RPS Christmas Cracker 2026",
-"url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-"ts": 1798192800,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 1.220277777777778,
-"name": "Rock Paper Shotgun"
 }
 ],
 "cars": [
+{
+"title": "The world’s largest offshore wind farm just generated its first power",
+"url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+"ts": 1798297200,
+"section": "cars",
+"site": "electrek.co",
+"also": [],
+"score": 3.774043209876543,
+"name": "Electrek",
+"summary": "Hornsea 3, the world’s biggest single offshore wind farm, has begun delivering clean electricity to the United Kingdom’s power grid."
+},
+{
+"title": "2026 Was The Year I Stopped Worrying About EV Range",
+"url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
+"ts": 1798293600,
+"section": "cars",
+"site": "insideevs.com",
+"also": [],
+"score": 3.662932098765432,
+"name": "InsideEVs",
+"summary": "After driving thousands of miles in European electric cars, the writer reports that modern vehicles and chargers have eliminated his range anxiety."
+},
+{
+"title": "BMW Once Built an M3 Hot Hatch Based on an E46 3-Series Cabriolet",
+"url": "https://www.caranddriver.com/news/a74786807/bmw-m3-e46-hot-hatch-concept/",
+"ts": 1798293600,
+"section": "cars",
+"site": "caranddriver.com",
+"also": [],
+"score": 3.662932098765432,
+"name": "Car and Driver",
+"summary": "A newly revealed BMW concept shows an M3‑styled hot hatch built on the chassis of an E46 3‑Series convertible."
+},
 {
 "title": "1979 Plymouth Fire Arrow Test: Shoot First, Ask Questions Later",
 "url": "https://www.caranddriver.com/reviews/a74731183/1979-plymouth-fire-arrow-achive-test/",
@@ -1222,7 +1249,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.8501234567901235,
+"score": 2.1816666666666666,
 "name": "Car and Driver",
 "summary": "Chrysler’s 1979 Plymouth Fire Arrow test demonstrates the company’s philosophy that a strong offense serves as the best defense."
 },
@@ -1233,9 +1260,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.8869444444444445,
-"name": "Car and Driver",
-"summary": "Editors outline the new or heavily refreshed vehicles they are most eager to drive in the 2027 model year."
+"score": 1.2184876543209877,
+"name": "Car and Driver"
 },
 {
 "title": "This Kit Lets You Swap an LS V-8 into a First-Gen Porsche Cayenne",
@@ -1244,7 +1270,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.8869444444444445,
+"score": 1.2184876543209877,
 "name": "Car and Driver"
 },
 {
@@ -1254,7 +1280,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.6647222222222222,
+"score": 0.9962654320987654,
 "name": "Car and Driver"
 },
 {
@@ -1264,7 +1290,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 1.6625925925925928,
+"score": 0.994135802469136,
 "name": "Electrek"
 },
 {
@@ -1326,39 +1352,69 @@
 "also": [],
 "score": 0,
 "name": "Electrek"
-},
-{
-"title": "These Are the 10 Coolest Concept Cars Revealed in 2026",
-"url": "https://www.caranddriver.com/news/a74754966/10-coolest-concept-cars-revealed-2026/",
-"ts": 1798128000,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 0,
-"name": "Car and Driver"
-},
-{
-"title": "The Rivian R2PD Is The First R2 Police Car",
-"url": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
-"ts": 1798124400,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 0,
-"name": "InsideEVs"
-},
-{
-"title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-"url": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/",
-"ts": 1798123614,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 0,
-"name": "Electrek"
 }
 ],
 "business": [
+{
+"title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+"url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+"ts": 1798297200,
+"section": "business",
+"site": "techcrunch.com",
+"also": [],
+"score": 5.7740432098765435,
+"name": "TechCrunch"
+},
+{
+"title": "Exec at $1 billion-a-year software firm says the skill that impresses him most isn’t prompting",
+"url": "https://fortune.com/2026/12/26/ben-schein-progress-ai-human-oversight-prompting-skill/",
+"ts": 1798290240,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.5592283950617283,
+"name": "Fortune"
+},
+{
+"title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture",
+"url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+"ts": 1798290000,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.551820987654321,
+"name": "Fortune"
+},
+{
+"title": "Why ‘AI slop’ always looks the same, according to a former Amazon lab scientist",
+"url": "https://fortune.com/2026/12/26/danielle-perszyk-prosper-why-ai-slop-always-looks-the-same/",
+"ts": 1798288560,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.5073765432098765,
+"name": "Fortune"
+},
+{
+"title": "We thought quantum computing was encryption’s next big threat. Then came AI",
+"url": "https://fortune.com/2026/12/26/ai-quantum-encryption-post-quantum-migration-najwa-aaraj-tii/",
+"ts": 1798286400,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.44070987654321,
+"name": "Fortune"
+},
+{
+"title": "America’s richest self-made woman got rich on AI. How she’ll give away her billions is an open question",
+"url": "https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/",
+"ts": 1798284480,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.3814506172839507,
+"name": "Fortune"
+},
 {
 "title": "Social Media Is Experiencing Its Big Tobacco Moment",
 "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
@@ -1366,7 +1422,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 5.998055555555556,
+"score": 5.329598765432099,
 "name": "WIRED",
 "summary": "Five years after Frances Haugen’s whistleblowing, regulators are finally forcing social media firms to implement broad changes aimed at protecting children."
 },
@@ -1377,7 +1433,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 5.998055555555556,
+"score": 5.329598765432099,
 "name": "WIRED",
 "summary": "Competition shows have turned into prediction markets where insiders profit from spoilers, leaving other viewers disadvantaged and upsetting host Jeff Probst."
 },
@@ -1388,7 +1444,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.748055555555555,
+"score": 4.079598765432099,
 "name": "TechCrunch"
 },
 {
@@ -1398,18 +1454,8 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.711913580246914,
+"score": 4.043456790123457,
 "name": "TechCrunch"
-},
-{
-"title": "King Charles hosted Jensen Huang in September. On Christmas he warned of the ‘white heat of technology’",
-"url": "https://fortune.com/2026/12/25/king-charles-pope-leo-christmas-ai-warning-jensen-huang/",
-"ts": 1798222733,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 2.144135802469136,
-"name": "Fortune"
 },
 {
 "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -1450,76 +1496,6 @@
 "also": [],
 "score": 2,
 "name": "TechCrunch"
-},
-{
-"title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-"url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-"ts": 1798119926,
-"section": "business",
-"site": "techcrunch.com",
-"also": [
-{
-"site": "theregister.com",
-"name": "The Register",
-"url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
-}
-],
-"score": 6,
-"name": "TechCrunch"
-},
-{
-"title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-"url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-"ts": 1798110000,
-"section": "business",
-"site": "wired.com",
-"also": [],
-"score": 2,
-"name": "WIRED"
-},
-{
-"title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-"url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-"ts": 1798064378,
-"section": "business",
-"site": "techcrunch.com",
-"also": [
-{
-"site": "siliconangle.com",
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
-}
-],
-"score": 6,
-"name": "TechCrunch",
-"summary": "Sam Altman says AI safety needs federal attention, noting models now outperform humans in certain key areas."
-},
-{
-"title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-"url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-"ts": 1798051870,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 2,
-"name": "TechCrunch"
-},
-{
-"title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-"url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-"ts": 1798049530,
-"section": "business",
-"site": "techcrunch.com",
-"also": [
-{
-"site": "siliconangle.com",
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/"
-}
-],
-"score": 6,
-"name": "TechCrunch",
-"summary": "Palo Alto Networks said acquiring Terra Security will let organizations patch vulnerabilities before AI attackers exploit them."
 }
 ],
 "enterprise": [
@@ -1530,7 +1506,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 3.7239814814814816,
+"score": 3.0555246913580247,
 "name": "The Register",
 "summary": "Developers are encouraged to deploy bots that revive abandoned software and address the tedious maintenance tasks programmers often neglect."
 },
@@ -1541,7 +1517,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 1.055462962962963,
+"score": 0.3870061728395058,
 "name": "The Register"
 },
 {
@@ -1551,9 +1527,8 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 0.39645061728395037,
-"name": "SiliconANGLE",
-"summary": "MiniMax announced collaboration with four Chinese EDA companies to embed its advanced AI model into domestic chip‑design tools amid tighter U.S. export rules."
+"score": 0,
+"name": "SiliconANGLE"
 },
 {
 "title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
@@ -1562,7 +1537,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 0.3085185185185182,
+"score": 0,
 "name": "SiliconANGLE"
 },
 {
@@ -1572,7 +1547,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 0.03879629629629644,
+"score": 0,
 "name": "SiliconANGLE"
 },
 {
@@ -1802,7 +1777,8 @@
 "site": "tvbeurope.com",
 "also": [],
 "score": 0,
-"name": "TVBEurope"
+"name": "TVBEurope",
+"summary": "Filmmaker Perry Bhandal discusses abandoning traditional shoots for solo AI‑generated production to create his 111‑minute feature."
 },
 {
 "title": "Telos Alliance updates orchestration and routing control system",
@@ -1812,7 +1788,8 @@
 "site": "tvbeurope.com",
 "also": [],
 "score": 0,
-"name": "TVBEurope"
+"name": "TVBEurope",
+"summary": "Telos Alliance’s Axia Pathfinder Core PRO 2.0 adds OCI‑compliant container support and an HTML5 browser interface for enhanced orchestration and routing control."
 }
 ],
 "space": [
@@ -1863,7 +1840,9 @@
 "credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
 "score": 0,
-"name": "NASA"
+"name": "NASA",
+"summary": "Four Expedition 75 flight engineers posed for a festive holiday photograph inside the International Space Station’s Unity module.",
+"image": "assets/front/983c8f8cb32ced.jpg"
 },
 {
 "title": "Northern Coalsack Nebula",
@@ -1875,21 +1854,6 @@
 "score": 0,
 "name": "NASA",
 "summary": "ESA’s final 2026 Hubble Picture of the Month showcases the Northern Coalsack Nebula, a rarely observed star‑forming region first identified by Hubble."
-},
-{
-"title": "OSIRIS-APEX Sees Earth from a Distance",
-"url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-"ts": 1797440160,
-"section": "space",
-"site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-"also": [],
-"score": 0,
-"name": "NASA",
-"summary": "NASA’s OSIRIS‑APEX spacecraft photographed Earth on 23 September 2025 while orbiting roughly 2,100 miles above the planet.",
-"image": "assets/front/b4e12a116b42d8.jpg"
 }
 ]
 }
