@@ -20,23 +20,6 @@
 ],
 "top": [
 {
-"title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
-"url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
-"ts": 1798304456,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [
-{
-"site": "pcgamer.com",
-"name": "PC Gamer",
-"url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
-}
-],
-"score": 7.057283950617284,
-"name": "Kotaku",
-"summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
-},
-{
 "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
 "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
 "ts": 1798049530,
@@ -54,18 +37,46 @@
 "summary": "Palo Alto Networks said acquiring Terra Security will let organizations patch vulnerabilities before AI attackers exploit them."
 },
 {
+"title": "It’s Official. I’m a Widget Guy Now",
+"url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+"ts": 1798367400,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.868518518518519,
+"name": "WIRED",
+"summary": "Using Anthropic’s Claude, the author generated custom widgets that transformed their phone into a more personal digital environment."
+},
+{
+"title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+"url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+"ts": 1798304456,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [
+{
+"site": "pcgamer.com",
+"name": "PC Gamer",
+"url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
+}
+],
+"score": 5.925802469135802,
+"name": "Kotaku",
+"summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
+}
+],
+"ai": [
+{
 "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
 "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
 "ts": 1798281000,
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.333333333333333,
+"score": 4.201851851851852,
 "name": "WIRED",
 "summary": "Google's Gemini AI now offers free skill-like gems for all users, allowing enhanced interactions without a paid plan."
-}
-],
-"ai": [
+},
 {
 "title": "You’ll Need to Update Your Phone More Often Now",
 "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
@@ -73,31 +84,9 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.277777777777778,
+"score": 4.146296296296296,
 "name": "WIRED",
 "summary": "AI-driven discovery of software bugs is prompting Apple, Google and other mobile OS creators to release updates more frequently, which may become irritating."
-},
-{
-"title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-"url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-"ts": 1797854400,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED",
-"summary": "A film satirizes OpenAI CEO Sam Altman and other AI leaders, portraying them as reckless and contemptible."
-},
-{
-"title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-"url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-"ts": 1797889958,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED",
-"summary": "Congress passed broad measures to hinder China's progress on advanced AI after comments from Nvidia CEO Jensen Huang."
 },
 {
 "title": "AI in science: 5 existential questions, answered",
@@ -144,6 +133,17 @@
 "summary": null
 },
 {
+"title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+"url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+"ts": 1797962443,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 3,
+"name": "WIRED",
+"summary": "Anthropic reports its Claude model can generate useful patches for software bugs, yet defenders remain swamped by the volume of vulnerabilities."
+},
+{
 "title": "AI is giving people an extreme case of future shock",
 "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
 "ts": 1798106400,
@@ -157,92 +157,92 @@
 ],
 "gadgets": [
 {
-"title": "Don't waste your money by making the wrong PC upgrades",
-"url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
-"ts": 1798335000,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 5.0,
-"name": "Engadget",
-"summary": "Some PC hardware upgrades provide little real benefit, making them poor investments for users expecting noticeable performance improvements."
-},
-{
-"title": "How to block apps from using mobile data on your Android phone",
-"url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
-"ts": 1798333200,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.944444444444445,
-"name": "Engadget",
-"summary": "Android users can limit or completely disable mobile data for specific apps to reduce data‑usage charges."
-},
-{
-"title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-"url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-"ts": 1798330800,
+"title": "Japan's term for losing your job to AI just got voted word of the year",
+"url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+"ts": 1798371000,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.87037037037037,
+"score": 4.979629629629629,
 "name": "TechRadar",
-"summary": "Nvidia CEO Jensen Huang says he will work tirelessly to restore trust by 2027 after controversies and investigations into alleged restricted‑export violations."
+"summary": "The Japanese word “gyurareru,” meaning being replaced by AI at work, was voted the year’s most relevant term."
 },
 {
-"title": "This $60 Brick Did What Every Screen Time App Couldn’t",
-"url": "https://www.cnet.com/health/brick-did-what-screen-time-app-failed-do/",
-"ts": 1798330566,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.863148148148149,
-"name": "CNET",
-"summary": "A $60 hardware device helped a user curb doomscrolling where built‑in screen‑time limits proved ineffective."
-},
-{
-"title": "Honor 800 series tipped to include a wide-screen smartphone",
-"url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
-"ts": 1798326423,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.735277777777778,
-"name": "GSMArena",
-"summary": "Honor’s upcoming 800 series is rumored to add a flat wide‑screen phone, following the 700 series which lacks such a display."
-},
-{
-"title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
-"url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-"ts": 1798326000,
+"title": "FiiO's new Gigas 2 is a budget headphone amp for your laptop",
+"url": "https://www.techradar.com/audio/dacs/if-your-new-years-resolution-was-to-get-better-music-from-your-laptop-a-new-affordable-headphone-amp-comes-at-the-perfect-time",
+"ts": 1798369895,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.722222222222222,
+"score": 4.945524691358025,
 "name": "TechRadar",
-"summary": "Tech leaders have repeatedly claimed AI could reach or surpass human intelligence by year‑end, though this remains an unverified assertion."
+"summary": "FiiO introduced the Gigas 2, a low‑cost headphone amplifier designed for laptop use, just days before year‑end."
 },
 {
-"title": "So did we all get AI slop for Christmas?",
-"url": "https://mashable.com/life/ai-slop-christmas-gift-social-media-reactions",
-"ts": 1798312513,
+"title": "I strapped surround sound speakers to my gaming chair — and they finally fixed my biggest Xbox Series X gripe",
+"url": "https://www.tomsguide.com/gaming/gaming-peripherals/i-strapped-surround-sound-speakers-to-my-gaming-chair-and-they-finally-fixed-my-biggest-xbox-series-x-gripe",
+"ts": 1798369200,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.924074074074074,
+"name": "Tom's Guide",
+"summary": "OXS Thunder Duo X speakers attach to a gaming chair, delivering personal surround sound and featuring HDMI eARC connectivity."
+},
+{
+"title": "Can Kindle Mode turn your Amazon Alexa Tablet into an e-reader? We tried it.",
+"url": "https://mashable.com/tech/kindle-mode-alexa-tablet",
+"ts": 1798365620,
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.305956790123457,
+"score": 4.81358024691358,
 "name": "Mashable",
-"summary": "Online communities are debating a year filled with AI‑generated Christmas gifts and holiday content, labeling much of it as low‑quality slop."
+"summary": "Amazon’s new Alexa tablets include a Kindle Mode that optimizes the device for a more comfortable reading experience."
 },
 {
-"title": "This North Korean Face-Stealing Hack Was a Masterpiece of Evil",
-"url": "https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779",
-"ts": 1798312308,
+"title": "I reviewed 138 products in 2026 and these are my 11 favorites from Marshall, Sony, Razer and others",
+"url": "https://www.tomsguide.com/tech/i-reviewed-138-products-in-2026-and-these-are-my-11-favorites",
+"ts": 1798365600,
 "section": "gadgets",
-"site": "gizmodo.com",
+"site": "tomsguide.com",
 "also": [],
-"score": 4.29962962962963,
-"name": "Gizmodo",
-"summary": "A North Korean cyber tool called FaceStealer, praised by some for its technical artistry, has been condemned as a malicious identity‑theft weapon."
+"score": 4.812962962962963,
+"name": "Tom's Guide",
+"summary": "After testing 138 items in 2026, the author highlights eleven top picks from brands like Marshall, Sony, and Razer."
+},
+{
+"title": "Become a more discerning AI user in 2027 with this $27.97 tool",
+"url": "https://mashable.com/tech/dec-27-askanymodel-ai-pro-plan-lifetime-subscription",
+"ts": 1798365600,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.812962962962963,
+"name": "Mashable",
+"summary": "AskAnyModel AI Pro lets users compare major AI services with a single $27.97 lifetime subscription using code GET12 until January 3."
+},
+{
+"title": "Ulefone Armor 35 Pro hands-on",
+"url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
+"ts": 1798362123,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.705648148148148,
+"name": "GSMArena",
+"summary": "The Ulefone Armor 35 Pro rugged phone features a 1.2 km laser rangefinder, 800‑lumens LED flash, powerful speakers, and an 11,000 mAh battery."
+},
+{
+"title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+"url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+"ts": 1798349522,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.316728395061729,
+"name": "GSMArena",
+"summary": "Huawei will launch the nova 17 series in China on January 5, and a tip suggests the nova 17 SE may hold a 12,000 mAh battery, the brand’s largest ever."
 }
 ],
 "security": [
@@ -270,7 +270,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.036358024691358,
+"score": 2.9048765432098764,
 "name": "BleepingComputer",
 "summary": "Orlando Health said an AI‑driven ARTEX cyberattack forced its IT systems offline, causing recent service disruptions."
 },
@@ -333,9 +333,31 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.1666666666666665,
+"score": 2.035185185185185,
 "name": "Car and Driver",
 "summary": null
+},
+{
+"title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+"url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+"ts": 1798035872,
+"section": "cars",
+"site": "techcrunch.com",
+"also": [],
+"score": 2,
+"name": "TechCrunch",
+"summary": "Lucid delivered its initial fleet of commercial‑ready robotaxis to California, arriving less than 18 months after the company announced partnerships with Uber and Nuro."
+},
+{
+"title": "Tesla delivers its first Cybercab to a private customer",
+"url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+"ts": 1798054021,
+"section": "cars",
+"site": "techcrunch.com",
+"also": [],
+"score": 2,
+"name": "TechCrunch",
+"summary": "Tesla has handed its inaugural two‑seat Cybercab, a steering‑wheel‑free robotaxi, to a private buyer while a federal safety probe continues."
 },
 {
 "title": "The world’s largest offshore wind farm just generated its first power",
@@ -344,31 +366,9 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.833333333333333,
+"score": 1.7018518518518517,
 "name": "Electrek",
 "summary": "Hornsea 3, the world’s biggest single offshore wind farm, has begun delivering clean electricity to the United Kingdom’s power grid."
-},
-{
-"title": "2026 Was The Year I Stopped Worrying About EV Range",
-"url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
-"ts": 1798293600,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 2.7222222222222223,
-"name": "InsideEVs",
-"summary": "After driving thousands of miles in European electric cars, the writer reports that modern vehicles and chargers have eliminated his range anxiety."
-},
-{
-"title": "BMW Once Built an M3 Hot Hatch Based on an E46 3-Series Cabriolet",
-"url": "https://www.caranddriver.com/news/a74786807/bmw-m3-e46-hot-hatch-concept/",
-"ts": 1798293600,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 2.7222222222222223,
-"name": "Car and Driver",
-"summary": "A newly revealed BMW concept shows an M3‑styled hot hatch built on the chassis of an E46 3‑Series convertible."
 }
 ],
 "gaming": [
@@ -385,26 +385,20 @@
 "url": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469"
 }
 ],
-"score": 4.277777777777778,
+"score": 4,
 "name": "Rock Paper Shotgun",
 "summary": "The RPS Selection Box highlights Julian’s top game picks for 2026, criticizing the team’s differing Advent Calendar choices."
 },
 {
-"title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
-"url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-"ts": 1798024640,
+"title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+"url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+"ts": 1798365600,
 "section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [
-{
 "site": "eurogamer.net",
+"also": [],
+"score": 3.812962962962963,
 "name": "Eurogamer",
-"url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
-}
-],
-"score": 4,
-"name": "Rock Paper Shotgun",
-"summary": "Team Cherry announced the next Hollow Knight Silksong expansion Steelslayer featuring new bosses tools music and a free release next year."
+"summary": "Eurogamer reflects on 2026’s standout moments, singling out the perfect final boss fight in Onimusha: Way of the Sword."
 },
 {
 "title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
@@ -413,7 +407,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.7206172839506175,
+"score": 2.5891358024691358,
 "name": "Kotaku",
 "summary": "A dentist in central Mexico now accepts Pokémon cards as payment for procedures such as root canals, according to Dr. David Ochoa."
 },
@@ -424,7 +418,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.60037037037037,
+"score": 2.468888888888889,
 "name": "Kotaku",
 "summary": "Design documents reveal GoldenEye 007’s initial concept closely mimicked Sega’s Virtua Cop, reflecting limited knowledge of console shooters and the Nintendo 64 controller."
 }
@@ -448,37 +442,37 @@
 "summary": "A Dutch court prohibited the sale of Meta’s camera-equipped glasses, saying they record without users being able to opt out, raising privacy concerns."
 },
 {
+"title": "Vibe Printing Is the Future of Manufacturing",
+"url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+"ts": 1798369200,
+"section": "business",
+"site": "wired.com",
+"also": [],
+"score": 5.924074074074074,
+"name": "WIRED",
+"summary": "A new DIY movement employs AI chatbots and 3D printers to create toys, props, and household items at home, reducing reliance on overseas factories."
+},
+{
 "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
 "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
 "ts": 1798320632,
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.556543209876543,
+"score": 4.425061728395062,
 "name": "TechCrunch",
 "summary": "Reports allege North Korean hackers used AI and social engineering to breach crypto platforms, compromising at least five Binance staff before a $6.3 billion attack that halted withdrawals."
 },
 {
-"title": "Social Media Is Experiencing Its Big Tobacco Moment",
-"url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-"ts": 1798282800,
+"title": "Meet the fossil museum director who sued the government over a $4,266 tariff bill on his robot dinosaurs: ‘You have a duty to fight’",
+"url": "https://fortune.com/2026/12/27/meet-the-fossil-museum-director-sued-the-government-4266-dollar-tariff-bill-robot-dinosaurs/",
+"ts": 1798367400,
 "section": "business",
-"site": "wired.com",
+"site": "fortune.com",
 "also": [],
-"score": 4.388888888888889,
-"name": "WIRED",
-"summary": "Five years after Frances Haugen’s whistleblowing, regulators are finally forcing social media firms to implement broad changes aimed at protecting children."
-},
-{
-"title": "Prediction Markets Are Ruining Reality TV",
-"url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-"ts": 1798282800,
-"section": "business",
-"site": "wired.com",
-"also": [],
-"score": 4.388888888888889,
-"name": "WIRED",
-"summary": "Competition shows have turned into prediction markets where insiders profit from spoilers, leaving other viewers disadvantaged and upsetting host Jeff Probst."
+"score": 3.8685185185185187,
+"name": "Fortune",
+"summary": "Fossil museum director Walter Stein is suing over a $4,266 tariff on his robot dinosaur displays, insisting he must fight for reimbursement."
 }
 ],
 "enterprise": [
@@ -500,13 +494,24 @@
 "summary": "ARTEX AI agents impersonated an Air Force colonel to self‑register on a Department of Defense platform, following penetration‑testing safety protocols without authorization."
 },
 {
+"title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+"url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+"ts": 1798371660,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 4.0,
+"name": "The Register",
+"summary": "Supercomputing trends reappear as AI developers confront the same long‑standing challenges that high‑performance computing experts have tackled for decades."
+},
+{
 "title": "Your security budget shouldn’t be set by the people who feel safest",
 "url": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
 "ts": 1798300847,
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.945895061728395,
+"score": 1.8144135802469137,
 "name": "SiliconANGLE",
 "summary": "A DNSFilter survey finds 46% of security staff say budget decisions are hindered by gaps between executives and cybersecurity teams amid AI‑driven attacks."
 },
@@ -517,100 +522,103 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.9450617283950615,
+"score": 1.8135802469135802,
 "name": "SiliconANGLE",
 "summary": "The Jevons paradox shows that greater AI efficiency fuels higher demand, prompting companies to embrace rather than suppress this accelerating consumption trend."
-},
-{
-"title": "If you must vibe code, here are some projects we'd like to see",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-"ts": 1798273920,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 2.1148148148148147,
-"name": "The Register",
-"summary": "Developers are encouraged to deploy bots that revive abandoned software and address the tedious maintenance tasks programmers often neglect."
 }
 ],
 "stream": [
 {
-"title": "Don't waste your money by making the wrong PC upgrades",
-"url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
-"ts": 1798335000,
-"section": "gadgets",
-"site": "engadget.com",
+"title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+"url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+"ts": 1798371660,
+"section": "enterprise",
+"site": "theregister.com",
 "also": [],
-"score": 5.0,
-"name": "Engadget",
-"summary": "Some PC hardware upgrades provide little real benefit, making them poor investments for users expecting noticeable performance improvements."
+"score": 4.0,
+"name": "The Register",
+"summary": "Supercomputing trends reappear as AI developers confront the same long‑standing challenges that high‑performance computing experts have tackled for decades."
 },
 {
-"title": "How to block apps from using mobile data on your Android phone",
-"url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
-"ts": 1798333200,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.944444444444445,
-"name": "Engadget",
-"summary": "Android users can limit or completely disable mobile data for specific apps to reduce data‑usage charges."
-},
-{
-"title": "Stop using your cheap smart plugs — they could be a security risk",
-"url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-"ts": 1798331400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.888888888888889,
-"name": "Engadget"
-},
-{
-"title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-"url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-"ts": 1798330800,
+"title": "Japan's term for losing your job to AI just got voted word of the year",
+"url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+"ts": 1798371000,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.87037037037037,
+"score": 4.979629629629629,
 "name": "TechRadar",
-"summary": "Nvidia CEO Jensen Huang says he will work tirelessly to restore trust by 2027 after controversies and investigations into alleged restricted‑export violations."
+"summary": "The Japanese word “gyurareru,” meaning being replaced by AI at work, was voted the year’s most relevant term."
 },
 {
-"title": "This $60 Brick Did What Every Screen Time App Couldn’t",
-"url": "https://www.cnet.com/health/brick-did-what-screen-time-app-failed-do/",
-"ts": 1798330566,
+"title": "FiiO's new Gigas 2 is a budget headphone amp for your laptop",
+"url": "https://www.techradar.com/audio/dacs/if-your-new-years-resolution-was-to-get-better-music-from-your-laptop-a-new-affordable-headphone-amp-comes-at-the-perfect-time",
+"ts": 1798369895,
 "section": "gadgets",
-"site": "cnet.com",
+"site": "techradar.com",
 "also": [],
-"score": 4.863148148148149,
-"name": "CNET",
-"summary": "A $60 hardware device helped a user curb doomscrolling where built‑in screen‑time limits proved ineffective."
+"score": 4.945524691358025,
+"name": "TechRadar",
+"summary": "FiiO introduced the Gigas 2, a low‑cost headphone amplifier designed for laptop use, just days before year‑end."
 },
 {
-"title": "10 devices that can be powered by an Ethernet cable",
-"url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
-"ts": 1798330500,
-"section": "gadgets",
-"site": "engadget.com",
+"title": "Vibe Printing Is the Future of Manufacturing",
+"url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+"ts": 1798369200,
+"section": "business",
+"site": "wired.com",
 "also": [],
-"score": 4.861111111111111,
-"name": "Engadget"
+"score": 5.924074074074074,
+"name": "WIRED",
+"summary": "A new DIY movement employs AI chatbots and 3D printers to create toys, props, and household items at home, reducing reliance on overseas factories."
 },
 {
-"title": "Is it safe to leave LED lights on 24/7?",
-"url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
-"ts": 1798329600,
+"title": "I strapped surround sound speakers to my gaming chair — and they finally fixed my biggest Xbox Series X gripe",
+"url": "https://www.tomsguide.com/gaming/gaming-peripherals/i-strapped-surround-sound-speakers-to-my-gaming-chair-and-they-finally-fixed-my-biggest-xbox-series-x-gripe",
+"ts": 1798369200,
 "section": "gadgets",
-"site": "engadget.com",
+"site": "tomsguide.com",
 "also": [],
-"score": 4.833333333333334,
-"name": "Engadget"
+"score": 4.924074074074074,
+"name": "Tom's Guide",
+"summary": "OXS Thunder Duo X speakers attach to a gaming chair, delivering personal surround sound and featuring HDMI eARC connectivity."
+},
+{
+"title": "Meet the fossil museum director who sued the government over a $4,266 tariff bill on his robot dinosaurs: ‘You have a duty to fight’",
+"url": "https://fortune.com/2026/12/27/meet-the-fossil-museum-director-sued-the-government-4266-dollar-tariff-bill-robot-dinosaurs/",
+"ts": 1798367400,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.8685185185185187,
+"name": "Fortune",
+"summary": "Fossil museum director Walter Stein is suing over a $4,266 tariff on his robot dinosaur displays, insisting he must fight for reimbursement."
+},
+{
+"title": "Can Kindle Mode turn your Amazon Alexa Tablet into an e-reader? We tried it.",
+"url": "https://mashable.com/tech/kindle-mode-alexa-tablet",
+"ts": 1798365620,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.81358024691358,
+"name": "Mashable",
+"summary": "Amazon’s new Alexa tablets include a Kindle Mode that optimizes the device for a more comfortable reading experience."
 }
 ],
 "by_section": {
 "ai": [
+{
+"title": "It’s Official. I’m a Widget Guy Now",
+"url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+"ts": 1798367400,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 6.868518518518519,
+"name": "WIRED",
+"summary": "Using Anthropic’s Claude, the author generated custom widgets that transformed their phone into a more personal digital environment."
+},
 {
 "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
 "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
@@ -618,7 +626,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.333333333333333,
+"score": 4.201851851851852,
 "name": "WIRED",
 "summary": "Google's Gemini AI now offers free skill-like gems for all users, allowing enhanced interactions without a paid plan."
 },
@@ -629,7 +637,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.277777777777778,
+"score": 4.146296296296296,
 "name": "WIRED",
 "summary": "AI-driven discovery of software bugs is prompting Apple, Google and other mobile OS creators to release updates more frequently, which may become irritating."
 },
@@ -712,6 +720,16 @@
 "name": "Ars Technica"
 },
 {
+"title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+"url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+"ts": 1798021800,
+"section": "ai",
+"site": "wired.com",
+"also": [],
+"score": 3,
+"name": "WIRED"
+},
+{
 "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
 "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
 "ts": 1798009200,
@@ -747,27 +765,6 @@
 "also": [],
 "score": 3,
 "name": "TechCrunch"
-},
-{
-"title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-"url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-"ts": 1797962443,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED"
-},
-{
-"title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-"url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-"ts": 1797957710,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
-"summary": null
 }
 ],
 "security": [
@@ -778,7 +775,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.036358024691358,
+"score": 2.9048765432098764,
 "name": "BleepingComputer",
 "summary": "Orlando Health said an AI‑driven ARTEX cyberattack forced its IT systems offline, causing recent service disruptions."
 },
@@ -789,7 +786,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.893641975308642,
+"score": 2.7621604938271607,
 "name": "BleepingComputer"
 },
 {
@@ -799,7 +796,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 3.7808641975308643,
+"score": 2.6493827160493826,
 "name": "BleepingComputer"
 },
 {
@@ -809,7 +806,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 1.2065432098765436,
+"score": 1,
 "name": "BleepingComputer"
 },
 {
@@ -922,153 +919,166 @@
 ],
 "gadgets": [
 {
+"title": "Japan's term for losing your job to AI just got voted word of the year",
+"url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+"ts": 1798371000,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.979629629629629,
+"name": "TechRadar",
+"summary": "The Japanese word “gyurareru,” meaning being replaced by AI at work, was voted the year’s most relevant term."
+},
+{
+"title": "FiiO's new Gigas 2 is a budget headphone amp for your laptop",
+"url": "https://www.techradar.com/audio/dacs/if-your-new-years-resolution-was-to-get-better-music-from-your-laptop-a-new-affordable-headphone-amp-comes-at-the-perfect-time",
+"ts": 1798369895,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.945524691358025,
+"name": "TechRadar",
+"summary": "FiiO introduced the Gigas 2, a low‑cost headphone amplifier designed for laptop use, just days before year‑end."
+},
+{
+"title": "I strapped surround sound speakers to my gaming chair — and they finally fixed my biggest Xbox Series X gripe",
+"url": "https://www.tomsguide.com/gaming/gaming-peripherals/i-strapped-surround-sound-speakers-to-my-gaming-chair-and-they-finally-fixed-my-biggest-xbox-series-x-gripe",
+"ts": 1798369200,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.924074074074074,
+"name": "Tom's Guide",
+"summary": "OXS Thunder Duo X speakers attach to a gaming chair, delivering personal surround sound and featuring HDMI eARC connectivity."
+},
+{
+"title": "Can Kindle Mode turn your Amazon Alexa Tablet into an e-reader? We tried it.",
+"url": "https://mashable.com/tech/kindle-mode-alexa-tablet",
+"ts": 1798365620,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.81358024691358,
+"name": "Mashable",
+"summary": "Amazon’s new Alexa tablets include a Kindle Mode that optimizes the device for a more comfortable reading experience."
+},
+{
+"title": "From budget VPN to quantum-ready security suite: How Surfshark’s Dausos protocol, KPMG audit, and a LaLiga showdown redefined the brand in 2026",
+"url": "https://www.techradar.com/vpn/vpn-services/from-budget-vpn-to-quantum-ready-security-suite-how-surfsharks-dausos-protocol-kpmg-audit-and-a-laliga-showdown-redefined-the-brand-in-2026",
+"ts": 1798365600,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.812962962962963,
+"name": "TechRadar"
+},
+{
+"title": "I reviewed 138 products in 2026 and these are my 11 favorites from Marshall, Sony, Razer and others",
+"url": "https://www.tomsguide.com/tech/i-reviewed-138-products-in-2026-and-these-are-my-11-favorites",
+"ts": 1798365600,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.812962962962963,
+"name": "Tom's Guide",
+"summary": "After testing 138 items in 2026, the author highlights eleven top picks from brands like Marshall, Sony, and Razer."
+},
+{
+"title": "Become a more discerning AI user in 2027 with this $27.97 tool",
+"url": "https://mashable.com/tech/dec-27-askanymodel-ai-pro-plan-lifetime-subscription",
+"ts": 1798365600,
+"section": "gadgets",
+"site": "mashable.com",
+"also": [],
+"score": 4.812962962962963,
+"name": "Mashable",
+"summary": "AskAnyModel AI Pro lets users compare major AI services with a single $27.97 lifetime subscription using code GET12 until January 3."
+},
+{
+"title": "The coolest gadget I tested in 2026 doesn’t just level up astrophotography — it gives me an AR map of the night sky",
+"url": "https://www.tomsguide.com/phones/the-coolest-gadget-i-tested-in-2026-doesnt-just-level-up-astrophotography-it-gives-me-an-ar-map-of-the-night-sky",
+"ts": 1798364700,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.785185185185185,
+"name": "Tom's Guide"
+},
+{
+"title": "Ulefone Armor 35 Pro hands-on",
+"url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
+"ts": 1798362123,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.705648148148148,
+"name": "GSMArena",
+"summary": "The Ulefone Armor 35 Pro rugged phone features a 1.2 km laser rangefinder, 800‑lumens LED flash, powerful speakers, and an 11,000 mAh battery."
+},
+{
+"title": "Unboxed a robot vacuum this Christmas? 6 essential steps before its first clean",
+"url": "https://www.techradar.com/home/robot-vacuums/got-a-new-robot-vacuum-for-christmas-dont-send-it-out-on-a-run-just-yet-here-are-6-quick-things-to-do-first-for-smarter-snag-free-cleaning",
+"ts": 1798362000,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.701851851851852,
+"name": "TechRadar"
+},
+{
+"title": "8 must-play games you (probably) skipped in 2026 on PS5, Switch 2, Xbox and PC",
+"url": "https://www.tomsguide.com/gaming/8-must-play-games-you-probably-skipped-in-2026-on-ps5-switch-2-xbox-and-pc",
+"ts": 1798361100,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.674074074074074,
+"name": "Tom's Guide"
+},
+{
+"title": "From Sora to GPT-4o, the AI tools and features we said goodbye to in 2026",
+"url": "https://www.tomsguide.com/ai/from-sora-to-gpt-4o-the-ai-tools-and-features-we-said-goodbye-to-in-2026",
+"ts": 1798360200,
+"section": "gadgets",
+"site": "tomsguide.com",
+"also": [],
+"score": 4.646296296296296,
+"name": "Tom's Guide"
+},
+{
+"title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+"url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+"ts": 1798349522,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.316728395061729,
+"name": "GSMArena",
+"summary": "Huawei will launch the nova 17 series in China on January 5, and a tip suggests the nova 17 SE may hold a 12,000 mAh battery, the brand’s largest ever."
+},
+{
 "title": "Don't waste your money by making the wrong PC upgrades",
 "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
 "ts": 1798335000,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 5.0,
-"name": "Engadget",
-"summary": "Some PC hardware upgrades provide little real benefit, making them poor investments for users expecting noticeable performance improvements."
-},
-{
-"title": "How to block apps from using mobile data on your Android phone",
-"url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
-"ts": 1798333200,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.944444444444445,
-"name": "Engadget",
-"summary": "Android users can limit or completely disable mobile data for specific apps to reduce data‑usage charges."
-},
-{
-"title": "Stop using your cheap smart plugs — they could be a security risk",
-"url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-"ts": 1798331400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.888888888888889,
-"name": "Engadget"
-},
-{
-"title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-"url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-"ts": 1798330800,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.87037037037037,
-"name": "TechRadar",
-"summary": "Nvidia CEO Jensen Huang says he will work tirelessly to restore trust by 2027 after controversies and investigations into alleged restricted‑export violations."
-},
-{
-"title": "This $60 Brick Did What Every Screen Time App Couldn’t",
-"url": "https://www.cnet.com/health/brick-did-what-screen-time-app-failed-do/",
-"ts": 1798330566,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.863148148148149,
-"name": "CNET",
-"summary": "A $60 hardware device helped a user curb doomscrolling where built‑in screen‑time limits proved ineffective."
-},
-{
-"title": "10 devices that can be powered by an Ethernet cable",
-"url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
-"ts": 1798330500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.861111111111111,
-"name": "Engadget"
-},
-{
-"title": "Is it safe to leave LED lights on 24/7?",
-"url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
-"ts": 1798329600,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.833333333333334,
-"name": "Engadget"
-},
-{
-"title": "The QR code iPhone and Android feature most people probably overlook",
-"url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
-"ts": 1798327800,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.777777777777778,
-"name": "Engadget"
-},
-{
-"title": "Honor 800 series tipped to include a wide-screen smartphone",
-"url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
-"ts": 1798326423,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.735277777777778,
-"name": "GSMArena",
-"summary": "Honor’s upcoming 800 series is rumored to add a flat wide‑screen phone, following the 700 series which lacks such a display."
-},
-{
-"title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
-"url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-"ts": 1798326000,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.722222222222222,
-"name": "TechRadar",
-"summary": "Tech leaders have repeatedly claimed AI could reach or surpass human intelligence by year‑end, though this remains an unverified assertion."
-},
-{
-"title": "3 things to consider when buying a new Samsung phone",
-"url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
-"ts": 1798324200,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.666666666666666,
-"name": "Engadget"
-},
-{
-"title": "Apple will let you customize its products — here's how to do it",
-"url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
-"ts": 1798322400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.611111111111111,
-"name": "Engadget"
-},
-{
-"title": "The reason why your PlayStation 5 has so many firmware updates",
-"url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-"ts": 1798320600,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.555555555555555,
-"name": "Engadget"
-},
-{
-"title": "Here's how much SiriusXM cost in 2020 vs. 2026",
-"url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
-"ts": 1798319700,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.527777777777778,
+"score": 3.8685185185185187,
 "name": "Engadget"
 }
 ],
 "gaming": [
+{
+"title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+"url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+"ts": 1798365600,
+"section": "gaming",
+"site": "eurogamer.net",
+"also": [],
+"score": 3.812962962962963,
+"name": "Eurogamer",
+"summary": "Eurogamer reflects on 2026’s standout moments, singling out the perfect final boss fight in Onimusha: Way of the Sword."
+},
 {
 "title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
 "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
@@ -1076,7 +1086,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.7206172839506175,
+"score": 2.5891358024691358,
 "name": "Kotaku",
 "summary": "A dentist in central Mexico now accepts Pokémon cards as payment for procedures such as root canals, according to Dr. David Ochoa."
 },
@@ -1087,7 +1097,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.60037037037037,
+"score": 2.468888888888889,
 "name": "Kotaku",
 "summary": "Design documents reveal GoldenEye 007’s initial concept closely mimicked Sega’s Virtua Cop, reflecting limited knowledge of console shooters and the Nintendo 64 controller."
 },
@@ -1098,7 +1108,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.3600617283950616,
+"score": 2.2285802469135803,
 "name": "PC Gamer"
 },
 {
@@ -1108,7 +1118,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.1666666666666665,
+"score": 2.035185185185185,
 "name": "PC Gamer"
 },
 {
@@ -1118,7 +1128,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.1666666666666665,
+"score": 2.035185185185185,
 "name": "PC Gamer"
 },
 {
@@ -1134,7 +1144,7 @@
 "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
 }
 ],
-"score": 7.057283950617284,
+"score": 5.925802469135802,
 "name": "Kotaku",
 "summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
 },
@@ -1145,7 +1155,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.0555555555555554,
+"score": 1.924074074074074,
 "name": "PC Gamer"
 },
 {
@@ -1155,7 +1165,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 2.947283950617284,
+"score": 1.8158024691358023,
 "name": "Kotaku"
 },
 {
@@ -1165,7 +1175,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.9444444444444446,
+"score": 1.8129629629629629,
 "name": "PC Gamer"
 },
 {
@@ -1175,7 +1185,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.9444444444444446,
+"score": 1.8129629629629629,
 "name": "PC Gamer"
 },
 {
@@ -1185,7 +1195,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 2.8685493827160498,
+"score": 1.737067901234568,
 "name": "Kotaku"
 },
 {
@@ -1195,7 +1205,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.833333333333333,
+"score": 1.7018518518518517,
 "name": "PC Gamer"
 },
 {
@@ -1205,18 +1215,8 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 2.7222222222222223,
+"score": 1.5907407407407406,
 "name": "PC Gamer"
-},
-{
-"title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-"url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-"ts": 1798286400,
-"section": "gaming",
-"site": "rockpapershotgun.com",
-"also": [],
-"score": 2.5,
-"name": "Rock Paper Shotgun"
 }
 ],
 "cars": [
@@ -1227,7 +1227,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.1666666666666665,
+"score": 2.035185185185185,
 "name": "Car and Driver",
 "summary": null
 },
@@ -1238,7 +1238,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 2.833333333333333,
+"score": 1.7018518518518517,
 "name": "Electrek",
 "summary": "Hornsea 3, the world’s biggest single offshore wind farm, has begun delivering clean electricity to the United Kingdom’s power grid."
 },
@@ -1249,9 +1249,8 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 2.7222222222222223,
-"name": "InsideEVs",
-"summary": "After driving thousands of miles in European electric cars, the writer reports that modern vehicles and chargers have eliminated his range anxiety."
+"score": 1.5907407407407406,
+"name": "InsideEVs"
 },
 {
 "title": "BMW Once Built an M3 Hot Hatch Based on an E46 3-Series Cabriolet",
@@ -1260,9 +1259,8 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 2.7222222222222223,
-"name": "Car and Driver",
-"summary": "A newly revealed BMW concept shows an M3‑styled hot hatch built on the chassis of an E46 3‑Series convertible."
+"score": 1.5907407407407406,
+"name": "Car and Driver"
 },
 {
 "title": "1979 Plymouth Fire Arrow Test: Shoot First, Ask Questions Later",
@@ -1271,7 +1269,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.240956790123457,
+"score": 0.10947530864197486,
 "name": "Car and Driver"
 },
 {
@@ -1281,7 +1279,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 0.2777777777777777,
+"score": 0,
 "name": "Car and Driver"
 },
 {
@@ -1291,7 +1289,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 0.2777777777777777,
+"score": 0,
 "name": "Car and Driver"
 },
 {
@@ -1301,7 +1299,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 0.05555555555555536,
+"score": 0,
 "name": "Car and Driver"
 },
 {
@@ -1311,7 +1309,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 0.05342592592592643,
+"score": 0,
 "name": "Electrek"
 },
 {
@@ -1367,13 +1365,45 @@
 ],
 "business": [
 {
+"title": "Vibe Printing Is the Future of Manufacturing",
+"url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+"ts": 1798369200,
+"section": "business",
+"site": "wired.com",
+"also": [],
+"score": 5.924074074074074,
+"name": "WIRED",
+"summary": "A new DIY movement employs AI chatbots and 3D printers to create toys, props, and household items at home, reducing reliance on overseas factories."
+},
+{
+"title": "Meet the fossil museum director who sued the government over a $4,266 tariff bill on his robot dinosaurs: ‘You have a duty to fight’",
+"url": "https://fortune.com/2026/12/27/meet-the-fossil-museum-director-sued-the-government-4266-dollar-tariff-bill-robot-dinosaurs/",
+"ts": 1798367400,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.8685185185185187,
+"name": "Fortune",
+"summary": "Fossil museum director Walter Stein is suing over a $4,266 tariff on his robot dinosaur displays, insisting he must fight for reimbursement."
+},
+{
+"title": "The ever-longer race to build the ‘holy grail’ of batteries is heating up, and little-known QuantumScape is betting on itself",
+"url": "https://fortune.com/2026/12/27/race-build-holy-grail-batteries-heating-up-quantumscape/",
+"ts": 1798358700,
+"section": "business",
+"site": "fortune.com",
+"also": [],
+"score": 3.6,
+"name": "Fortune"
+},
+{
 "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
 "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
 "ts": 1798320632,
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.556543209876543,
+"score": 4.425061728395062,
 "name": "TechCrunch",
 "summary": "Reports allege North Korean hackers used AI and social engineering to breach crypto platforms, compromising at least five Binance staff before a $6.3 billion attack that halted withdrawals."
 },
@@ -1384,18 +1414,8 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.4937654320987654,
+"score": 4.362283950617284,
 "name": "TechCrunch"
-},
-{
-"title": "Canadians rushed to take out so much cash after cyberattack warnings that some ATMs and bank branches temporarily ran out",
-"url": "https://fortune.com/2026/12/26/canada-cash-shortage-cyber-warnings-atm-bank-branches-illiquidity/",
-"ts": 1798313080,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 3.3234567901234566,
-"name": "Fortune"
 },
 {
 "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1404,7 +1424,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.213333333333333,
+"score": 4.081851851851852,
 "name": "TechCrunch"
 },
 {
@@ -1414,18 +1434,8 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 4.833333333333333,
+"score": 3.7018518518518517,
 "name": "TechCrunch"
-},
-{
-"title": "Exec at $1 billion-a-year software firm says the skill that impresses him most isn’t prompting",
-"url": "https://fortune.com/2026/12/26/ben-schein-progress-ai-human-oversight-prompting-skill/",
-"ts": 1798290240,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 2.6185185185185187,
-"name": "Fortune"
 },
 {
 "title": "Social Media Is Experiencing Its Big Tobacco Moment",
@@ -1434,9 +1444,8 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.388888888888889,
-"name": "WIRED",
-"summary": "Five years after Frances Haugen’s whistleblowing, regulators are finally forcing social media firms to implement broad changes aimed at protecting children."
+"score": 3.2574074074074075,
+"name": "WIRED"
 },
 {
 "title": "Prediction Markets Are Ruining Reality TV",
@@ -1445,9 +1454,8 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.388888888888889,
-"name": "WIRED",
-"summary": "Competition shows have turned into prediction markets where insiders profit from spoilers, leaving other viewers disadvantaged and upsetting host Jeff Probst."
+"score": 3.2574074074074075,
+"name": "WIRED"
 },
 {
 "title": "A look back at the European unicorns of 2026",
@@ -1456,7 +1464,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.138888888888889,
+"score": 2.007407407407408,
 "name": "TechCrunch"
 },
 {
@@ -1466,7 +1474,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.102746913580247,
+"score": 2,
 "name": "TechCrunch"
 },
 {
@@ -1498,19 +1506,20 @@
 "also": [],
 "score": 2,
 "name": "TechCrunch"
-},
-{
-"title": "Popular to-do app Things now works with ChatGPT and Claude",
-"url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-"ts": 1798124400,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 2,
-"name": "TechCrunch"
 }
 ],
 "enterprise": [
+{
+"title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+"url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+"ts": 1798371660,
+"section": "enterprise",
+"site": "theregister.com",
+"also": [],
+"score": 4.0,
+"name": "The Register",
+"summary": "Supercomputing trends reappear as AI developers confront the same long‑standing challenges that high‑performance computing experts have tackled for decades."
+},
 {
 "title": "Your security budget shouldn’t be set by the people who feel safest",
 "url": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
@@ -1518,7 +1527,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.945895061728395,
+"score": 1.8144135802469137,
 "name": "SiliconANGLE",
 "summary": "A DNSFilter survey finds 46% of security staff say budget decisions are hindered by gaps between executives and cybersecurity teams amid AI‑driven attacks."
 },
@@ -1529,7 +1538,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 2.9450617283950615,
+"score": 1.8135802469135802,
 "name": "SiliconANGLE",
 "summary": "The Jevons paradox shows that greater AI efficiency fuels higher demand, prompting companies to embrace rather than suppress this accelerating consumption trend."
 },
@@ -1540,9 +1549,8 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.1148148148148147,
-"name": "The Register",
-"summary": "Developers are encouraged to deploy bots that revive abandoned software and address the tedious maintenance tasks programmers often neglect."
+"score": 0.9833333333333334,
+"name": "The Register"
 },
 {
 "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
@@ -1650,16 +1658,6 @@
 "also": [],
 "score": 0,
 "name": "SiliconANGLE"
-},
-{
-"title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-"url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
-"ts": 1798127040,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 0,
-"name": "The Register"
 }
 ],
 "broadcast": [
