@@ -32,7 +32,7 @@
 "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
 }
 ],
-"score": 7.563518518518519,
+"score": 7.057283950617284,
 "name": "Kotaku",
 "summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
 },
@@ -60,7 +60,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.839567901234568,
+"score": 5.333333333333333,
 "name": "WIRED",
 "summary": "Google's Gemini AI now offers free skill-like gems for all users, allowing enhanced interactions without a paid plan."
 }
@@ -73,7 +73,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.784012345679012,
+"score": 5.277777777777778,
 "name": "WIRED",
 "summary": "AI-driven discovery of software bugs is prompting Apple, Google and other mobile OS creators to release updates more frequently, which may become irritating."
 },
@@ -111,17 +111,6 @@
 "summary": "The robot named Adam, equipped with three arms, a centrifuge and an AI knowledge base, was the first system to conduct independent scientific research."
 },
 {
-"title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-"url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-"ts": 1797946398,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
-"summary": "An Indian nonprofit has petitioned the competition regulator to prohibit Meta’s Muse on WhatsApp unless competing AI assistants are also permitted."
-},
-{
 "title": "Are we in the middle of the next crypto war?",
 "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
 "ts": 1797951600,
@@ -144,6 +133,17 @@
 "summary": "Meta envisions AI agents linking friends and family to arrange calendar events."
 },
 {
+"title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+"url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+"ts": 1797957710,
+"section": "ai",
+"site": "techcrunch.com",
+"also": [],
+"score": 3,
+"name": "TechCrunch",
+"summary": null
+},
+{
 "title": "AI is giving people an extreme case of future shock",
 "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
 "ts": 1798106400,
@@ -157,26 +157,70 @@
 ],
 "gadgets": [
 {
-"title": "What is the most powerful handheld PC in 2026?",
-"url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-"ts": 1798317900,
+"title": "Don't waste your money by making the wrong PC upgrades",
+"url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+"ts": 1798335000,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.978456790123457,
+"score": 5.0,
 "name": "Engadget",
-"summary": "The latest handheld PC tops performance charts but carries a steep price, rivaling PS5 Pro and challenging the Steam Deck."
+"summary": "Some PC hardware upgrades provide little real benefit, making them poor investments for users expecting noticeable performance improvements."
 },
 {
-"title": "The 5 coolest new iOS 27 features that came out in 2026",
-"url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-"ts": 1798317000,
+"title": "How to block apps from using mobile data on your Android phone",
+"url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+"ts": 1798333200,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.950679012345679,
+"score": 4.944444444444445,
 "name": "Engadget",
-"summary": "iOS 27 introduces a suite of enhancements beyond its headline Siri AI, delivering new capabilities that significantly expand the operating system’s functionality."
+"summary": "Android users can limit or completely disable mobile data for specific apps to reduce data‑usage charges."
+},
+{
+"title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
+"url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
+"ts": 1798330800,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.87037037037037,
+"name": "TechRadar",
+"summary": "Nvidia CEO Jensen Huang says he will work tirelessly to restore trust by 2027 after controversies and investigations into alleged restricted‑export violations."
+},
+{
+"title": "This $60 Brick Did What Every Screen Time App Couldn’t",
+"url": "https://www.cnet.com/health/brick-did-what-screen-time-app-failed-do/",
+"ts": 1798330566,
+"section": "gadgets",
+"site": "cnet.com",
+"also": [],
+"score": 4.863148148148149,
+"name": "CNET",
+"summary": "A $60 hardware device helped a user curb doomscrolling where built‑in screen‑time limits proved ineffective."
+},
+{
+"title": "Honor 800 series tipped to include a wide-screen smartphone",
+"url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
+"ts": 1798326423,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.735277777777778,
+"name": "GSMArena",
+"summary": "Honor’s upcoming 800 series is rumored to add a flat wide‑screen phone, following the 700 series which lacks such a display."
+},
+{
+"title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+"url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+"ts": 1798326000,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.722222222222222,
+"name": "TechRadar",
+"summary": "Tech leaders have repeatedly claimed AI could reach or surpass human intelligence by year‑end, though this remains an unverified assertion."
 },
 {
 "title": "So did we all get AI slop for Christmas?",
@@ -185,7 +229,7 @@
 "section": "gadgets",
 "site": "mashable.com",
 "also": [],
-"score": 4.812191358024691,
+"score": 4.305956790123457,
 "name": "Mashable",
 "summary": "Online communities are debating a year filled with AI‑generated Christmas gifts and holiday content, labeling much of it as low‑quality slop."
 },
@@ -196,53 +240,9 @@
 "section": "gadgets",
 "site": "gizmodo.com",
 "also": [],
-"score": 4.805864197530864,
+"score": 4.29962962962963,
 "name": "Gizmodo",
 "summary": "A North Korean cyber tool called FaceStealer, praised by some for its technical artistry, has been condemned as a malicious identity‑theft weapon."
-},
-{
-"title": "After 20 years of decline, Xerox stock soared 42% in one session — because old-school paper is suddenly a defense against hackers",
-"url": "https://www.techradar.com/pro/after-20-years-of-decline-xerox-stock-ripped-42-in-one-session-because-old-school-paper-is-suddenly-a-defense-against-hackers",
-"ts": 1798311900,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.793271604938272,
-"name": "TechRadar",
-"summary": "Fears of AI‑driven cyberattacks revived demand for printed business records, propelling Xerox shares up 42% in a single session despite ongoing losses."
-},
-{
-"title": "2026's 5 biggest AI flops and fails",
-"url": "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
-"ts": 1798311600,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.784012345679012,
-"name": "TechRadar",
-"summary": "A roundup highlights the five most notable AI failures of 2026, showcasing projects that fell short of expectations across various sectors."
-},
-{
-"title": "Geronimo Stilton fans are upset over an AI-generated Christmas special",
-"url": "https://mashable.com/life/geronimo-stilton-ai-generated-christmas-special-backlash",
-"ts": 1798309658,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 4.724074074074074,
-"name": "Mashable",
-"summary": "Fans of Geronimo Stilton expressed disappointment over the new Christmas special, criticizing its apparent reliance on AI-generated content."
-},
-{
-"title": "Power Up Those New Devices With My Favorite Anker Tech, Steeply Discounted Right Now",
-"url": "https://www.cnet.com/tech/anker-after-christmas-sale-2026/",
-"ts": 1798306323,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.6211419753086425,
-"name": "CNET",
-"summary": "Anker is offering chargers, headphones and other tech accessories at discounts up to 44 percent in a curated sale for shoppers."
 }
 ],
 "security": [
@@ -270,31 +270,31 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.542592592592593,
+"score": 4.036358024691358,
 "name": "BleepingComputer",
 "summary": "Orlando Health said an AI‑driven ARTEX cyberattack forced its IT systems offline, causing recent service disruptions."
 },
 {
-"title": "Identity Security 2027: Four Predictions and Recommendations",
-"url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-"ts": 1797975016,
+"title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+"url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+"ts": 1798045531,
 "section": "security",
 "site": "darkreading.com",
 "also": [],
 "score": 1,
 "name": "Dark Reading",
-"summary": "Predictions for identity security in 2027 include wider agentic AI use, mid‑market IGA growth, tighter SOC‑identity collaboration and platform consolidation."
+"summary": "The SyncPress campaign merges credential‑stealing malware, ClickFix exploits and payment‑skimming tools to monetize compromised WordPress administrators, site visitors and shoppers."
 },
 {
-"title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-"url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-"ts": 1797978475,
+"title": "Healthcare Gets New AI-Focused Playbooks",
+"url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+"ts": 1798051778,
 "section": "security",
 "site": "darkreading.com",
 "also": [],
 "score": 1,
 "name": "Dark Reading",
-"summary": "Two French citizens are set to stand trial, accused of leading ShinyHunters extortion operations and operating the BreachForums cybercrime platform."
+"summary": "The Coalition for Health AI released two playbooks to guide healthcare groups in defending against AI threats and improving security operations."
 }
 ],
 "space": [
@@ -333,7 +333,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.672901234567901,
+"score": 3.1666666666666665,
 "name": "Car and Driver",
 "summary": null
 },
@@ -344,7 +344,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.339567901234568,
+"score": 2.833333333333333,
 "name": "Electrek",
 "summary": "Hornsea 3, the world’s biggest single offshore wind farm, has begun delivering clean electricity to the United Kingdom’s power grid."
 },
@@ -355,7 +355,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 3.228456790123457,
+"score": 2.7222222222222223,
 "name": "InsideEVs",
 "summary": "After driving thousands of miles in European electric cars, the writer reports that modern vehicles and chargers have eliminated his range anxiety."
 },
@@ -366,7 +366,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.228456790123457,
+"score": 2.7222222222222223,
 "name": "Car and Driver",
 "summary": "A newly revealed BMW concept shows an M3‑styled hot hatch built on the chassis of an E46 3‑Series convertible."
 }
@@ -385,7 +385,7 @@
 "url": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469"
 }
 ],
-"score": 4.784012345679012,
+"score": 4.277777777777778,
 "name": "Rock Paper Shotgun",
 "summary": "The RPS Selection Box highlights Julian’s top game picks for 2026, criticizing the team’s differing Advent Calendar choices."
 },
@@ -407,25 +407,26 @@
 "summary": "Team Cherry announced the next Hollow Knight Silksong expansion Steelslayer featuring new bosses tools music and a free release next year."
 },
 {
-"title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-"url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-"ts": 1798314266,
+"title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+"url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+"ts": 1798325948,
 "section": "gaming",
-"site": "pcgamer.com",
+"site": "kotaku.com",
 "also": [],
-"score": 3.866296296296296,
-"name": "PC Gamer",
-"summary": "Jak X: Combat Racing, the previously console‑only kart racer, is now freely available on PC through an unofficial port."
+"score": 3.7206172839506175,
+"name": "Kotaku",
+"summary": "A dentist in central Mexico now accepts Pokémon cards as payment for procedures such as root canals, according to Dr. David Ochoa."
 },
 {
-"title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-"url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-"ts": 1798308000,
+"title": "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
+"url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
+"ts": 1798322052,
 "section": "gaming",
-"site": "pcgamer.com",
+"site": "kotaku.com",
 "also": [],
-"score": 3.672901234567901,
-"name": "PC Gamer"
+"score": 3.60037037037037,
+"name": "Kotaku",
+"summary": "Design documents reveal GoldenEye 007’s initial concept closely mimicked Sega’s Virtua Cop, reflecting limited knowledge of console shooters and the Nintendo 64 controller."
 }
 ],
 "business": [
@@ -447,15 +448,15 @@
 "summary": "A Dutch court prohibited the sale of Meta’s camera-equipped glasses, saying they record without users being able to opt out, raising privacy concerns."
 },
 {
-"title": "It’s a tough time for influencers",
-"url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-"ts": 1798318598,
+"title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+"url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+"ts": 1798320632,
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 6.0,
+"score": 5.556543209876543,
 "name": "TechCrunch",
-"summary": "Influencers are currently experiencing a sharp decline in earnings, marking a difficult financial period for most content creators."
+"summary": "Reports allege North Korean hackers used AI and social engineering to breach crypto platforms, compromising at least five Binance staff before a $6.3 billion attack that halted withdrawals."
 },
 {
 "title": "Social Media Is Experiencing Its Big Tobacco Moment",
@@ -464,7 +465,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.895123456790124,
+"score": 4.388888888888889,
 "name": "WIRED",
 "summary": "Five years after Frances Haugen’s whistleblowing, regulators are finally forcing social media firms to implement broad changes aimed at protecting children."
 },
@@ -475,7 +476,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.895123456790124,
+"score": 4.388888888888889,
 "name": "WIRED",
 "summary": "Competition shows have turned into prediction markets where insiders profit from spoilers, leaving other viewers disadvantaged and upsetting host Jeff Probst."
 }
@@ -505,7 +506,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.4521296296296295,
+"score": 2.945895061728395,
 "name": "SiliconANGLE",
 "summary": "A DNSFilter survey finds 46% of security staff say budget decisions are hindered by gaps between executives and cybersecurity teams amid AI‑driven attacks."
 },
@@ -516,7 +517,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.451296296296296,
+"score": 2.9450617283950615,
 "name": "SiliconANGLE",
 "summary": "The Jevons paradox shows that greater AI efficiency fuels higher demand, prompting companies to embrace rather than suppress this accelerating consumption trend."
 },
@@ -527,85 +528,85 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.6210493827160493,
+"score": 2.1148148148148147,
 "name": "The Register",
 "summary": "Developers are encouraged to deploy bots that revive abandoned software and address the tedious maintenance tasks programmers often neglect."
 }
 ],
 "stream": [
 {
-"title": "It’s a tough time for influencers",
-"url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-"ts": 1798318598,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 6.0,
-"name": "TechCrunch",
-"summary": "Influencers are currently experiencing a sharp decline in earnings, marking a difficult financial period for most content creators."
-},
-{
-"title": "What is the most powerful handheld PC in 2026?",
-"url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-"ts": 1798317900,
+"title": "Don't waste your money by making the wrong PC upgrades",
+"url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+"ts": 1798335000,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.978456790123457,
+"score": 5.0,
 "name": "Engadget",
-"summary": "The latest handheld PC tops performance charts but carries a steep price, rivaling PS5 Pro and challenging the Steam Deck."
+"summary": "Some PC hardware upgrades provide little real benefit, making them poor investments for users expecting noticeable performance improvements."
 },
 {
-"title": "The 5 coolest new iOS 27 features that came out in 2026",
-"url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-"ts": 1798317000,
+"title": "How to block apps from using mobile data on your Android phone",
+"url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+"ts": 1798333200,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.950679012345679,
+"score": 4.944444444444445,
 "name": "Engadget",
-"summary": "iOS 27 introduces a suite of enhancements beyond its headline Siri AI, delivering new capabilities that significantly expand the operating system’s functionality."
+"summary": "Android users can limit or completely disable mobile data for specific apps to reduce data‑usage charges."
 },
 {
-"title": "These older iPad models are less likely to update in 2027",
-"url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-"ts": 1798316100,
+"title": "Stop using your cheap smart plugs — they could be a security risk",
+"url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+"ts": 1798331400,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.922901234567901,
+"score": 4.888888888888889,
 "name": "Engadget"
 },
 {
-"title": "Microsoft Edge has a built-in feature that can read your articles out loud",
-"url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
-"ts": 1798315200,
+"title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
+"url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
+"ts": 1798330800,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.87037037037037,
+"name": "TechRadar",
+"summary": "Nvidia CEO Jensen Huang says he will work tirelessly to restore trust by 2027 after controversies and investigations into alleged restricted‑export violations."
+},
+{
+"title": "This $60 Brick Did What Every Screen Time App Couldn’t",
+"url": "https://www.cnet.com/health/brick-did-what-screen-time-app-failed-do/",
+"ts": 1798330566,
+"section": "gadgets",
+"site": "cnet.com",
+"also": [],
+"score": 4.863148148148149,
+"name": "CNET",
+"summary": "A $60 hardware device helped a user curb doomscrolling where built‑in screen‑time limits proved ineffective."
+},
+{
+"title": "10 devices that can be powered by an Ethernet cable",
+"url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+"ts": 1798330500,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.895123456790124,
+"score": 4.861111111111111,
 "name": "Engadget"
 },
 {
-"title": "The risks of using old lithium-ion batteries you should know about",
-"url": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
-"ts": 1798314300,
+"title": "Is it safe to leave LED lights on 24/7?",
+"url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+"ts": 1798329600,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.867345679012345,
+"score": 4.833333333333334,
 "name": "Engadget"
-},
-{
-"title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-"url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-"ts": 1798314266,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.866296296296296,
-"name": "PC Gamer",
-"summary": "Jak X: Combat Racing, the previously console‑only kart racer, is now freely available on PC through an unofficial port."
 }
 ],
 "by_section": {
@@ -617,7 +618,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.839567901234568,
+"score": 5.333333333333333,
 "name": "WIRED",
 "summary": "Google's Gemini AI now offers free skill-like gems for all users, allowing enhanced interactions without a paid plan."
 },
@@ -628,7 +629,7 @@
 "section": "ai",
 "site": "wired.com",
 "also": [],
-"score": 5.784012345679012,
+"score": 5.277777777777778,
 "name": "WIRED",
 "summary": "AI-driven discovery of software bugs is prompting Apple, Google and other mobile OS creators to release updates more frequently, which may become irritating."
 },
@@ -652,6 +653,16 @@
 "score": 3,
 "name": "MIT Technology Review",
 "summary": "While Louis Hyman relaxed on an Ocean City beach, Anthropic’s Claude organized a conference for over 1,600 AI participants."
+},
+{
+"title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+"url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+"ts": 1798051870,
+"section": "ai",
+"site": "techcrunch.com",
+"also": [],
+"score": 3,
+"name": "TechCrunch"
 },
 {
 "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -755,18 +766,8 @@
 "site": "techcrunch.com",
 "also": [],
 "score": 3,
-"name": "TechCrunch"
-},
-{
-"title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-"url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-"ts": 1797954315,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
 "name": "TechCrunch",
-"summary": "Meta envisions AI agents linking friends and family to arrange calendar events."
+"summary": null
 }
 ],
 "security": [
@@ -777,7 +778,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.542592592592593,
+"score": 4.036358024691358,
 "name": "BleepingComputer",
 "summary": "Orlando Health said an AI‑driven ARTEX cyberattack forced its IT systems offline, causing recent service disruptions."
 },
@@ -788,7 +789,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.399876543209876,
+"score": 3.893641975308642,
 "name": "BleepingComputer"
 },
 {
@@ -798,7 +799,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 4.2870987654320984,
+"score": 3.7808641975308643,
 "name": "BleepingComputer"
 },
 {
@@ -808,7 +809,7 @@
 "section": "security",
 "site": "bleepingcomputer.com",
 "also": [],
-"score": 1.7127777777777777,
+"score": 1.2065432098765436,
 "name": "BleepingComputer"
 },
 {
@@ -921,153 +922,175 @@
 ],
 "gadgets": [
 {
-"title": "What is the most powerful handheld PC in 2026?",
-"url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-"ts": 1798317900,
+"title": "Don't waste your money by making the wrong PC upgrades",
+"url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+"ts": 1798335000,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.978456790123457,
+"score": 5.0,
 "name": "Engadget",
-"summary": "The latest handheld PC tops performance charts but carries a steep price, rivaling PS5 Pro and challenging the Steam Deck."
+"summary": "Some PC hardware upgrades provide little real benefit, making them poor investments for users expecting noticeable performance improvements."
 },
 {
-"title": "The 5 coolest new iOS 27 features that came out in 2026",
-"url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-"ts": 1798317000,
+"title": "How to block apps from using mobile data on your Android phone",
+"url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+"ts": 1798333200,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.950679012345679,
+"score": 4.944444444444445,
 "name": "Engadget",
-"summary": "iOS 27 introduces a suite of enhancements beyond its headline Siri AI, delivering new capabilities that significantly expand the operating system’s functionality."
+"summary": "Android users can limit or completely disable mobile data for specific apps to reduce data‑usage charges."
 },
 {
-"title": "These older iPad models are less likely to update in 2027",
-"url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-"ts": 1798316100,
+"title": "Stop using your cheap smart plugs — they could be a security risk",
+"url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+"ts": 1798331400,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.922901234567901,
+"score": 4.888888888888889,
 "name": "Engadget"
 },
 {
-"title": "Microsoft Edge has a built-in feature that can read your articles out loud",
-"url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
-"ts": 1798315200,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.895123456790124,
-"name": "Engadget"
-},
-{
-"title": "The risks of using old lithium-ion batteries you should know about",
-"url": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
-"ts": 1798314300,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.867345679012345,
-"name": "Engadget"
-},
-{
-"title": "Your Roku got some nifty new features in October 2026",
-"url": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
-"ts": 1798313400,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.8395679012345685,
-"name": "Engadget"
-},
-{
-"title": "So did we all get AI slop for Christmas?",
-"url": "https://mashable.com/life/ai-slop-christmas-gift-social-media-reactions",
-"ts": 1798312513,
-"section": "gadgets",
-"site": "mashable.com",
-"also": [],
-"score": 4.812191358024691,
-"name": "Mashable",
-"summary": "Online communities are debating a year filled with AI‑generated Christmas gifts and holiday content, labeling much of it as low‑quality slop."
-},
-{
-"title": "5 Safari alternatives for those looking to ditch Apple's web browser",
-"url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
-"ts": 1798312500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.81179012345679,
-"name": "Engadget"
-},
-{
-"title": "How Brick is supposed to help stop you from doomscrolling",
-"url": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
-"ts": 1798312500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.81179012345679,
-"name": "Engadget"
-},
-{
-"title": "This North Korean Face-Stealing Hack Was a Masterpiece of Evil",
-"url": "https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779",
-"ts": 1798312308,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [],
-"score": 4.805864197530864,
-"name": "Gizmodo",
-"summary": "A North Korean cyber tool called FaceStealer, praised by some for its technical artistry, has been condemned as a malicious identity‑theft weapon."
-},
-{
-"title": "After 20 years of decline, Xerox stock soared 42% in one session — because old-school paper is suddenly a defense against hackers",
-"url": "https://www.techradar.com/pro/after-20-years-of-decline-xerox-stock-ripped-42-in-one-session-because-old-school-paper-is-suddenly-a-defense-against-hackers",
-"ts": 1798311900,
+"title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
+"url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
+"ts": 1798330800,
 "section": "gadgets",
 "site": "techradar.com",
 "also": [],
-"score": 4.793271604938272,
+"score": 4.87037037037037,
 "name": "TechRadar",
-"summary": "Fears of AI‑driven cyberattacks revived demand for printed business records, propelling Xerox shares up 42% in a single session despite ongoing losses."
+"summary": "Nvidia CEO Jensen Huang says he will work tirelessly to restore trust by 2027 after controversies and investigations into alleged restricted‑export violations."
 },
 {
-"title": "What is Samsung's One UI Home app and do you need it?",
-"url": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
-"ts": 1798311600,
+"title": "This $60 Brick Did What Every Screen Time App Couldn’t",
+"url": "https://www.cnet.com/health/brick-did-what-screen-time-app-failed-do/",
+"ts": 1798330566,
+"section": "gadgets",
+"site": "cnet.com",
+"also": [],
+"score": 4.863148148148149,
+"name": "CNET",
+"summary": "A $60 hardware device helped a user curb doomscrolling where built‑in screen‑time limits proved ineffective."
+},
+{
+"title": "10 devices that can be powered by an Ethernet cable",
+"url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+"ts": 1798330500,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.784012345679012,
+"score": 4.861111111111111,
 "name": "Engadget"
 },
 {
-"title": "2026's 5 biggest AI flops and fails",
-"url": "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
-"ts": 1798311600,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.784012345679012,
-"name": "TechRadar",
-"summary": "A roundup highlights the five most notable AI failures of 2026, showcasing projects that fell short of expectations across various sectors."
-},
-{
-"title": "The One UI 9 security settings you may want to have on",
-"url": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
-"ts": 1798310700,
+"title": "Is it safe to leave LED lights on 24/7?",
+"url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+"ts": 1798329600,
 "section": "gadgets",
 "site": "engadget.com",
 "also": [],
-"score": 4.7562345679012346,
+"score": 4.833333333333334,
+"name": "Engadget"
+},
+{
+"title": "The QR code iPhone and Android feature most people probably overlook",
+"url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+"ts": 1798327800,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.777777777777778,
+"name": "Engadget"
+},
+{
+"title": "Honor 800 series tipped to include a wide-screen smartphone",
+"url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
+"ts": 1798326423,
+"section": "gadgets",
+"site": "gsmarena.com",
+"also": [],
+"score": 4.735277777777778,
+"name": "GSMArena",
+"summary": "Honor’s upcoming 800 series is rumored to add a flat wide‑screen phone, following the 700 series which lacks such a display."
+},
+{
+"title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+"url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+"ts": 1798326000,
+"section": "gadgets",
+"site": "techradar.com",
+"also": [],
+"score": 4.722222222222222,
+"name": "TechRadar",
+"summary": "Tech leaders have repeatedly claimed AI could reach or surpass human intelligence by year‑end, though this remains an unverified assertion."
+},
+{
+"title": "3 things to consider when buying a new Samsung phone",
+"url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+"ts": 1798324200,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.666666666666666,
+"name": "Engadget"
+},
+{
+"title": "Apple will let you customize its products — here's how to do it",
+"url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+"ts": 1798322400,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.611111111111111,
+"name": "Engadget"
+},
+{
+"title": "The reason why your PlayStation 5 has so many firmware updates",
+"url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
+"ts": 1798320600,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.555555555555555,
+"name": "Engadget"
+},
+{
+"title": "Here's how much SiriusXM cost in 2020 vs. 2026",
+"url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
+"ts": 1798319700,
+"section": "gadgets",
+"site": "engadget.com",
+"also": [],
+"score": 4.527777777777778,
 "name": "Engadget"
 }
 ],
 "gaming": [
+{
+"title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+"url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+"ts": 1798325948,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.7206172839506175,
+"name": "Kotaku",
+"summary": "A dentist in central Mexico now accepts Pokémon cards as payment for procedures such as root canals, according to Dr. David Ochoa."
+},
+{
+"title": "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
+"url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
+"ts": 1798322052,
+"section": "gaming",
+"site": "kotaku.com",
+"also": [],
+"score": 3.60037037037037,
+"name": "Kotaku",
+"summary": "Design documents reveal GoldenEye 007’s initial concept closely mimicked Sega’s Virtua Cop, reflecting limited knowledge of console shooters and the Nintendo 64 controller."
+},
 {
 "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
 "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
@@ -1075,18 +1098,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.866296296296296,
-"name": "PC Gamer",
-"summary": "Jak X: Combat Racing, the previously console‑only kart racer, is now freely available on PC through an unofficial port."
-},
-{
-"title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-"url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-"ts": 1798308000,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.672901234567901,
+"score": 3.3600617283950616,
 "name": "PC Gamer"
 },
 {
@@ -1096,7 +1108,17 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.672901234567901,
+"score": 3.1666666666666665,
+"name": "PC Gamer"
+},
+{
+"title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+"url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+"ts": 1798308000,
+"section": "gaming",
+"site": "pcgamer.com",
+"also": [],
+"score": 3.1666666666666665,
 "name": "PC Gamer"
 },
 {
@@ -1112,7 +1134,7 @@
 "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
 }
 ],
-"score": 7.563518518518519,
+"score": 7.057283950617284,
 "name": "Kotaku",
 "summary": "Spike Chunsoft announced it will pursue additional legal action after a Danganronpa video leaked online ahead of the game’s launch."
 },
@@ -1123,7 +1145,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.56179012345679,
+"score": 3.0555555555555554,
 "name": "PC Gamer"
 },
 {
@@ -1133,18 +1155,8 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.4535185185185187,
+"score": 2.947283950617284,
 "name": "Kotaku"
-},
-{
-"title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-"url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-"ts": 1798300800,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.450679012345679,
-"name": "PC Gamer"
 },
 {
 "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
@@ -1153,18 +1165,18 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.450679012345679,
+"score": 2.9444444444444446,
 "name": "PC Gamer"
 },
 {
-"title": "2026’s Weirdest Little Guys in Video Games, Ranked",
-"url": "https://www.polygon.com/best-video-game-weirdos-2026/",
-"ts": 1798299017,
+"title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+"url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+"ts": 1798300800,
 "section": "gaming",
-"site": "polygon.com",
+"site": "pcgamer.com",
 "also": [],
-"score": 3.395648148148148,
-"name": "Polygon"
+"score": 2.9444444444444446,
+"name": "PC Gamer"
 },
 {
 "title": "Final Fantasy 7 Revelation’s Director Waxes Nostalgic About Working On Final Fantasy 13: ‘I Look At It And Think How Good The Real-Time Visuals Are’",
@@ -1173,7 +1185,7 @@
 "section": "gaming",
 "site": "kotaku.com",
 "also": [],
-"score": 3.374783950617284,
+"score": 2.8685493827160498,
 "name": "Kotaku"
 },
 {
@@ -1183,7 +1195,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.339567901234568,
+"score": 2.833333333333333,
 "name": "PC Gamer"
 },
 {
@@ -1193,7 +1205,7 @@
 "section": "gaming",
 "site": "pcgamer.com",
 "also": [],
-"score": 3.228456790123457,
+"score": 2.7222222222222223,
 "name": "PC Gamer"
 },
 {
@@ -1203,18 +1215,8 @@
 "section": "gaming",
 "site": "rockpapershotgun.com",
 "also": [],
-"score": 3.0062345679012346,
+"score": 2.5,
 "name": "Rock Paper Shotgun"
-},
-{
-"title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-"url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-"ts": 1798279200,
-"section": "gaming",
-"site": "eurogamer.net",
-"also": [],
-"score": 2.7840123456790122,
-"name": "Eurogamer"
 }
 ],
 "cars": [
@@ -1225,7 +1227,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.672901234567901,
+"score": 3.1666666666666665,
 "name": "Car and Driver",
 "summary": null
 },
@@ -1236,7 +1238,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 3.339567901234568,
+"score": 2.833333333333333,
 "name": "Electrek",
 "summary": "Hornsea 3, the world’s biggest single offshore wind farm, has begun delivering clean electricity to the United Kingdom’s power grid."
 },
@@ -1247,7 +1249,7 @@
 "section": "cars",
 "site": "insideevs.com",
 "also": [],
-"score": 3.228456790123457,
+"score": 2.7222222222222223,
 "name": "InsideEVs",
 "summary": "After driving thousands of miles in European electric cars, the writer reports that modern vehicles and chargers have eliminated his range anxiety."
 },
@@ -1258,7 +1260,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 3.228456790123457,
+"score": 2.7222222222222223,
 "name": "Car and Driver",
 "summary": "A newly revealed BMW concept shows an M3‑styled hot hatch built on the chassis of an E46 3‑Series convertible."
 },
@@ -1269,7 +1271,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 1.7471913580246916,
+"score": 1.240956790123457,
 "name": "Car and Driver"
 },
 {
@@ -1279,7 +1281,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 0.7840123456790122,
+"score": 0.2777777777777777,
 "name": "Car and Driver"
 },
 {
@@ -1289,7 +1291,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 0.7840123456790122,
+"score": 0.2777777777777777,
 "name": "Car and Driver"
 },
 {
@@ -1299,7 +1301,7 @@
 "section": "cars",
 "site": "caranddriver.com",
 "also": [],
-"score": 0.5617901234567899,
+"score": 0.05555555555555536,
 "name": "Car and Driver"
 },
 {
@@ -1309,7 +1311,7 @@
 "section": "cars",
 "site": "electrek.co",
 "also": [],
-"score": 0.5596604938271605,
+"score": 0.05342592592592643,
 "name": "Electrek"
 },
 {
@@ -1365,15 +1367,25 @@
 ],
 "business": [
 {
+"title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+"url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+"ts": 1798320632,
+"section": "business",
+"site": "techcrunch.com",
+"also": [],
+"score": 5.556543209876543,
+"name": "TechCrunch",
+"summary": "Reports allege North Korean hackers used AI and social engineering to breach crypto platforms, compromising at least five Binance staff before a $6.3 billion attack that halted withdrawals."
+},
+{
 "title": "It’s a tough time for influencers",
 "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
 "ts": 1798318598,
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 6.0,
-"name": "TechCrunch",
-"summary": "Influencers are currently experiencing a sharp decline in earnings, marking a difficult financial period for most content creators."
+"score": 5.4937654320987654,
+"name": "TechCrunch"
 },
 {
 "title": "Canadians rushed to take out so much cash after cyberattack warnings that some ATMs and bank branches temporarily ran out",
@@ -1382,7 +1394,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.829691358024691,
+"score": 3.3234567901234566,
 "name": "Fortune"
 },
 {
@@ -1392,7 +1404,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.7195679012345675,
+"score": 5.213333333333333,
 "name": "TechCrunch"
 },
 {
@@ -1402,7 +1414,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 5.3395679012345685,
+"score": 4.833333333333333,
 "name": "TechCrunch"
 },
 {
@@ -1412,27 +1424,7 @@
 "section": "business",
 "site": "fortune.com",
 "also": [],
-"score": 3.1247530864197532,
-"name": "Fortune"
-},
-{
-"title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture",
-"url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-"ts": 1798290000,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 3.1173456790123457,
-"name": "Fortune"
-},
-{
-"title": "Why ‘AI slop’ always looks the same, according to a former Amazon lab scientist",
-"url": "https://fortune.com/2026/12/26/danielle-perszyk-prosper-why-ai-slop-always-looks-the-same/",
-"ts": 1798288560,
-"section": "business",
-"site": "fortune.com",
-"also": [],
-"score": 3.072901234567901,
+"score": 2.6185185185185187,
 "name": "Fortune"
 },
 {
@@ -1442,7 +1434,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.895123456790124,
+"score": 4.388888888888889,
 "name": "WIRED",
 "summary": "Five years after Frances Haugen’s whistleblowing, regulators are finally forcing social media firms to implement broad changes aimed at protecting children."
 },
@@ -1453,7 +1445,7 @@
 "section": "business",
 "site": "wired.com",
 "also": [],
-"score": 4.895123456790124,
+"score": 4.388888888888889,
 "name": "WIRED",
 "summary": "Competition shows have turned into prediction markets where insiders profit from spoilers, leaving other viewers disadvantaged and upsetting host Jeff Probst."
 },
@@ -1464,7 +1456,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.6451234567901234,
+"score": 3.138888888888889,
 "name": "TechCrunch"
 },
 {
@@ -1474,7 +1466,7 @@
 "section": "business",
 "site": "techcrunch.com",
 "also": [],
-"score": 3.6089814814814813,
+"score": 3.102746913580247,
 "name": "TechCrunch"
 },
 {
@@ -1506,6 +1498,16 @@
 "also": [],
 "score": 2,
 "name": "TechCrunch"
+},
+{
+"title": "Popular to-do app Things now works with ChatGPT and Claude",
+"url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+"ts": 1798124400,
+"section": "business",
+"site": "techcrunch.com",
+"also": [],
+"score": 2,
+"name": "TechCrunch"
 }
 ],
 "enterprise": [
@@ -1516,7 +1518,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.4521296296296295,
+"score": 2.945895061728395,
 "name": "SiliconANGLE",
 "summary": "A DNSFilter survey finds 46% of security staff say budget decisions are hindered by gaps between executives and cybersecurity teams amid AI‑driven attacks."
 },
@@ -1527,7 +1529,7 @@
 "section": "enterprise",
 "site": "siliconangle.com",
 "also": [],
-"score": 3.451296296296296,
+"score": 2.9450617283950615,
 "name": "SiliconANGLE",
 "summary": "The Jevons paradox shows that greater AI efficiency fuels higher demand, prompting companies to embrace rather than suppress this accelerating consumption trend."
 },
@@ -1538,7 +1540,7 @@
 "section": "enterprise",
 "site": "theregister.com",
 "also": [],
-"score": 2.6210493827160493,
+"score": 2.1148148148148147,
 "name": "The Register",
 "summary": "Developers are encouraged to deploy bots that revive abandoned software and address the tedious maintenance tasks programmers often neglect."
 },
