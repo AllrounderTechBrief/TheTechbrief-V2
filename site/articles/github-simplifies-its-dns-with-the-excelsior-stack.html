@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-YCJEGDPW7G');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub simplifies its DNS with the Excelsior stack | The Tech Brief</title>
+  <meta name="description" content="GitHub replaces a fragmented DNS system with a unified PowerDNS‑based architecture, improving resilience and easing operations for its internal services.">
+  <meta name="robots" content="index, follow">
+  <meta name="tb-category" content="enterprise-tech">
+  <link rel="canonical" href="https://www.thetechbrief.net/articles/github-simplifies-its-dns-with-the-excelsior-stack.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="The Tech Brief">
+  <meta property="og:title" content="GitHub simplifies its DNS with the Excelsior stack">
+  <meta property="og:description" content="GitHub replaces a fragmented DNS system with a unified PowerDNS‑based architecture, improving resilience and easing operations for its internal services.">
+  <meta property="og:url" content="https://www.thetechbrief.net/articles/github-simplifies-its-dns-with-the-excelsior-stack.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "GitHub simplifies its DNS with the Excelsior stack", "description": "GitHub replaces a fragmented DNS system with a unified PowerDNS\u2011based architecture, improving resilience and easing operations for its internal services.", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@type": "Person", "name": "Prerak Mehta", "url": "https://www.thetechbrief.net/about.html"}, "publisher": {"@type": "Organization", "name": "The Tech Brief", "url": "https://www.thetechbrief.net/"}, "mainEntityOfPage": "https://www.thetechbrief.net/articles/github-simplifies-its-dns-with-the-excelsior-stack.html", "isBasedOn": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Excelsior?", "acceptedAnswer": {"@type": "Answer", "text": "Excelsior is GitHub\u2019s internal DNS architecture that unifies recursive resolution, authoritative serving and traffic management on the PowerDNS product family."}}, {"@type": "Question", "name": "Will the change affect external users of GitHub?", "acceptedAnswer": {"@type": "Answer", "text": "No. Public DNS continues to be served by Amazon Route\u00a053 and NS1; the re\u2011architecture only affects GitHub\u2019s internal DNS infrastructure."}}]}</script>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header" role="banner">
+  <a href="../index.html" class="header-brand"><div class="brand-icon">TB</div><span class="brand-name">Tech Brief</span></a>
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="site-nav" aria-expanded="false">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <nav id="site-nav" class="site-nav">
+    <a href="../index.html">Home</a><a href="../ai-news.html">AI News</a><a href="../broadcast-tech.html">Broadcast Tech</a><a href="../enterprise-tech.html">Enterprise Tech</a><a href="../cybersecurity-updates.html">Cybersecurity</a><a href="../mobile-gadgets.html">Mobile &amp; Gadgets</a><a href="../about.html" class="nav-cta">About</a>
+  </nav>
+</header>
+
+<main id="main-content">
+  <article class="page-wrap" style="max-width:740px;">
+    <div style="margin-bottom:12px;"><a href="../enterprise-tech.html" style="font-size:13px;color:var(--accent);font-weight:700;">← Enterprise Tech</a></div>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(28px,4vw,42px);line-height:1.18;margin-bottom:12px;">GitHub simplifies its DNS with the Excelsior stack</h1>
+    <div style="display:flex;gap:16px;align-items:center;margin-bottom:32px;padding-bottom:20px;border-bottom:2px solid var(--border);flex-wrap:wrap;">
+      <span style="font-size:13px;color:var(--ink-3);">By <a href="../about.html"><strong style="color:var(--ink);">Prerak Mehta</strong></a></span>
+      <span style="font-size:13px;color:var(--ink-3);">Published: December 28, 2026</span>
+      <span style="font-size:13px;color:var(--ink-3);">~3 min read</span>
+    </div>
+        <div class="info-box"><p><strong>The quick answer:</strong> GitHub has rebuilt its internal Domain Name System (DNS) on a single PowerDNS platform called Excelsior. The new stack merges recursive resolution, authoritative serving and traffic management, removing the previous three‑system hand‑off. Validation was performed with dnstap shadowing before the new stack handled live traffic.</p></div>
+    <h2>What is happening</h2>
+    <p>GitHub’s legacy DNS relied on three separate components: Unbound acted as the recursive resolver and cache, NSD served as an intermediary authoritative nameserver and PowerDNS functioned as the hidden primary source of zone data. Public zones were mirrored on Amazon Route 53 and NS1, each with its own API and propagation model.</p>
+    <p>The multi‑system design meant a single lookup could fail at any stage – the cache, the intermediary layer, the primary source or the synchronisation path – making incidents hard to diagnose and recovery dependent on understanding all three systems. This operational complexity grew as GitHub’s footprint expanded from bare‑metal data centres into Azure.</p>
+    <p>Excelsior consolidates the entire stack onto PowerDNS. The PowerDNS Recursor replaces Unbound for recursive resolution, the PowerDNS Authoritative Server replaces NSD and the previous authoritative layer, and dnsdist provides DNS‑aware traffic management. This unification reduces the required footprint to one machine per deployment and removes the need for multiple hand‑offs.</p>
+    <p>Before routing production traffic to Excelsior, GitHub used dnstap’s shadowing capability to duplicate real queries to the new stack while the existing stack continued serving responses. Because the shadow response never reached the client, the team could compare behaviour, latency and resource usage under realistic load without risking availability.</p>
+    <h2>Why it matters</h2>
+    <p>DNS is the first point of contact for every internal service; a failure can cascade into widespread disruption. By simplifying the architecture, GitHub reduces the attack surface for such failures and shortens the mean‑time‑to‑resolution for incidents.</p>
+    <p>Fewer components mean fewer dependencies and a clearer operational picture. Consolidating on a single product family eliminates the need to coordinate three independent systems, cutting down on configuration drift and manual synchronisation work.</p>
+    <p>Excelsior abandons traditional zone transfers (AXFR/IXFR), which required primary‑secondary hierarchies, serial‑number coordination and limited observability. Instead, state is replicated via Lightning Stream, an open‑source tool that synchronises PowerDNS LMDB databases through shared object storage, providing an eventually consistent view without a special‑purpose transfer path.</p>
+    <p>Integrating Azure Blob Storage as the coordination point, via a contributed backend to the Simpleblob Go library, gives GitHub a durable, cloud‑native replication mechanism that does not sit in the query path. The change also avoids a permanent internal fork, making the improvement available to other Lightning Stream users.</p>
+    <h2>What you need to know</h2>
+    <p>Lightning Stream reads changes from each host’s local LMDB database and writes snapshots to a shared Azure Blob Storage container. Other hosts retrieve and merge these snapshots, ensuring every instance has the same authoritative data, including DNSSEC keys and other state, without direct server‑to‑server transfers.</p>
+    <p>The Zone Updater service bridges the authoritative and recursive layers. It polls the PowerDNS Authoritative REST API, detects additions or removals of zones, and rewrites the recursor’s forward‑zones configuration so queries are directed to the local authoritative server, eliminating reliance on AXFR/IXFR for discovery.</p>
+    <p>Public‑facing zones continue to be served by Route 53 and NS1, preserving external redundancy. The internal re‑architecture is independent of those providers, meaning changes to Excelsior do not affect the public DNS footprint.</p>
+    <p>Deployment followed a data‑driven cut‑over: shadow traffic provided evidence that Excelsior behaved correctly under production load, after which the team switched the authoritative role to the new stack. This approach minimised risk and allowed a controlled migration.</p>
+    <h2>Our assessment</h2>
+    <p>The consolidation yields a smaller operational footprint – one machine per deployment – and a more coherent observability model. By removing zone‑transfer coupling, GitHub gains finer‑grained insight into state synchronisation and can react faster to anomalies.</p>
+    <p>Reliance on Azure Blob Storage introduces a new dependency; however, the storage is used only for state replication, not for query handling, and is designed for high durability. The Zone Updater adds an automation layer that must be kept in sync with the authoritative API, representing a modest operational risk.</p>
+    <p>For GitHub engineers, the new stack simplifies troubleshooting: a failed lookup now points to a single platform rather than three distinct systems. Consistent metrics from PowerDNS and dnsdist provide a unified view of latency and error rates.</p>
+    <p>Other organisations with fragmented DNS deployments can learn from this approach. Replacing multiple specialised tools with a single, extensible platform reduces complexity, while shadowing and object‑storage‑based replication offer safe pathways to migration.</p>
+    <h2>What you should do</h2>
+    <p>If your environment uses separate resolvers, authoritative servers and synchronisation tools, evaluate whether a single DNS suite such as PowerDNS can meet all roles. Consolidation can lower hardware costs and operational overhead.</p>
+    <p>Before moving live traffic, employ a shadowing or traffic‑duplication method similar to dnstap to compare the new stack against the existing one under real‑world load. This provides concrete evidence of correctness without impacting users.</p>
+    <p>Consider replacing zone transfers with an object‑storage‑based replication mechanism. Tools like Lightning Stream allow each DNS instance to maintain a full, consistent copy of zone data, improving resilience and observability.</p>
+    <p>Automate the synchronisation of recursive and authoritative configurations. A service akin to the Zone Updater can keep forward‑zone settings current, ensuring queries are always routed to the appropriate local authoritative instance.</p>
+    <h2>Questions readers ask</h2>
+    <h3>What is Excelsior?</h3><p>Excelsior is GitHub’s internal DNS architecture that unifies recursive resolution, authoritative serving and traffic management on the PowerDNS product family.</p>
+    <h3>Will the change affect external users of GitHub?</h3><p>No. Public DNS continues to be served by Amazon Route 53 and NS1; the re‑architecture only affects GitHub’s internal DNS infrastructure.</p>
+    <h2>Sources</h2><ul><li><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/" rel="noopener" target="_blank">Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</a> (blog.github.com)</li></ul>
+    <div style="margin-top:36px;padding-top:24px;border-top:2px solid var(--border);">
+      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> AI tools helped gather and organise the source material and prepare a first draft. Prerak Mehta checked the facts against the sources above, edited and approved this article. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-about"><span class="brand-name">The Tech Brief</span><p>Independent technology news and analysis. Updated every six hours, 24/7.</p></div>
+    <div class="footer-col"><h4>Categories</h4><a href="../ai-news.html">AI News</a><a href="../broadcast-tech.html">Broadcast Tech</a><a href="../enterprise-tech.html">Enterprise Tech</a><a href="../cybersecurity-updates.html">Cybersecurity</a><a href="../mobile-gadgets.html">Mobile &amp; Gadgets</a></div>
+    <div class="footer-col"><h4>Site Info</h4><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../legal/privacy.html">Privacy Policy</a><a href="../legal/terms.html">Terms of Use</a><a href="../legal/disclaimer.html">Disclaimer</a></div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+</footer>
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies. See our <a href="../legal/privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
+<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+  <script src="../assets/cookie-consent.js"></script>
+</body>
+</html>
