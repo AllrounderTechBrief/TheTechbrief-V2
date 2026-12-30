@@ -316,8 +316,11 @@ def build_data(feeds=None, seed=None):
     items = json.load(open(seed, encoding='utf-8')) if seed else collect(feeds)
     print(f'  front page: {len(items)} usable headlines')
     if len(items) < 15 and os.path.exists(LAST):
-        print('  too few, keeping the last good set')
-        return json.load(open(LAST, encoding='utf-8'))
+        print('  too few, keeping the last good set (approved publishers only)')
+        from feed_policy import allowed
+        d = json.load(open(LAST, encoding='utf-8'))
+        ok = lambda l: [x for x in l if allowed(x.get('url', ''))]
+        return {k: ({kk: ok(vv) for kk, vv in v.items()} if isinstance(v, dict) else ok(v)) for k, v in d.items()}
     stories = cluster(items)
     used, d = set(), {}
     d['lead'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars'}, 1, used)
