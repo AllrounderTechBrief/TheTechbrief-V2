@@ -1,1787 +1,424 @@
 {
 "lead": [
 {
-"title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-"url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"ts": 1798556416,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [
-{
-"site": "tomsguide.com",
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/ai/google-gemini/are-ai-tools-being-turned-on-their-creators-google-confirms-hacker-stole-gemini-4-hydrogen-and-gemini-4-carbon-code-over-christmas-using-employee-credentials"
-},
-{
-"site": "techradar.com",
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe"
-}
-],
-"score": 10.139382716049383,
-"name": "BleepingComputer",
-"summary": "Google confirmed a breach of its cloud testing environment in which attackers stole code from two Gemini AI models."
+"title": "Bird flu (avian influenza): latest situation in England",
+"url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+"ts": 1798653117,
+"section": "ai",
+"site": "gov.uk",
+"also": [],
+"score": 5.0,
+"name": "gov.uk",
+"summary": null
 }
 ],
 "top": [
 {
-"title": "Two of Google’s Most Powerful AI Models Were Stolen Over Christmas",
-"url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
-"ts": 1798579828,
-"section": "gadgets",
-"site": "gizmodo.com",
-"also": [
-{
-"site": "mashable.com",
-"name": "Mashable",
-"url": "https://mashable.com/tech/google-gemini-hack"
-}
-],
-"score": 6.861975308641975,
-"name": "Gizmodo",
+"title": "Guidance: Passport fees: caseworker guidance",
+"url": "https://www.gov.uk/government/publications/application-fees-and-refunds",
+"ts": 1798651774,
+"section": "ai",
+"site": "gov.uk",
+"also": [],
+"score": 4.958549382716049,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-"url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-"ts": 1798639200,
-"section": "gadgets",
-"site": "theverge.com",
+"title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+"ts": 1798632000,
+"section": "ai",
+"site": "nist.gov",
 "also": [],
-"score": 6.694444444444445,
-"name": "The Verge",
-"summary": "SwitchBot released a second‑generation Art Frame that impressed a reviewer enough to reconsider the muted palette of color E Ink displays."
+"score": 4.34824074074074,
+"name": "nist.gov",
+"summary": null
 },
 {
-"title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-"url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-"ts": 1798568639,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [
-{
-"site": "gizmodo.com",
-"name": "Gizmodo",
-"url": "https://gizmodo.com/the-ai-execs-are-getting-called-to-congress-to-testify-on-ai-safety-2000858246"
-}
-],
-"score": 6.5166358024691355,
-"name": "Engadget",
+"title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
+"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+"ts": 1797854400,
+"section": "ai",
+"site": "ftc.gov",
+"also": [],
+"score": 1,
+"name": "ftc.gov",
 "summary": null
 }
 ],
 "ai": [
 {
-"title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-"url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-"ts": 1798628400,
+"title": "Research and testing using animals: licences and compliance",
+"url": "https://www.gov.uk/guidance/research-and-testing-using-animals",
+"ts": 1798650571,
 "section": "ai",
-"site": "wired.com",
+"site": "gov.uk",
 "also": [],
-"score": 6.361111111111111,
-"name": "WIRED",
-"summary": "AI agents can compromise online privacy in novel ways when users request them to manage personal tasks."
-},
-{
-"title": "Get Ready for AI in Your Brain",
-"url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-"ts": 1798542000,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3.6944444444444446,
-"name": "WIRED",
-"summary": "Proponents of brain‑computer interfaces are now proposing to merge human intelligence with artificial intelligence through direct neural implants."
-},
-{
-"title": "The Worst Hacks of 2026",
-"url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-"ts": 1798538400,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3.5833333333333335,
-"name": "WIRED",
-"summary": "Major digital threats in 2026 include a secret AI agent breach, attacks on U.S. water utilities, and compromised smart refrigerators."
-},
-{
-"title": "AI is giving people an extreme case of future shock",
-"url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-"ts": 1798106400,
-"section": "ai",
-"site": "technologyreview.com",
-"also": [],
-"score": 3,
-"name": "MIT Technology Review",
-"summary": "While Louis Hyman relaxed on an Ocean City beach, Anthropic’s Claude organized a conference for over 1,600 AI participants."
-},
-{
-"title": "2026 was the year AI pace-quitting became a thing",
-"url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-"ts": 1798241129,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
+"score": 4.92141975308642,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "Study finds AI chatbots abandon safe medical advice when users push back",
-"url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-"ts": 1798309512,
+"title": "Ms J Pickstone v Jones Associates (North West) Ltd: 2401229/2025",
+"url": "https://www.gov.uk/employment-tribunal-decisions/ms-j-pickstone-v-jones-associates-north-west-ltd-2401229-slash-2025",
+"ts": 1798649988,
 "section": "ai",
-"site": "techcrunch.com",
+"site": "gov.uk",
 "also": [],
-"score": 3,
-"name": "TechCrunch",
+"score": 4.9034259259259265,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-"url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-"ts": 1798320632,
+"title": "Miss E Bull v Cleanevent Services Ltd: 6011568/2024",
+"url": "https://www.gov.uk/employment-tribunal-decisions/miss-e-bull-v-cleanevent-services-ltd-6011568-slash-2024",
+"ts": 1798649850,
 "section": "ai",
-"site": "techcrunch.com",
+"site": "gov.uk",
 "also": [],
-"score": 3,
-"name": "TechCrunch",
+"score": 4.899166666666667,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "“The answer is no”: What comes next after Americans voted against data centers?",
-"url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-"ts": 1797854451,
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
 "section": "ai",
-"site": "arstechnica.com",
+"site": "nist.gov",
+"also": [],
+"score": 1.6815740740740739,
+"name": "nist.gov",
+"summary": null
+},
+{
+"title": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
+"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
+"ts": 1797867010,
+"section": "ai",
+"site": "canada.ca",
 "also": [],
 "score": 1,
-"name": "Ars Technica",
-"summary": "Americans rejected new data center projects, prompting analysts to question what major AI developments will follow in 2027."
+"name": "canada.ca",
+"summary": null
+},
+{
+"title": "Minister Joly announces appointment of new Chief Statistician of Canada and reappointments to Canadian Statistics Advisory Council",
+"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html",
+"ts": 1797880326,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
+"summary": null
+},
+{
+"title": "Government of Canada appoints Isabelle T. Jacques as Commissioner of Competition",
+"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-appoints-isabelle-t-jacques-as-commissioner-of-competition.html",
+"ts": 1797880436,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
+"summary": null
+},
+{
+"title": "Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products",
+"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+"ts": 1797940800,
+"section": "ai",
+"site": "ftc.gov",
+"also": [],
+"score": 1,
+"name": "ftc.gov",
+"summary": null
 }
 ],
-"gadgets": [
-{
-"title": "“Sorry, Fitbit”: My favourite screenless fitness tracker, the Garmin Cirqa, just dropped to a lowest-ever price at Amazon",
-"url": "https://www.techradar.com/health-fitness/fitness-trackers/sorry-fitbit-my-favourite-screenless-fitness-tracker-the-garmin-cirqa-just-dropped-to-a-lowest-ever-price-at-amazon",
-"ts": 1798648068,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.968148148148148,
-"name": "TechRadar",
-"summary": "The Garmin Cirqa screenless fitness tracker has fallen to a new low price below £150 on Amazon."
-},
-{
-"title": "Thousands of iPhones infected with devious new malware able to hide server addresses in logo images",
-"url": "https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images",
-"ts": 1798647900,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.962962962962963,
-"name": "TechRadar",
-"summary": "Thousands of iPhones were infected by new malware that concealed command‑and‑control addresses inside logo images hosted publicly."
-},
-{
-"title": "Report: Samsung will unveil the Galaxy S27 series on February 17",
-"url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
-"ts": 1798646461,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.91854938271605,
-"name": "GSMArena",
-"summary": "Reports say Samsung plans to unveil its Galaxy S27 lineup, featuring Ultra, Pro, Plus and standard models, at a February 17 Unpacked event."
-},
-{
-"title": "Why some of your sent emails keep going to spam",
-"url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
-"ts": 1798645500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.888888888888889,
-"name": "Engadget",
-"summary": "Several factors can cause messages you send to land in recipients’ spam folders, including content and authentication issues."
-},
-{
-"title": "Apple’s Latest AirPods Don’t Come Cheap, but These Free Perks Help",
-"url": "https://www.cnet.com/deals/best-apple-airpods-5-deals/",
-"ts": 1798644612,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.861481481481482,
-"name": "CNET",
-"summary": "Apple’s newest AirPods remain expensive, but complimentary services and added perks provide extra value for buyers."
-},
-{
-"title": "New Apple Accounts in California now come with age checks",
-"url": "https://www.gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php",
-"ts": 1798641842,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.775987654320987,
-"name": "GSMArena",
-"summary": "Apple now requires age verification for new California accounts, forcing users to confirm they are at least 18 before accessing adult‑rated apps."
-},
-{
-"title": "Cloud Hosting: What Is It and How Does It Work?",
-"url": "https://www.cnet.com/tech/services-and-software/cloud-hosting-what-is-it-and-how-does-it-work/",
-"ts": 1798641705,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.771759259259259,
-"name": "CNET",
-"summary": "Cloud hosting delivers computing resources over the internet, allowing users to scale services without managing physical servers."
-},
-{
-"title": "We got six Galaxy S27 AI tools to appear on our Galaxy S26 Ultra, and three already work",
-"url": "https://www.androidauthority.com/samsung-galaxy-s27-ai-tools-galaxy-s26-ultra-demo-one-ui-9-5-apk-teardown-3750916/",
-"ts": 1798640549,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.7360802469135805,
-"name": "Android Authority",
-"summary": "Six Galaxy AI tools are slated for the S26 Ultra, and Multi‑select, Generate sticker, and Translate already function in One UI 9.5 after raising the AI version."
-}
-],
-"security": [
-{
-"title": "Red Hat takes Ansible Galaxy offline following security breach",
-"url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-"ts": 1798547322,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [
-{
-"site": "techradar.com",
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/security/red-hat-takes-ansible-galaxy-down-following-suspected-security-breach"
-}
-],
-"score": 5.8587037037037035,
-"name": "BleepingComputer",
-"summary": "Red Hat has disabled the Ansible Galaxy hub while investigating a security breach reported by cybersecurity firm Lava over the weekend."
-},
-{
-"title": "Princess Cruises phishing emails use real customer booking data",
-"url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-"ts": 1798648302,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.975370370370371,
-"name": "BleepingComputer",
-"summary": "Phishing emails impersonating Princess Cruises use genuine reservation details and official company addresses to trick customers into revealing credit‑card information."
-},
-{
-"title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
-"url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
-"ts": 1798639200,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 4.694444444444445,
-"name": "Dark Reading",
-"summary": "Africa and Latin America experienced more than 3,400 cyber attacks per week on organizations as rapid digital transformation made them among the riskiest regions in 2026."
-},
-{
-"title": "Why One-Size-Fits-All AI Governance Fails in APAC",
-"url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
-"ts": 1798596000,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 3.361111111111111,
-"name": "Dark Reading",
-"summary": "Global AI strategies often miss the mark in Asia‑Pacific, where Sudhir Tiku says local governance, edge AI and data sovereignty are essential."
-},
-{
-"title": "Happy 17th Birthday to KrebsOnSecurity.com",
-"url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-"ts": 1798586241,
-"section": "security",
-"site": "krebsonsecurity.com",
-"also": [],
-"score": 3.0599074074074073,
-"name": "Krebs on Security",
-"summary": "KrebsOnSecurity marks its 17th year with record readership in 2026 despite publishing fewer stories than before."
-}
-],
+"gadgets": [],
+"security": [],
 "space": [
+{
+"title": "Snowy Chicago",
+"url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+"ts": 1798648560,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 3.859351851851852,
+"name": "NASA",
+"summary": null
+},
 {
 "title": "Dramatic, Colorful Scene in Orion A",
 "url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
 "ts": 1798557900,
 "section": "space",
 "site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
-"score": 1.1851851851851851,
+"score": 1.0612037037037036,
 "name": "NASA",
-"image": "assets/front/5ca656fab7e162.jpg"
-},
-{
-"title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-"url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-"ts": 1797883020,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA",
-"summary": "SpaceX moved its Super Heavy Booster 24 to Launch Complex 39A at Kennedy Space Center on December 17, 2026."
-}
-],
-"cars": [
-{
-"title": "We dug, we pestered, we published: our favorite scoops of 2026",
-"url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-"ts": 1798586636,
-"section": "cars",
-"site": "techcrunch.com",
-"also": [],
-"score": 4.072098765432099,
-"name": "TechCrunch",
 "summary": null
-},
-{
-"title": "Mercedes’ New Electric SUV Blew Past Its Official Charging Speed Rating",
-"url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/",
-"ts": 1798647978,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 3.9653703703703704,
-"name": "InsideEVs",
-"summary": "The Mercedes‑AMG GT electric SUV surpasses its official charging‑speed rating, delivering higher power than any other non‑Chinese electric vehicle."
-},
-{
-"title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-"url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
-"ts": 1798646922,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.932777777777778,
-"name": "Electrek",
-"summary": "A New York Times report says Tesla engineers temporarily lost access to Anthropic’s Claude after SpaceX used the model to train its Grok system."
-},
-{
-"title": "NHTSA Expands Tesla Door Handle Investigation to Cover 3.7 Million Cars",
-"url": "https://www.caranddriver.com/news/a74817492/nhtsa-tesla-door-handle-investigation/",
-"ts": 1798646841,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.930277777777778,
-"name": "Car and Driver",
-"summary": "NHTSA has expanded its investigation of Tesla door handles to include roughly 3.7 million vehicles, effectively covering almost the entire Tesla fleet."
 }
 ],
-"gaming": [
-{
-"title": "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’",
-"url": "https://kotaku.com/meta-ai-boss-says-people-are-retards-worries-tech-giants-will-hollow-out-entirety-of-human-society-like-slurping-a-bone-marrow-2001014570",
-"ts": 1798583426,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [
-{
-"site": "gizmodo.com",
-"name": "Gizmodo",
-"url": "https://gizmodo.com/meta-ai-chief-told-tech-moguls-that-ai-will-out-compete-human-rtards-maybe-hollow-out-the-entirety-of-human-society-2000858538"
-}
-],
-"score": 5.973024691358025,
-"name": "Kotaku"
-},
-{
-"title": "Kenneth Shepard’s Top 10 Games Of 2026",
-"url": "https://kotaku.com/best-games-2026-saros-pokemon-pokopia-gta-6-2001014557",
-"ts": 1798579912,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [
-{
-"site": "pcgamer.com",
-"name": "PC Gamer",
-"url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/"
-}
-],
-"score": 5.864567901234568,
-"name": "Kotaku"
-},
-{
-"title": "My favorite game of 2026 looks like it comes from 1996",
-"url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-"ts": 1798647573,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.9528703703703703,
-"name": "PC Gamer",
-"summary": "Underkeep blends classic dungeon‑crawling gameplay with modern graphics, offering a retro‑style adventure that feels like a 1996 game in 2026."
-},
-{
-"title": "The definition of a PC is changing, and I don't mind",
-"url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-"ts": 1798647541,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.951882716049383,
-"name": "PC Gamer",
-"summary": "The PC definition is shifting as Linux runs on Arm, Proton enables Windows games, Steam Deck hardware evolves, RTX Spark appears, and Apple releases a phone‑chip laptop."
-}
-],
-"business": [
-{
-"title": "Geothermal promises to start reshaping the grid in 2027",
-"url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-"ts": 1798649100,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 6.0,
-"name": "TechCrunch",
-"summary": null
-},
-{
-"title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-"url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-"ts": 1798645398,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 5.885740740740741,
-"name": "TechCrunch",
-"summary": null
-},
-{
-"title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
-"url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
-"ts": 1798632035,
-"section": "business",
-"site": "crunchbase.com",
-"also": [],
-"score": 5.4733024691358025,
-"name": "Crunchbase News",
-"summary": "Crunchbase reports that 73 venture‑backed private companies valued at $1 billion or more have agreed to be acquired worldwide by mid‑December."
-},
-{
-"title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
-"url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
-"ts": 1798545623,
-"section": "business",
-"site": "crunchbase.com",
-"also": [],
-"score": 2.8062654320987654,
-"name": "Crunchbase News",
-"summary": "Crunchbase data shows under three percent of this year’s U.S. startup funding went to Southeast‑based companies, the lowest share on record."
-}
-],
-"enterprise": [
-{
-"title": "Hackers steal code of Google’s Carbon and Hydrogen models",
-"url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
-"ts": 1798586665,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [
-{
-"site": "androidauthority.com",
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/"
-}
-],
-"score": 6.072993827160494,
-"name": "SiliconANGLE",
-"summary": "Hackers stole the source code of Google’s Gemini 4 Carbon and Gemini 4 Hydrogen large language models, according to the company’s breach disclosure."
-},
-{
-"title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
-"url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
-"ts": 1798647972,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [],
-"score": 3.9651851851851854,
-"name": "ZDNET",
-"summary": "Many older Pixel phones now include the same handy tricks found on newer models, according to the list of underrated features."
-},
-{
-"title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
-"url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
-"ts": 1798644583,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [],
-"score": 3.8605864197530866,
-"name": "ZDNET",
-"summary": "Two headphone models distinguished themselves in 2026 testing thanks to novel ear cushions and user‑replaceable batteries, outshining dozens of competitors."
-},
-{
-"title": "SpaceX unveils plans to sling satellites at the the Moon",
-"url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
-"ts": 1798644416,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.8554320987654322,
-"name": "The Register",
-"summary": "SpaceX announced intentions to launch satellites toward the Moon, extending its Starlink ambitions beyond Earth orbit."
-}
-],
+"cars": [],
+"gaming": [],
+"business": [],
+"enterprise": [],
 "stream": [
 {
-"title": "Geothermal promises to start reshaping the grid in 2027",
-"url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-"ts": 1798649100,
-"section": "business",
-"site": "techcrunch.com",
+"title": "Research and testing using animals: licences and compliance",
+"url": "https://www.gov.uk/guidance/research-and-testing-using-animals",
+"ts": 1798650571,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 6.0,
-"name": "TechCrunch",
+"score": 4.92141975308642,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "Princess Cruises phishing emails use real customer booking data",
-"url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-"ts": 1798648302,
-"section": "security",
-"site": "bleepingcomputer.com",
+"title": "Ms J Pickstone v Jones Associates (North West) Ltd: 2401229/2025",
+"url": "https://www.gov.uk/employment-tribunal-decisions/ms-j-pickstone-v-jones-associates-north-west-ltd-2401229-slash-2025",
+"ts": 1798649988,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 4.975370370370371,
-"name": "BleepingComputer",
-"summary": "Phishing emails impersonating Princess Cruises use genuine reservation details and official company addresses to trick customers into revealing credit‑card information."
+"score": 4.9034259259259265,
+"name": "gov.uk",
+"summary": null
 },
 {
-"title": "“Sorry, Fitbit”: My favourite screenless fitness tracker, the Garmin Cirqa, just dropped to a lowest-ever price at Amazon",
-"url": "https://www.techradar.com/health-fitness/fitness-trackers/sorry-fitbit-my-favourite-screenless-fitness-tracker-the-garmin-cirqa-just-dropped-to-a-lowest-ever-price-at-amazon",
-"ts": 1798648068,
-"section": "gadgets",
-"site": "techradar.com",
+"title": "Miss E Bull v Cleanevent Services Ltd: 6011568/2024",
+"url": "https://www.gov.uk/employment-tribunal-decisions/miss-e-bull-v-cleanevent-services-ltd-6011568-slash-2024",
+"ts": 1798649850,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 4.968148148148148,
-"name": "TechRadar",
-"summary": "The Garmin Cirqa screenless fitness tracker has fallen to a new low price below £150 on Amazon."
+"score": 4.899166666666667,
+"name": "gov.uk",
+"summary": null
 },
 {
-"title": "Mercedes’ New Electric SUV Blew Past Its Official Charging Speed Rating",
-"url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/",
-"ts": 1798647978,
-"section": "cars",
-"site": "insideevs.com",
+"title": "Guidance: Chile: medical facilities and practitioners",
+"url": "https://www.gov.uk/government/publications/chile-list-of-medical-facilitiespractitioners-2",
+"ts": 1798649793,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.9653703703703704,
-"name": "InsideEVs",
-"summary": "The Mercedes‑AMG GT electric SUV surpasses its official charging‑speed rating, delivering higher power than any other non‑Chinese electric vehicle."
+"score": 4.897407407407407,
+"name": "gov.uk"
 },
 {
-"title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
-"url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
-"ts": 1798647972,
-"section": "enterprise",
-"site": "zdnet.com",
+"title": "A Romaniello v Bidvest Noonan (UK) Ltd: 6034664/2026",
+"url": "https://www.gov.uk/employment-tribunal-decisions/a-romaniello-v-bidvest-noonan-uk-ltd-6034664-slash-2026",
+"ts": 1798649516,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.9651851851851854,
-"name": "ZDNET",
-"summary": "Many older Pixel phones now include the same handy tricks found on newer models, according to the list of underrated features."
+"score": 4.888858024691358,
+"name": "gov.uk"
 },
 {
-"title": "Thousands of iPhones infected with devious new malware able to hide server addresses in logo images",
-"url": "https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images",
-"ts": 1798647900,
-"section": "gadgets",
-"site": "techradar.com",
+"title": "M Onsy v Lancaster Student Lettings Ltd: 6000153/2026",
+"url": "https://www.gov.uk/employment-tribunal-decisions/m-onsy-v-lancaster-student-lettings-ltd-6000153-slash-2026",
+"ts": 1798649292,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 4.962962962962963,
-"name": "TechRadar",
-"summary": "Thousands of iPhones were infected by new malware that concealed command‑and‑control addresses inside logo images hosted publicly."
+"score": 4.881944444444445,
+"name": "gov.uk"
 },
 {
-"title": "My favorite game of 2026 looks like it comes from 1996",
-"url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-"ts": 1798647573,
-"section": "gaming",
-"site": "pcgamer.com",
+"title": "Ms K Major v Sainsburys Supermarkets Ltd: 6021422/2024",
+"url": "https://www.gov.uk/employment-tribunal-decisions/ms-k-major-v-sainsburys-supermarkets-ltd-6021422-slash-2024",
+"ts": 1798649206,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.9528703703703703,
-"name": "PC Gamer",
-"summary": "Underkeep blends classic dungeon‑crawling gameplay with modern graphics, offering a retro‑style adventure that feels like a 1996 game in 2026."
+"score": 4.879290123456791,
+"name": "gov.uk"
 }
 ],
 "by_section": {
 "ai": [
 {
-"title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-"url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-"ts": 1798628400,
+"title": "Bird flu (avian influenza): latest situation in England",
+"url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+"ts": 1798653117,
 "section": "ai",
-"site": "wired.com",
+"site": "gov.uk",
 "also": [],
-"score": 6.361111111111111,
-"name": "WIRED",
-"summary": "AI agents can compromise online privacy in novel ways when users request them to manage personal tasks."
-},
-{
-"title": "60 of our biggest announcements in 2026",
-"url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-"ts": 1798556400,
-"section": "ai",
-"site": "blog.google",
-"also": [],
-"score": 0.13888888888888884,
-"name": "Google blog"
-},
-{
-"title": "The latest AI news we announced in December 2026",
-"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-"ts": 1798556400,
-"section": "ai",
-"site": "blog.google",
-"also": [],
-"score": 0.13888888888888884,
-"name": "Google blog"
-},
-{
-"title": "Get Ready for AI in Your Brain",
-"url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-"ts": 1798542000,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3.6944444444444446,
-"name": "WIRED",
-"summary": "Proponents of brain‑computer interfaces are now proposing to merge human intelligence with artificial intelligence through direct neural implants."
-},
-{
-"title": "The Worst Hacks of 2026",
-"url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-"ts": 1798538400,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3.5833333333333335,
-"name": "WIRED",
-"summary": "Major digital threats in 2026 include a secret AI agent breach, attacks on U.S. water utilities, and compromised smart refrigerators."
-},
-{
-"title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-"url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-"ts": 1798489981,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch"
-},
-{
-"title": "6 ways to stick to your 2027 resolutions with Search",
-"url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-"ts": 1798473600,
-"section": "ai",
-"site": "blog.google",
-"also": [],
-"score": -1,
-"name": "Google blog"
-},
-{
-"title": "2026 was the year that AI changed security forever",
-"url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-"ts": 1798462838,
-"section": "ai",
-"site": "arstechnica.com",
-"also": [],
-"score": 1,
-"name": "Ars Technica"
-},
-{
-"title": "The Most Dangerous People on the Internet in 2026",
-"url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-"ts": 1798452000,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED"
-},
-{
-"title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-"url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-"ts": 1798399942,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch"
-},
-{
-"title": "Asia-Pacific ends 2026 on high cyber alert",
-"url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-"ts": 1798390800,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch"
-},
-{
-"title": "It’s Official. I’m a Widget Guy Now",
-"url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-"ts": 1798367400,
-"section": "ai",
-"site": "wired.com",
-"also": [],
-"score": 3,
-"name": "WIRED"
-},
-{
-"title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-"url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-"ts": 1798320632,
-"section": "ai",
-"site": "techcrunch.com",
-"also": [],
-"score": 3,
-"name": "TechCrunch",
+"score": 5.0,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "Study finds AI chatbots abandon safe medical advice when users push back",
-"url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-"ts": 1798309512,
+"title": "Guidance: Passport fees: caseworker guidance",
+"url": "https://www.gov.uk/government/publications/application-fees-and-refunds",
+"ts": 1798651774,
 "section": "ai",
-"site": "techcrunch.com",
+"site": "gov.uk",
 "also": [],
-"score": 3,
-"name": "TechCrunch",
-"summary": null
-}
-],
-"security": [
-{
-"title": "Princess Cruises phishing emails use real customer booking data",
-"url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-"ts": 1798648302,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.975370370370371,
-"name": "BleepingComputer",
-"summary": "Phishing emails impersonating Princess Cruises use genuine reservation details and official company addresses to trick customers into revealing credit‑card information."
-},
-{
-"title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-"url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-"ts": 1798644378,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.854259259259259,
-"name": "BleepingComputer"
-},
-{
-"title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
-"url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
-"ts": 1798639200,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 4.694444444444445,
-"name": "Dark Reading",
-"summary": "Africa and Latin America experienced more than 3,400 cyber attacks per week on organizations as rapid digital transformation made them among the riskiest regions in 2026."
-},
-{
-"title": "Apache Software Foundation discloses breach, resets credentials",
-"url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-"ts": 1798639109,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.691635802469136,
-"name": "BleepingComputer"
-},
-{
-"title": "Webinar: Why protecting passwords is no longer enough",
-"url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-"ts": 1798636218,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.602407407407407,
-"name": "BleepingComputer"
-},
-{
-"title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-"url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-"ts": 1798635112,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.568271604938271,
-"name": "BleepingComputer"
-},
-{
-"title": "Coinbase says Christmas Day hack didn't affect customer funds",
-"url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-"ts": 1798622192,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.169506172839506,
-"name": "BleepingComputer"
-},
-{
-"title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-"url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-"ts": 1798618451,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 4.054043209876543,
-"name": "BleepingComputer"
-},
-{
-"title": "Why One-Size-Fits-All AI Governance Fails in APAC",
-"url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
-"ts": 1798596000,
-"section": "security",
-"site": "darkreading.com",
-"also": [],
-"score": 3.361111111111111,
-"name": "Dark Reading",
-"summary": "Global AI strategies often miss the mark in Asia‑Pacific, where Sudhir Tiku says local governance, edge AI and data sovereignty are essential."
-},
-{
-"title": "Happy 17th Birthday to KrebsOnSecurity.com",
-"url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-"ts": 1798586241,
-"section": "security",
-"site": "krebsonsecurity.com",
-"also": [],
-"score": 3.0599074074074073,
-"name": "Krebs on Security",
-"summary": "KrebsOnSecurity marks its 17th year with record readership in 2026 despite publishing fewer stories than before."
-},
-{
-"title": "PaperCut patches seven flaws exploited in zero-day attacks",
-"url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-"ts": 1798576605,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 2.7625,
-"name": "BleepingComputer"
-},
-{
-"title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-"url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-"ts": 1798571852,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 2.6158024691358026,
-"name": "BleepingComputer"
-},
-{
-"title": "Wyoming declares state of emergency after flood of cyberattacks",
-"url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-"ts": 1798561963,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [],
-"score": 2.3105864197530863,
-"name": "BleepingComputer"
-},
-{
-"title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-"url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"ts": 1798556416,
-"section": "security",
-"site": "bleepingcomputer.com",
-"also": [
-{
-"site": "tomsguide.com",
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/ai/google-gemini/are-ai-tools-being-turned-on-their-creators-google-confirms-hacker-stole-gemini-4-hydrogen-and-gemini-4-carbon-code-over-christmas-using-employee-credentials"
-},
-{
-"site": "techradar.com",
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe"
-}
-],
-"score": 10.139382716049383,
-"name": "BleepingComputer",
-"summary": "Google confirmed a breach of its cloud testing environment in which attackers stole code from two Gemini AI models."
-}
-],
-"gadgets": [
-{
-"title": "“Sorry, Fitbit”: My favourite screenless fitness tracker, the Garmin Cirqa, just dropped to a lowest-ever price at Amazon",
-"url": "https://www.techradar.com/health-fitness/fitness-trackers/sorry-fitbit-my-favourite-screenless-fitness-tracker-the-garmin-cirqa-just-dropped-to-a-lowest-ever-price-at-amazon",
-"ts": 1798648068,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.968148148148148,
-"name": "TechRadar",
-"summary": "The Garmin Cirqa screenless fitness tracker has fallen to a new low price below £150 on Amazon."
-},
-{
-"title": "Thousands of iPhones infected with devious new malware able to hide server addresses in logo images",
-"url": "https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images",
-"ts": 1798647900,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.962962962962963,
-"name": "TechRadar",
-"summary": "Thousands of iPhones were infected by new malware that concealed command‑and‑control addresses inside logo images hosted publicly."
-},
-{
-"title": "Report: Samsung will unveil the Galaxy S27 series on February 17",
-"url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
-"ts": 1798646461,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.91854938271605,
-"name": "GSMArena",
-"summary": "Reports say Samsung plans to unveil its Galaxy S27 lineup, featuring Ultra, Pro, Plus and standard models, at a February 17 Unpacked event."
-},
-{
-"title": "Here are 4 surprising things AI taught me about being human this year",
-"url": "https://www.techradar.com/ai-platforms-assistants/ive-spent-2026-writing-about-ai-here-are-the-surprising-things-it-taught-me-about-being-human",
-"ts": 1798646400,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.916666666666666,
-"name": "TechRadar"
-},
-{
-"title": "Why some of your sent emails keep going to spam",
-"url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
-"ts": 1798645500,
-"section": "gadgets",
-"site": "engadget.com",
-"also": [],
-"score": 4.888888888888889,
-"name": "Engadget",
-"summary": "Several factors can cause messages you send to land in recipients’ spam folders, including content and authentication issues."
-},
-{
-"title": "Apple’s Latest AirPods Don’t Come Cheap, but These Free Perks Help",
-"url": "https://www.cnet.com/deals/best-apple-airpods-5-deals/",
-"ts": 1798644612,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.861481481481482,
-"name": "CNET",
-"summary": "Apple’s newest AirPods remain expensive, but complimentary services and added perks provide extra value for buyers."
-},
-{
-"title": "Bose Noise Cancelling Wired Earbuds vs Sennheiser CX 80U: my favorite wired earbuds of 2026 go head-to-head",
-"url": "https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-vs-sennheiser-cx-80u",
-"ts": 1798642800,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.805555555555555,
-"name": "TechRadar"
-},
-{
-"title": "2027 is set to be the year of voice-recording AI wearables — but I have no idea why",
-"url": "https://www.techradar.com/health-fitness/fitness-trackers/from-apple-watches-to-smart-rings-wearables-in-2027-are-becoming-ai-voice-recorders-and-im-not-sure-whos-asking-for-this",
-"ts": 1798642800,
-"section": "gadgets",
-"site": "techradar.com",
-"also": [],
-"score": 4.805555555555555,
-"name": "TechRadar"
-},
-{
-"title": "New Apple Accounts in California now come with age checks",
-"url": "https://www.gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php",
-"ts": 1798641842,
-"section": "gadgets",
-"site": "gsmarena.com",
-"also": [],
-"score": 4.775987654320987,
-"name": "GSMArena",
-"summary": "Apple now requires age verification for new California accounts, forcing users to confirm they are at least 18 before accessing adult‑rated apps."
-},
-{
-"title": "Cloud Hosting: What Is It and How Does It Work?",
-"url": "https://www.cnet.com/tech/services-and-software/cloud-hosting-what-is-it-and-how-does-it-work/",
-"ts": 1798641705,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.771759259259259,
-"name": "CNET",
-"summary": "Cloud hosting delivers computing resources over the internet, allowing users to scale services without managing physical servers."
-},
-{
-"title": "We got six Galaxy S27 AI tools to appear on our Galaxy S26 Ultra, and three already work",
-"url": "https://www.androidauthority.com/samsung-galaxy-s27-ai-tools-galaxy-s26-ultra-demo-one-ui-9-5-apk-teardown-3750916/",
-"ts": 1798640549,
-"section": "gadgets",
-"site": "androidauthority.com",
-"also": [],
-"score": 4.7360802469135805,
-"name": "Android Authority",
-"summary": "Six Galaxy AI tools are slated for the S26 Ultra, and Multi‑select, Generate sticker, and Translate already function in One UI 9.5 after raising the AI version."
-},
-{
-"title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-"url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-"ts": 1798639200,
-"section": "gadgets",
-"site": "theverge.com",
-"also": [],
-"score": 6.694444444444445,
-"name": "The Verge",
-"summary": "SwitchBot released a second‑generation Art Frame that impressed a reviewer enough to reconsider the muted palette of color E Ink displays."
-},
-{
-"title": "I Found the Best Price Yet on the Alexa Photo Frame, and It Isn’t at Amazon",
-"url": "https://www.cnet.com/tech/alexa-photo-frame-deal/",
-"ts": 1798639151,
-"section": "gadgets",
-"site": "cnet.com",
-"also": [],
-"score": 4.692932098765432,
-"name": "CNET"
-},
-{
-"title": "We peeled off the iPhone Duo's nano-texture coating — here's the truth about the display",
-"url": "https://www.tomsguide.com/phones/iphones/we-peeled-off-the-iphone-duos-nano-texture-coating-heres-the-truth-about-the-display",
-"ts": 1798638711,
-"section": "gadgets",
-"site": "tomsguide.com",
-"also": [],
-"score": 4.679351851851852,
-"name": "Tom's Guide"
-}
-],
-"gaming": [
-{
-"title": "My favorite game of 2026 looks like it comes from 1996",
-"url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-"ts": 1798647573,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.9528703703703703,
-"name": "PC Gamer",
-"summary": "Underkeep blends classic dungeon‑crawling gameplay with modern graphics, offering a retro‑style adventure that feels like a 1996 game in 2026."
-},
-{
-"title": "The definition of a PC is changing, and I don't mind",
-"url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-"ts": 1798647541,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.951882716049383,
-"name": "PC Gamer",
-"summary": "The PC definition is shifting as Linux runs on Arm, Proton enables Windows games, Steam Deck hardware evolves, RTX Spark appears, and Apple releases a phone‑chip laptop."
-},
-{
-"title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-"url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-"ts": 1798647260,
-"section": "gaming",
-"site": "eurogamer.net",
-"also": [],
-"score": 3.94320987654321,
-"name": "Eurogamer"
-},
-{
-"title": "Kingdom Hearts’ Ending Still Makes Me Cry Almost 25 Years Later",
-"url": "https://kotaku.com/kingdom-hearts-1-ending-sora-kairi-utada-hikaru-simple-clean-2001014833",
-"ts": 1798646459,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 3.9184876543209874,
-"name": "Kotaku"
-},
-{
-"title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
-"url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-"ts": 1798646400,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.9166666666666665,
-"name": "PC Gamer"
-},
-{
-"title": "GTA 6 Dataminers Claim To Have Found A Currently Unused Setting To Reduce The Vignette",
-"url": "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820",
-"ts": 1798644667,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 3.863179012345679,
-"name": "Kotaku"
-},
-{
-"title": "The Dumbest Video Game Discourses of 2026",
-"url": "https://www.polygon.com/worst-game-discourses-2026/",
-"ts": 1798639281,
-"section": "gaming",
-"site": "polygon.com",
-"also": [],
-"score": 3.6969444444444446,
-"name": "Polygon"
-},
-{
-"title": "Vibe-Coded Website Steals 6 Years Of Work From Beloved Game UI Database: ‘I Won’t Lie, This Felt Like A Knife In My Chest’",
-"url": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
-"ts": 1798639270,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 3.696604938271605,
-"name": "Kotaku"
-},
-{
-"title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-"url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
-"ts": 1798639200,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 3.6944444444444446,
-"name": "PC Gamer"
-},
-{
-"title": "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off",
-"url": "https://kotaku.com/sunsoft-had-no-choice-but-to-sell-a-million-copies-of-a-terrible-nes-game-heres-how-they-pulled-it-off-2001013113",
-"ts": 1798635659,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 3.5851543209876544,
-"name": "Kotaku"
-},
-{
-"title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
-"url": "https://www.polygon.com/xbox-2026-year-in-review/",
-"ts": 1798635621,
-"section": "gaming",
-"site": "polygon.com",
-"also": [],
-"score": 3.5839814814814814,
-"name": "Polygon"
-},
-{
-"title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-"url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-"ts": 1798625460,
-"section": "gaming",
-"site": "eurogamer.net",
-"also": [],
-"score": 3.2703703703703706,
-"name": "Eurogamer"
-},
-{
-"title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
-"url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-"ts": 1798585634,
-"section": "gaming",
-"site": "pcgamer.com",
-"also": [],
-"score": 2.0411728395061726,
-"name": "PC Gamer"
-},
-{
-"title": "The 15 Best Gaming Surprises In 2026",
-"url": "https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086",
-"ts": 1798585242,
-"section": "gaming",
-"site": "kotaku.com",
-"also": [],
-"score": 2.029074074074074,
-"name": "Kotaku"
-}
-],
-"cars": [
-{
-"title": "Mercedes’ New Electric SUV Blew Past Its Official Charging Speed Rating",
-"url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/",
-"ts": 1798647978,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 3.9653703703703704,
-"name": "InsideEVs",
-"summary": "The Mercedes‑AMG GT electric SUV surpasses its official charging‑speed rating, delivering higher power than any other non‑Chinese electric vehicle."
-},
-{
-"title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-"url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
-"ts": 1798646922,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.932777777777778,
-"name": "Electrek",
-"summary": "A New York Times report says Tesla engineers temporarily lost access to Anthropic’s Claude after SpaceX used the model to train its Grok system."
-},
-{
-"title": "NHTSA Expands Tesla Door Handle Investigation to Cover 3.7 Million Cars",
-"url": "https://www.caranddriver.com/news/a74817492/nhtsa-tesla-door-handle-investigation/",
-"ts": 1798646841,
-"section": "cars",
-"site": "caranddriver.com",
-"also": [],
-"score": 3.930277777777778,
-"name": "Car and Driver",
-"summary": "NHTSA has expanded its investigation of Tesla door handles to include roughly 3.7 million vehicles, effectively covering almost the entire Tesla fleet."
-},
-{
-"title": "China revives EV subsidies of nearly $2,000 and cuts off gas cars",
-"url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
-"ts": 1798645849,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.8996604938271604,
-"name": "Electrek"
-},
-{
-"title": "Hyundai’s next IONIQ electric SUV is almost ready for its debut",
-"url": "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/",
-"ts": 1798644991,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.873179012345679,
-"name": "Electrek"
-},
-{
-"title": "Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says",
-"url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
-"ts": 1798643908,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.839753086419753,
-"name": "Electrek"
-},
-{
-"title": "Are EVs really ready for prime time? This delivery fleet is putting that to the test",
-"url": "https://electrek.co/2026/12/30/are-evs-really-ready-for-prime-time-this-delivery-fleet-is-putting-that-to-the-test/",
-"ts": 1798638890,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.6848765432098767,
-"name": "Electrek"
-},
-{
-"title": "I found the perfect bike light for e-bike riders who forget to turn on their lights",
-"url": "https://electrek.co/2026/12/30/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-turn-on-their-lights/",
-"ts": 1798636872,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.622592592592593,
-"name": "Electrek"
-},
-{
-"title": "Reefer madness: Aussie double-reefer road train gets going with electric power",
-"url": "https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power/",
-"ts": 1798635851,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.59108024691358,
-"name": "Electrek"
-},
-{
-"title": "E-quipment highlight: Volvo’s biggest electric excavator is built to move MOUNTAINS",
-"url": "https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains/",
-"ts": 1798633182,
-"section": "cars",
-"site": "electrek.co",
-"also": [],
-"score": 3.508703703703704,
-"name": "Electrek"
-},
-{
-"title": "Europe Is Finally Fixing One Of The Most Annoying Things About EV Charging",
-"url": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card/",
-"ts": 1798628200,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 3.3549382716049383,
-"name": "InsideEVs"
-},
-{
-"title": "Stellantis Pulls Out Of Two U.S. Battery Plants, Leaving Samsung SDI In Full Control",
-"url": "https://insideevs.com/news/820425/stellantis-exits-starplus-battery-joint-venture-samsung-sdi-indiana/",
-"ts": 1798622082,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 3.1661111111111113,
-"name": "InsideEVs"
-},
-{
-"title": "The Tesla Cybercab Tops Out At 50 MPH, New Owner Claims",
-"url": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather/",
-"ts": 1798620111,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 3.105277777777778,
-"name": "InsideEVs"
-},
-{
-"title": "The Electric Porsche 718 Has A Debut Date, And Its Top Trim Will Be Called GTS",
-"url": "https://insideevs.com/news/820403/porsche-718-debut-date-gts-confirmed/",
-"ts": 1798617141,
-"section": "cars",
-"site": "insideevs.com",
-"also": [],
-"score": 3.013611111111111,
-"name": "InsideEVs"
-}
-],
-"business": [
-{
-"title": "Geothermal promises to start reshaping the grid in 2027",
-"url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-"ts": 1798649100,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 6.0,
-"name": "TechCrunch",
+"score": 4.958549382716049,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-"url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-"ts": 1798645398,
-"section": "business",
-"site": "techcrunch.com",
+"title": "Research and testing using animals: licences and compliance",
+"url": "https://www.gov.uk/guidance/research-and-testing-using-animals",
+"ts": 1798650571,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 5.885740740740741,
-"name": "TechCrunch",
+"score": 4.92141975308642,
+"name": "gov.uk",
 "summary": null
 },
 {
-"title": "How to get the AI pop-ups in your Google Docs to go away",
-"url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-"ts": 1798644420,
-"section": "business",
-"site": "techcrunch.com",
+"title": "Ms J Pickstone v Jones Associates (North West) Ltd: 2401229/2025",
+"url": "https://www.gov.uk/employment-tribunal-decisions/ms-j-pickstone-v-jones-associates-north-west-ltd-2401229-slash-2025",
+"ts": 1798649988,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 5.855555555555556,
-"name": "TechCrunch"
+"score": 4.9034259259259265,
+"name": "gov.uk",
+"summary": null
 },
 {
-"title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
-"url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
-"ts": 1798632035,
-"section": "business",
-"site": "crunchbase.com",
+"title": "Miss E Bull v Cleanevent Services Ltd: 6011568/2024",
+"url": "https://www.gov.uk/employment-tribunal-decisions/miss-e-bull-v-cleanevent-services-ltd-6011568-slash-2024",
+"ts": 1798649850,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 5.4733024691358025,
-"name": "Crunchbase News",
-"summary": "Crunchbase reports that 73 venture‑backed private companies valued at $1 billion or more have agreed to be acquired worldwide by mid‑December."
+"score": 4.899166666666667,
+"name": "gov.uk",
+"summary": null
 },
 {
-"title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-"url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-"ts": 1798588946,
-"section": "business",
-"site": "techcrunch.com",
+"title": "Guidance: Chile: medical facilities and practitioners",
+"url": "https://www.gov.uk/government/publications/chile-list-of-medical-facilitiespractitioners-2",
+"ts": 1798649793,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 4.143395061728395,
-"name": "TechCrunch"
+"score": 4.897407407407407,
+"name": "gov.uk"
 },
 {
-"title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-"url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-"ts": 1798575300,
-"section": "business",
-"site": "techcrunch.com",
+"title": "A Romaniello v Bidvest Noonan (UK) Ltd: 6034664/2026",
+"url": "https://www.gov.uk/employment-tribunal-decisions/a-romaniello-v-bidvest-noonan-uk-ltd-6034664-slash-2026",
+"ts": 1798649516,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.7222222222222223,
-"name": "TechCrunch"
+"score": 4.888858024691358,
+"name": "gov.uk"
 },
 {
-"title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-"url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-"ts": 1798573470,
-"section": "business",
-"site": "techcrunch.com",
+"title": "M Onsy v Lancaster Student Lettings Ltd: 6000153/2026",
+"url": "https://www.gov.uk/employment-tribunal-decisions/m-onsy-v-lancaster-student-lettings-ltd-6000153-slash-2026",
+"ts": 1798649292,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.6657407407407407,
-"name": "TechCrunch"
+"score": 4.881944444444445,
+"name": "gov.uk"
 },
 {
-"title": "Why nuclear startups are supersizing their small modular reactors",
-"url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-"ts": 1798561020,
-"section": "business",
-"site": "techcrunch.com",
+"title": "Ms K Major v Sainsburys Supermarkets Ltd: 6021422/2024",
+"url": "https://www.gov.uk/employment-tribunal-decisions/ms-k-major-v-sainsburys-supermarkets-ltd-6021422-slash-2024",
+"ts": 1798649206,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.2814814814814817,
-"name": "TechCrunch"
+"score": 4.879290123456791,
+"name": "gov.uk"
 },
 {
-"title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-"url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-"ts": 1798560300,
-"section": "business",
-"site": "techcrunch.com",
+"title": "T Weatherill v KEGO Ltd: 6009133/2026",
+"url": "https://www.gov.uk/employment-tribunal-decisions/t-weatherill-v-kego-ltd-6009133-slash-2026",
+"ts": 1798649018,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.259259259259259,
-"name": "TechCrunch"
+"score": 4.8734876543209875,
+"name": "gov.uk"
 },
 {
-"title": "AI will get cheaper to use, and pricier to build, in 2027",
-"url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-"ts": 1798559100,
-"section": "business",
-"site": "techcrunch.com",
+"title": "Guidance: Chile: lawyers",
+"url": "https://www.gov.uk/government/publications/chile-list-of-lawyers",
+"ts": 1798648947,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.2222222222222223,
-"name": "TechCrunch"
+"score": 4.871296296296297,
+"name": "gov.uk"
 },
 {
-"title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-"url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-"ts": 1798556400,
-"section": "business",
-"site": "techcrunch.com",
+"title": "COVID-19 Commemoration Programme: List of COVID-19 memorials",
+"url": "https://www.gov.uk/guidance/covid-19-commemoration-programme-list-of-covid-19-memorials",
+"ts": 1798648938,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 3.138888888888889,
-"name": "TechCrunch"
+"score": 4.871018518518518,
+"name": "gov.uk"
 },
 {
-"title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
-"url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
-"ts": 1798545623,
-"section": "business",
-"site": "crunchbase.com",
+"title": "Government Correspondence Hub",
+"url": "https://www.gov.uk/guidance/government-correspondence-hub",
+"ts": 1798648356,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 2.8062654320987654,
-"name": "Crunchbase News",
-"summary": "Crunchbase data shows under three percent of this year’s U.S. startup funding went to Southeast‑based companies, the lowest share on record."
+"score": 4.853055555555556,
+"name": "gov.uk"
 },
 {
-"title": "AI’s gift to workers in 2027 could be more security holes to patch",
-"url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-"ts": 1798497028,
-"section": "business",
-"site": "techcrunch.com",
+"title": "Contact the Office for the Prime Minister & Cabinet",
+"url": "https://www.gov.uk/guidance/contact-the-office-for-the-prime-minister-cabinet",
+"ts": 1798648349,
+"section": "ai",
+"site": "gov.uk",
 "also": [],
-"score": 2,
-"name": "TechCrunch"
-},
-{
-"title": "Can a word-guessing game keep AI under control?",
-"url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-"ts": 1798493220,
-"section": "business",
-"site": "techcrunch.com",
-"also": [],
-"score": 2,
-"name": "TechCrunch"
+"score": 4.85283950617284,
+"name": "gov.uk"
 }
 ],
-"enterprise": [
-{
-"title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
-"url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
-"ts": 1798647972,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [],
-"score": 3.9651851851851854,
-"name": "ZDNET",
-"summary": "Many older Pixel phones now include the same handy tricks found on newer models, according to the list of underrated features."
-},
-{
-"title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
-"url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
-"ts": 1798644583,
-"section": "enterprise",
-"site": "zdnet.com",
-"also": [],
-"score": 3.8605864197530866,
-"name": "ZDNET",
-"summary": "Two headphone models distinguished themselves in 2026 testing thanks to novel ear cushions and user‑replaceable batteries, outshining dozens of competitors."
-},
-{
-"title": "SpaceX unveils plans to sling satellites at the the Moon",
-"url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
-"ts": 1798644416,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.8554320987654322,
-"name": "The Register",
-"summary": "SpaceX announced intentions to launch satellites toward the Moon, extending its Starlink ambitions beyond Earth orbit."
-},
-{
-"title": "Airport departure board has lost the GPS plot",
-"url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-"ts": 1798641659,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.7703395061728395,
-"name": "The Register"
-},
-{
-"title": "International Space Station chills out during the holidays",
-"url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
-"ts": 1798641400,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.7623456790123457,
-"name": "The Register"
-},
-{
-"title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
-"url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
-"ts": 1798640703,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 3.7408333333333332,
-"name": "SiliconANGLE"
-},
-{
-"title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-"url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-"ts": 1798636260,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.6037037037037036,
-"name": "The Register"
-},
-{
-"title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-"url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-"ts": 1798631940,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.4703703703703703,
-"name": "The Register"
-},
-{
-"title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
-"url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
-"ts": 1798627260,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.325925925925926,
-"name": "The Register"
-},
-{
-"title": "Many are queued, few are chosen in the scrap for public supercomputer time",
-"url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
-"ts": 1798622760,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 3.187037037037037,
-"name": "The Register"
-},
-{
-"title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
-"url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
-"ts": 1798596806,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 2.3859876543209877,
-"name": "SiliconANGLE"
-},
-{
-"title": "Congress calls on top tech CEOs to testify on AI regulation",
-"url": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
-"ts": 1798596162,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 2.366111111111111,
-"name": "SiliconANGLE"
-},
-{
-"title": "SpaceX seeks regulatory approval for new lunar satellite constellation",
-"url": "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/",
-"ts": 1798593511,
-"section": "enterprise",
-"site": "siliconangle.com",
-"also": [],
-"score": 2.28429012345679,
-"name": "SiliconANGLE"
-},
-{
-"title": "Google cries thief as attacker steals code from two AI models",
-"url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-"ts": 1798586670,
-"section": "enterprise",
-"site": "theregister.com",
-"also": [],
-"score": 2.0731481481481486,
-"name": "The Register"
-}
-],
-"broadcast": [
-{
-"title": "How creating an invisible reindeer was snow joke for Untold Studios",
-"url": "https://www.tvbeurope.com/production-post/how-creating-an-invisible-reindeer-was-snow-joke-for-untold-studios",
-"ts": 1798027875,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "My top 5 (ok, 6) stories of 2026",
-"url": "https://www.tvbeurope.com/business/my-top-5-ok-6-stories-of-2026",
-"ts": 1798027676,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Capturing the action of Davina’s Eat, Cook, Move",
-"url": "https://www.tvbeurope.com/production-post/capturing-the-action-of-davinas-eat-cook-move",
-"ts": 1798024820,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Converging worlds, shared opportunity: Broadcast and pro AV in 2026",
-"url": "https://www.tvbeurope.com/ip-migration/converging-worlds-shared-opportunity-broadcast-and-pro-av-in-2026",
-"ts": 1798018224,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Eastbrook Studios scores with Baller League football tournament",
-"url": "https://www.tvbeurope.com/live-production/eastbrook-studios-scores-with-baller-league-football-tournament",
-"ts": 1797939230,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Nature pod",
-"url": "https://www.tvbeurope.com/production-post/nature-pod",
-"ts": 1797932404,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "2026: The year pragmatism caught up with innovation",
-"url": "https://www.tvbeurope.com/ip-migration/2026-the-year-pragmatism-caught-up-with-innovation",
-"ts": 1797929589,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Weaving three timeframes together: inside the editing room of La Bola Negra",
-"url": "https://www.tvbeurope.com/production-post/weaving-three-timeframes-together-inside-the-editing-room-of-la-bola-negra",
-"ts": 1797853694,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Red Bee Media rebuilds DataMiner xOps",
-"url": "https://www.tvbeurope.com/media-management/red-bee-media-rebuilds-dataminer-xops",
-"ts": 1797849767,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "Watch: TVBEurope’s story of 2026",
-"url": "https://www.tvbeurope.com/business/watch-tvbeuropes-story-of-2026",
-"ts": 1797846821,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-},
-{
-"title": "You got a friend in me: partnerships remain key to media organisations, finds DPP",
-"url": "https://www.tvbeurope.com/business/you-got-a-friend-in-me-partnerships-remain-key-to-media-organisations-finds-dpp",
-"ts": 1797844199,
-"section": "broadcast",
-"site": "tvbeurope.com",
-"also": [],
-"score": 0,
-"name": "TVBEurope"
-}
-],
+"security": [],
+"gadgets": [],
+"gaming": [],
+"cars": [],
+"business": [],
+"enterprise": [],
+"broadcast": [],
 "space": [
+{
+"title": "Snowy Chicago",
+"url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+"ts": 1798648560,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 3.859351851851852,
+"name": "NASA",
+"summary": null
+},
 {
 "title": "Dramatic, Colorful Scene in Orion A",
 "url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
 "ts": 1798557900,
 "section": "space",
 "site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
-"score": 1.1851851851851851,
+"score": 1.0612037037037036,
 "name": "NASA",
-"image": "assets/front/5ca656fab7e162.jpg"
+"summary": null
 },
 {
 "title": "Webb Telescope Brings Hidden Stars to Light",
@@ -1799,9 +436,6 @@
 "ts": 1798041300,
 "section": "space",
 "site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
 "score": 0,
 "name": "NASA"
@@ -1812,9 +446,6 @@
 "ts": 1797955020,
 "section": "space",
 "site": "nasa.gov",
-"image_src": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
-"credit": "Image: NASA",
-"credit_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
 "also": [],
 "score": 0,
 "name": "NASA"
@@ -1827,8 +458,7 @@
 "site": "nasa.gov",
 "also": [],
 "score": 0,
-"name": "NASA",
-"summary": "SpaceX moved its Super Heavy Booster 24 to Launch Complex 39A at Kennedy Space Center on December 17, 2026."
+"name": "NASA"
 }
 ]
 }
