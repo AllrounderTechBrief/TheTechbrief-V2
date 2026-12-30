@@ -589,13 +589,13 @@ def _scan_static_articles() -> list:
 
 def sync_static_assets():
     import shutil
-    for d in ['assets', 'legal', 'articles']:
+    for d in ['assets', 'legal', 'articles', 'newsletter']:
         src = os.path.join(SITE_SRC, d)
         dst = os.path.join(SITE_OUT, d)
         if os.path.isdir(src):
             if os.path.exists(dst): shutil.rmtree(dst)
             shutil.copytree(src, dst)
-    for fname in ['about.html', 'contact.html', 'how-to.html', 'robots.txt',
+    for fname in ['about.html', 'contact.html', 'how-to.html', 'subscribe.html', 'robots.txt',
                   'sitemap.xml', 'template_category.html', 'template_home.html']:
         src = os.path.join(SITE_SRC, fname)
         if os.path.isfile(src):

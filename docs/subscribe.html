@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="/assets/consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subscribe — The Tech Brief weekly TL;DR</title>
+  <meta name="description" content="Get The Tech Brief weekly: the week in tech in five minutes, free. Unsubscribe any time.">
+  <link rel="canonical" href="https://www.thetechbrief.net/subscribe.html">
+  <link rel="stylesheet" href="/assets/front.css">
+  <style>main{max-width:560px;margin:48px auto;padding:0 20px}input[type=email]{width:100%;padding:12px;font-size:16px;border:1px solid #888;border-radius:8px}button{margin-top:14px;padding:12px 22px;font-size:16px;font-weight:800;background:#111318;color:#fff;border:0;border-radius:8px;cursor:pointer}label{display:block;margin-top:14px}</style>
+</head>
+<body>
+<main>
+  <p><a href="/">← The Tech Brief</a></p>
+  <h1>The week in tech, in five minutes</h1>
+  <p>One free email every week: short headlines with links to the original stories. Unsubscribe from any email with one click.</p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/__BUTTONDOWN_USER__" method="post" target="_blank" id="sub">
+    <label for="email">Your email</label>
+    <input type="email" name="email" id="email" required autocomplete="email">
+    <input type="hidden" name="tag" value="weekly">
+    <label><input type="checkbox" id="ok" required> I agree to receive the weekly email and have read the <a href="/legal/privacy.html#newsletter">privacy policy</a>.</label>
+    <button type="submit">Subscribe</button>
+  </form>
+  <p style="font-size:13px;color:#565b68">We send you a confirmation email first; you are only added after you click it. Your email is stored by our newsletter provider, Buttondown (USA), and used only for this newsletter.</p>
+</main>
+<script>if(location.pathname&&document.getElementById('sub').action.indexOf('__BUTTONDOWN')>-1){document.getElementById('sub').outerHTML='<p><b>Subscriptions open soon.</b></p>'}</script>
+</body>
+</html>

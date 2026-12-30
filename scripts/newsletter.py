@@ -64,7 +64,7 @@ def render(items, title, intro, images=True):
             f'<div style="background:#111318;color:#fff;text-align:center;padding:8px;font-weight:800;margin:20px 0 14px">LATEST DEVELOPMENTS</div>'
             f'{"".join(cards)}'
             f'<p style="font-size:12px;color:#565b68">Headlines link to the original publishers; we do not copy their articles or photos. '
-            f'Cover art is our own. The Streamic Publications, Dublin - Ireland. '
+            f'Cover art is our own. <a href="https://thestreamic.in">The Streamic Publications</a>, Dublin - Ireland. '
             f'<a href="{SITE}/legal/privacy.html">Privacy policy</a>.</p></div>')
 
 
