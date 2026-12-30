@@ -1,4 +1,8 @@
 {
-  "_how": "Set llm_provider_terms_accepted to true only after you have read and accepted the AI provider's (Groq) data-processing terms for sending licensed source text. Until then no source text is sent to the AI; drafts are blocked.",
-  "llm_provider_terms_accepted": false
+  "llm_provider_terms_accepted": true,
+  "llm_provider": "Groq",
+  "zdr_enabled": true,
+  "zdr_verified_by": "site owner (screenshot of Groq console Data Controls: Global ZDR enabled)",
+  "zdr_verified_on": "2026-12-30",
+  "zdr_evidence": "data/evidence/groq-zdr-2026-12-30.png"
 }
