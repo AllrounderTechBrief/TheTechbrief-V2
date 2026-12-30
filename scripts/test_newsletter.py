@@ -23,3 +23,6 @@ n._req = lambda *a, **k: sent.append((a, k)) or type('R', (), {'status_code': 40
 n.send('s', 'b', 'k', editor_only=True)
 assert all('filters' in k['json'] or k['json']['status'] == 'draft' for a, k in sent if a[1] == '/emails'), sent
 print('newsletter tests passed')
+assert n.main(['x', 'Subscribe']) == 1  # no key: refuses, sends nothing
+assert n.main(['x', 'banana']) == 1
+print('mode tests passed')

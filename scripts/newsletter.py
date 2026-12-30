@@ -70,7 +70,7 @@ def render(items, title, intro, images=True):
 
 def _req(method, path, key, **kw):
     import requests
-    r = requests.request(method, API + path, headers={'Authorization': f'Token {key}'}, timeout=30, **kw)
+    r = requests.request(method, API + path, headers={'Authorization': f'Token {key}', 'X-Buttondown-Live-Dangerously': 'true'}, timeout=30, **kw)
     return r
 
 
@@ -104,7 +104,9 @@ def subscribe_page(key):
 
 
 def main(argv):
-    mode = argv[1] if len(argv) > 1 else 'daily'
+    mode = (argv[1] if len(argv) > 1 else 'daily').strip().lower()
+    if mode not in ('daily', 'weekly', 'subscribe'):
+        print('Unknown mode:', mode, '(use daily, weekly or subscribe)'); return 1
     if mode == 'subscribe':
         key = os.environ.get('BUTTONDOWN_API_KEY')
         return subscribe_page(key) if key else 1

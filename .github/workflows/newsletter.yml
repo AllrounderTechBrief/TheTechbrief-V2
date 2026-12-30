@@ -30,12 +30,12 @@ jobs:
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
         run: |
-          MODE="${{ github.event.inputs.mode }}"
+          MODE="$(echo "${{ github.event.inputs.mode }}" | tr A-Z a-z | tr -d ' ')"
           if [ -z "$MODE" ]; then
             if [ "${{ github.event.schedule }}" = "41 8 * * 0" ]; then MODE=weekly; else MODE=daily; fi
           fi
           python scripts/newsletter.py subscribe || true
-          if [ "$MODE" != "subscribe" ]; then python scripts/newsletter.py "$MODE"; fi
+          if [ "$MODE" = "daily" ] || [ "$MODE" = "weekly" ]; then python scripts/newsletter.py "$MODE"; fi
           mkdir -p docs/newsletter && cp -r site/newsletter/. docs/newsletter/ 2>/dev/null || true
       - name: Commit
         run: |
