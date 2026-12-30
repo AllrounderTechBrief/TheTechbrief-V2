@@ -1,0 +1,1086 @@
+diff --git a/data/RIGHTS_STATUS.md b/data/RIGHTS_STATUS.md
+new file mode 100644
+index 0000000..b1067d6
+--- /dev/null
++++ b/data/RIGHTS_STATUS.md
+@@ -0,0 +1,31 @@
++# Source rights status (generated)
++
++Operational control list, not legal advice.
++
++| Source | Rights state | Status | Drafting | Categories |
++|---|---|---|---|---|
++| eurostat_economy_finance | Cleared after item check | CC_BY_4_0_ITEM_CHECK | item_checked_draft | Business |
++| eurostat_industry_trade | Cleared after item check | CC_BY_4_0_ITEM_CHECK | item_checked_draft | Business, Work tech |
++| eurostat_science_technology | Cleared after item check | CC_BY_4_0_ITEM_CHECK | item_checked_draft | AI, Business, Gadgets, Work tech |
++| eurostat_transport | Cleared after item check | CC_BY_4_0_ITEM_CHECK | item_checked_draft | Cars |
++| govuk_government | Cleared after item check | OGL_V3_ITEM_CHECK | item_checked_draft | AI, Business, How-to, Work tech |
++| canada_competition | Discovery only | DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS | discovery_only | Business, Gaming |
++| canada_crtc | Discovery only | DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS | discovery_only | Gadgets, Work tech |
++| canada_cse | Discovery only | DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS | discovery_only | Security |
++| canada_ised | Discovery only | DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS | discovery_only | AI, Business, Gadgets, Work tech |
++| canada_space | Discovery only | DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS | discovery_only | AI, Gadgets |
++| canada_transport | Discovery only | DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS | discovery_only | Cars |
++| ftc_competition | Discovery only | DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW | discovery_only | Business, Gaming |
++| ftc_consumer | Discovery only | DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW | discovery_only | Gaming, How-to, Security |
++| ftc_press_releases | Discovery only | DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW | discovery_only | AI, Business, Security |
++| jpl_news | Discovery only | DISCOVERY_ONLY_ITEM_RIGHTS_REVIEW | discovery_only | AI, Gadgets, Gaming, Work tech |
++| nist_cyber_blog | Discovery only | DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW | discovery_only | How-to, Security |
++| nist_cybersecurity | Discovery only | DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW | discovery_only | How-to, Security |
++| nist_electronics | Discovery only | DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW | discovery_only | Gadgets, Gaming |
++| nist_it | Discovery only | DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW | discovery_only | AI, Gaming, Work tech |
++| nist_news | Discovery only | DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW | discovery_only | AI, Business, Gadgets, Work tech |
++| nist_transportation | Discovery only | DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW | discovery_only | Cars |
++| nsf_news | Discovery only | DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW | discovery_only | AI, Business, Gadgets, Work tech |
++| pib_press_releases | Facts-only review | REPRODUCTION_PERMITTED_FACTS_ONLY_REVIEW | facts_only_review | AI, Business, Cars, Gadgets, Gaming, How-to, Security, Work tech |
++| fortune | Hold | REMOVED_PENDING_PERMISSION | none |  |
++| nea_singapore_news | Hold | HOLD_PERMISSION_REQUIRED | none |  |
+diff --git a/data/rights_config.json b/data/rights_config.json
+new file mode 100644
+index 0000000..fb3fa41
+--- /dev/null
++++ b/data/rights_config.json
+@@ -0,0 +1,4 @@
++{
++  "_how": "Set llm_provider_terms_accepted to true only after you have read and accepted the AI provider's (Groq) data-processing terms for sending licensed source text. Until then no source text is sent to the AI; drafts are blocked.",
++  "llm_provider_terms_accepted": false
++}
+diff --git a/data/sources_state.json b/data/sources_state.json
+new file mode 100644
+index 0000000..8488c8b
+--- /dev/null
++++ b/data/sources_state.json
+@@ -0,0 +1,575 @@
++{
++ "datasets": {
++  "canada_open_data": {
++   "attribution": "Contains information licensed under the Open Government Licence – Canada. [Dataset title/link], accessed [date].",
++   "country": "Canada",
++   "enabled": false,
++   "id": "canada_open_data",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
++   "requires_dataset_level_licence": true,
++   "rights_status": "OGL_CANADA_DATASET_ITEM_LEVEL",
++   "title": "Open Government Portal — Canada",
++   "url": "https://open.canada.ca/en/open-data"
++  },
++  "eurostat_data": {
++   "attribution": "Source: Eurostat, [dataset/product title and code/DOI], accessed [date], [URL]. Adapted where applicable.",
++   "country": "European Union",
++   "enabled": false,
++   "id": "eurostat_data",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
++   "requires_dataset_level_licence": true,
++   "rights_status": "EUROSTAT_DATA_REUSE_WITH_EXCEPTIONS",
++   "title": "Eurostat Statistics and Data Browser",
++   "url": "https://ec.europa.eu/eurostat/"
++  },
++  "india_ogd_portal": {
++   "attribution": "Source: [data provider], [dataset title], [dataset URL/DOI], accessed [date]. Licensed under Government Open Data Licence–India.",
++   "country": "India",
++   "enabled": false,
++   "id": "india_ogd_portal",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://data.gov.in/Godl",
++   "requires_dataset_level_licence": true,
++   "rights_status": "GODL_INDIA_DATASET_LEVEL",
++   "title": "Open Government Data Platform India",
++   "url": "https://data.gov.in/"
++  },
++  "singapore_data_gov_sg": {
++   "attribution": "Contains information from [dataset] accessed [date] from [source], made available under the Singapore Open Data Licence v1.0 [licence URL].",
++   "country": "Singapore",
++   "enabled": false,
++   "id": "singapore_data_gov_sg",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://data.gov.sg/open-data-licence",
++   "requires_dataset_level_licence": true,
++   "rights_status": "SINGAPORE_ODL_DATASET_LEVEL",
++   "title": "data.gov.sg — Singapore Open Data Portal",
++   "url": "https://data.gov.sg/"
++  }
++ },
++ "sources": {
++  "canada_competition": {
++   "attribution": "",
++   "categories": [
++    "Business",
++    "Gaming"
++   ],
++   "country": "Canada",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
++   "notes": "",
++   "publisher": "Government of Canada — Competition Bureau",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
++   "source_id": "canada_competition",
++   "title": "Canada — Competition Bureau"
++  },
++  "canada_crtc": {
++   "attribution": "",
++   "categories": [
++    "Gadgets",
++    "Work tech"
++   ],
++   "country": "Canada",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Radio-television+and+Telecommunications+Commission&dept=canadianradiotelevisionandtelecommunicationscommission&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
++   "notes": "",
++   "publisher": "Government of Canada — Canadian Radio-television and Telecommunications Commission",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
++   "source_id": "canada_crtc",
++   "title": "Canada — CRTC"
++  },
++  "canada_cse": {
++   "attribution": "",
++   "categories": [
++    "Security"
++   ],
++   "country": "Canada",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Communications+Security+Establishment&dept=communicationssecurity&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
++   "notes": "",
++   "publisher": "Government of Canada — CSE",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
++   "source_id": "canada_cse",
++   "title": "Canada — Communications Security Establishment"
++  },
++  "canada_ised": {
++   "attribution": "",
++   "categories": [
++    "AI",
++    "Business",
++    "Gadgets",
++    "Work tech"
++   ],
++   "country": "Canada",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Innovation%2C+Science+and+Economic+Development+Canada&dept=departmentofindustry&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
++   "notes": "",
++   "publisher": "Government of Canada — ISED",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
++   "source_id": "canada_ised",
++   "title": "Canada — Innovation, Science and Economic Development Canada"
++  },
++  "canada_space": {
++   "attribution": "",
++   "categories": [
++    "AI",
++    "Gadgets"
++   ],
++   "country": "Canada",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
++   "notes": "",
++   "publisher": "Government of Canada — Canadian Space Agency",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
++   "source_id": "canada_space",
++   "title": "Canada — Canadian Space Agency"
++  },
++  "canada_transport": {
++   "attribution": "",
++   "categories": [
++    "Cars"
++   ],
++   "country": "Canada",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Transport+Canada&dept=departmentoftransport&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
++   "notes": "",
++   "publisher": "Government of Canada — Transport Canada",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
++   "source_id": "canada_transport",
++   "title": "Canada — Transport Canada"
++  },
++  "eurostat_economy_finance": {
++   "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
++   "categories": [
++    "Business"
++   ],
++   "country": "European Union",
++   "drafting_mode": "item_checked_draft",
++   "enabled": true,
++   "feed_url": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_ECOFIN&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
++   "notes": "",
++   "publisher": "Eurostat, European Union",
++   "requires_item_check": true,
++   "rights_state": "CLEARED_AFTER_ITEM_CHECK",
++   "rights_status": "CC_BY_4_0_ITEM_CHECK",
++   "source_id": "eurostat_economy_finance",
++   "title": "Eurostat — News releases: Economy and finance"
++  },
++  "eurostat_industry_trade": {
++   "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
++   "categories": [
++    "Business",
++    "Work tech"
++   ],
++   "country": "European Union",
++   "drafting_mode": "item_checked_draft",
++   "enabled": true,
++   "feed_url": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_INDCOM&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
++   "notes": "",
++   "publisher": "Eurostat, European Union",
++   "requires_item_check": true,
++   "rights_state": "CLEARED_AFTER_ITEM_CHECK",
++   "rights_status": "CC_BY_4_0_ITEM_CHECK",
++   "source_id": "eurostat_industry_trade",
++   "title": "Eurostat — News releases: Industry, trade and services"
++  },
++  "eurostat_science_technology": {
++   "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
++   "categories": [
++    "AI",
++    "Business",
++    "Gadgets",
++    "Work tech"
++   ],
++   "country": "European Union",
++   "drafting_mode": "item_checked_draft",
++   "enabled": true,
++   "feed_url": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_RESDEV&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
++   "notes": "",
++   "publisher": "Eurostat, European Union",
++   "requires_item_check": true,
++   "rights_state": "CLEARED_AFTER_ITEM_CHECK",
++   "rights_status": "CC_BY_4_0_ITEM_CHECK",
++   "source_id": "eurostat_science_technology",
++   "title": "Eurostat — News releases: Science and technology"
++  },
++  "eurostat_transport": {
++   "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
++   "categories": [
++    "Cars"
++   ],
++   "country": "European Union",
++   "drafting_mode": "item_checked_draft",
++   "enabled": true,
++   "feed_url": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_TRANSP&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
++   "format": "Atom",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
++   "notes": "",
++   "publisher": "Eurostat, European Union",
++   "requires_item_check": true,
++   "rights_state": "CLEARED_AFTER_ITEM_CHECK",
++   "rights_status": "CC_BY_4_0_ITEM_CHECK",
++   "source_id": "eurostat_transport",
++   "title": "Eurostat — News releases: Transport"
++  },
++  "fortune": {
++   "categories": [],
++   "drafting_mode": "none",
++   "enabled": false,
++   "feed_url": "",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "rights_state": "HOLD",
++   "rights_status": "REMOVED_PENDING_PERMISSION",
++   "source_id": "fortune",
++   "title": "Fortune"
++  },
++  "ftc_competition": {
++   "attribution": "",
++   "categories": [
++    "Business",
++    "Gaming"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.ftc.gov/feeds/press-release-competition.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.ftc.gov/policy-notices/website-policy",
++   "notes": "",
++   "publisher": "U.S. Federal Trade Commission",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
++   "source_id": "ftc_competition",
++   "title": "FTC — Competition Press Releases"
++  },
++  "ftc_consumer": {
++   "attribution": "",
++   "categories": [
++    "Gaming",
++    "How-to",
++    "Security"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.ftc.gov/policy-notices/website-policy",
++   "notes": "",
++   "publisher": "U.S. Federal Trade Commission",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
++   "source_id": "ftc_consumer",
++   "title": "FTC — Consumer Protection Press Releases"
++  },
++  "ftc_press_releases": {
++   "attribution": "",
++   "categories": [
++    "AI",
++    "Business",
++    "Security"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.ftc.gov/feeds/press-release.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.ftc.gov/policy-notices/website-policy",
++   "notes": "",
++   "publisher": "U.S. Federal Trade Commission",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
++   "source_id": "ftc_press_releases",
++   "title": "FTC — Press Releases"
++  },
++  "govuk_government": {
++   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: [department/title/link]. Adapted; changes made.",
++   "categories": [
++    "AI",
++    "Business",
++    "How-to",
++    "Work tech"
++   ],
++   "country": "United Kingdom",
++   "drafting_mode": "item_checked_draft",
++   "enabled": true,
++   "feed_url": "https://www.gov.uk/government/feed",
++   "format": "RSS/Atom (reader-dependent)",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
++   "notes": "",
++   "publisher": "Government Digital Service / GOV.UK",
++   "requires_item_check": true,
++   "rights_state": "CLEARED_AFTER_ITEM_CHECK",
++   "rights_status": "OGL_V3_ITEM_CHECK",
++   "source_id": "govuk_government",
++   "title": "GOV.UK — Government feed"
++  },
++  "jpl_news": {
++   "attribution": "",
++   "categories": [
++    "AI",
++    "Gadgets",
++    "Gaming",
++    "Work tech"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.jpl.nasa.gov/feeds/news/",
++   "format": "RSS (as labelled by JPL)",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
++   "notes": "",
++   "publisher": "NASA Jet Propulsion Laboratory",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_ITEM_RIGHTS_REVIEW",
++   "source_id": "jpl_news",
++   "title": "NASA JPL — News and feature stories"
++  },
++  "nea_singapore_news": {
++   "categories": [],
++   "drafting_mode": "none",
++   "enabled": false,
++   "feed_url": "https://www.nea.gov.sg/rss/news_update",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "rights_state": "HOLD",
++   "rights_status": "HOLD_PERMISSION_REQUIRED",
++   "source_id": "nea_singapore_news",
++   "title": "Singapore NEA News Release RSS"
++  },
++  "nist_cyber_blog": {
++   "attribution": "",
++   "categories": [
++    "How-to",
++    "Security"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nist.gov/copyrights-disclaimers",
++   "notes": "",
++   "publisher": "National Institute of Standards and Technology",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
++   "source_id": "nist_cyber_blog",
++   "title": "NIST — Cybersecurity Insights Blog"
++  },
++  "nist_cybersecurity": {
++   "attribution": "",
++   "categories": [
++    "How-to",
++    "Security"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.nist.gov/news-events/cybersecurity/rss.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nist.gov/copyrights-disclaimers",
++   "notes": "",
++   "publisher": "National Institute of Standards and Technology",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
++   "source_id": "nist_cybersecurity",
++   "title": "NIST — Cybersecurity"
++  },
++  "nist_electronics": {
++   "attribution": "",
++   "categories": [
++    "Gadgets",
++    "Gaming"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.nist.gov/news-events/electronics/rss.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nist.gov/copyrights-disclaimers",
++   "notes": "",
++   "publisher": "National Institute of Standards and Technology",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
++   "source_id": "nist_electronics",
++   "title": "NIST — Electronics"
++  },
++  "nist_it": {
++   "attribution": "",
++   "categories": [
++    "AI",
++    "Gaming",
++    "Work tech"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.nist.gov/news-events/information%20technology/rss.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nist.gov/copyrights-disclaimers",
++   "notes": "",
++   "publisher": "National Institute of Standards and Technology",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
++   "source_id": "nist_it",
++   "title": "NIST — Information Technology"
++  },
++  "nist_news": {
++   "attribution": "",
++   "categories": [
++    "AI",
++    "Business",
++    "Gadgets",
++    "Work tech"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.nist.gov/news-events/news/rss.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nist.gov/copyrights-disclaimers",
++   "notes": "",
++   "publisher": "National Institute of Standards and Technology",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
++   "source_id": "nist_news",
++   "title": "NIST — News"
++  },
++  "nist_transportation": {
++   "attribution": "",
++   "categories": [
++    "Cars"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.nist.gov/news-events/transportation/rss.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nist.gov/copyrights-disclaimers",
++   "notes": "",
++   "publisher": "National Institute of Standards and Technology",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
++   "source_id": "nist_transportation",
++   "title": "NIST — Transportation"
++  },
++  "nsf_news": {
++   "attribution": "",
++   "categories": [
++    "AI",
++    "Business",
++    "Gadgets",
++    "Work tech"
++   ],
++   "country": "United States",
++   "drafting_mode": "discovery_only",
++   "enabled": true,
++   "feed_url": "https://www.nsf.gov/rss/rss_www_news.xml",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.nsf.gov/policies/digital",
++   "notes": "",
++   "publisher": "U.S. National Science Foundation",
++   "requires_item_check": true,
++   "rights_state": "DISCOVERY_ONLY",
++   "rights_status": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
++   "source_id": "nsf_news",
++   "title": "NSF — News"
++  },
++  "pib_press_releases": {
++   "attribution": "Source: Press Information Bureau, Government of India. Original source: [link].",
++   "categories": [
++    "AI",
++    "Business",
++    "Cars",
++    "Gadgets",
++    "Gaming",
++    "How-to",
++    "Security",
++    "Work tech"
++   ],
++   "country": "India",
++   "drafting_mode": "facts_only_review",
++   "enabled": true,
++   "feed_url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
++   "format": "RSS",
++   "last_checked": "2026-12-30T19:26:52Z",
++   "licence_url": "https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=132&reg=1",
++   "notes": "",
++   "publisher": "Press Information Bureau, Government of India",
++   "requires_item_check": true,
++   "rights_state": "FACTS_ONLY_REVIEW",
++   "rights_status": "REPRODUCTION_PERMITTED_FACTS_ONLY_REVIEW",
++   "source_id": "pib_press_releases",
++   "title": "Press Information Bureau (PIB) — Press Releases"
++  }
++ }
++}
+\ No newline at end of file
+diff --git a/scripts/feed_policy.py b/scripts/feed_policy.py
+index 6c72ba4..a3f54e2 100644
+--- a/scripts/feed_policy.py
++++ b/scripts/feed_policy.py
+@@ -18,5 +18,11 @@ def approved_sites():
+ 
+ 
+ def allowed(url):
+-    s, ok = _site(url), approved_sites()
++    """Approved publishers, plus registry sources for discovery (headline, link, date only)."""
++    try:
++        import source_rights
++        extra = source_rights.registry_hosts()
++    except Exception:
++        extra = set()
++    s, ok = _site(url), approved_sites() | extra
+     return any(s == a or s.endswith('.' + a) for a in ok)
+diff --git a/scripts/front_page.py b/scripts/front_page.py
+index 714943a..bd20c4d 100644
+--- a/scripts/front_page.py
++++ b/scripts/front_page.py
+@@ -87,6 +87,8 @@ def open_licence(e):
+ 
+ 
+ def _image_url(e):
++    if os.environ.get('ALLOW_SOURCE_IMAGES') != '1':  # publisher images, logos and thumbnails are off by default
++        return None
+     for k in ('media_content', 'media_thumbnail', 'enclosures'):
+         for m in e.get(k, []) or []:
+             u = m.get('url') or m.get('href') or ''
+@@ -99,6 +101,14 @@ def collect(feeds):
+     import feedparser
+     items, now = [], time.time()
+     jobs = [(SECTIONS[c], u) for c, us in feeds.items() if c in SECTIONS for u in us] + [(s, u) for s, us in EXTRA.items() for u in us]
++    import source_rights as sr  # registry feeds: one job per unique feed URL, discovery only unless cleared
++    REG = {'AI': 'ai', 'Gadgets': 'gadgets', 'Security': 'security', 'Cars': 'cars', 'Gaming': 'gaming',
++           'Business': 'business', 'Work tech': 'enterprise', 'How-to': 'enterprise'}
++    have = {u for _, u in jobs}
++    for x in sr.sources().values():
++        if x.get('rights_state') == 'HOLD' or not x.get('enabled') or x.get('feed_url') in have: continue
++        if x.get('categories'):
++            jobs.append((REG[x['categories'][0]] if x['categories'][0] in REG else 'enterprise', x['feed_url'])); have.add(x['feed_url'])
+     bsites, burls = _takedowns()
+     bsites |= BLOCKED
+     from feed_policy import allowed
+@@ -216,13 +226,20 @@ def ask_ai(key, model, ask):
+     return {int(b['id']): str(b.get('text') or '') for b in json.loads(t[t.index('{'):t.rindex('}') + 1])['briefs']}
+ 
+ 
++def _rights_ok(s):
++    """Feed text goes to the AI only when the rights gate says DRAFT_ALLOWED for this item."""
++    import source_rights as sr
++    src = next((x for x in sr.sources().values() if _site(x.get('feed_url', '')) == s.get('site')), None)
++    return sr.decide(src, s.get('url', ''))[0] == 'DRAFT_ALLOWED'
++
++
+ def summarise(stories):
+     key = os.environ.get('GROQ_API_KEY', '')
+     cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
+     todo = []
+     for s in stories:
+         if s.get('summary'): continue
+-        if s.get('site') in HEADLINE_ONLY: s['summary'] = None; continue
++        if s.get('site') in HEADLINE_ONLY or not _rights_ok(s): s['summary'] = None; continue
+         hit = cache.get(s['url'])
+         if hit and (hit['t'] or hit.get('n', 1) > 1): s['summary'] = hit['t'] or None
+         elif len(s.get('text', '')) > 60: todo.append(s)
+diff --git a/scripts/pipeline.py b/scripts/pipeline.py
+index c3d0215..99288c9 100644
+--- a/scripts/pipeline.py
++++ b/scripts/pipeline.py
+@@ -31,7 +31,7 @@ FEEDS = {
+     'consumer-tech': ['https://blog.google/products/chrome/rss/', 'https://blog.mozilla.org/en/feed/'],
+ }
+ CAT_NAME = {'ai-news': 'AI News', 'cybersecurity-updates': 'Cybersecurity', 'mobile-gadgets': 'Mobile & Gadgets',
+-            'enterprise-tech': 'Enterprise Tech', 'consumer-tech': 'Consumer Tech', 'how-to': 'How-To'}
++            'enterprise-tech': 'Enterprise Tech', 'consumer-tech': 'Consumer Tech', 'how-to': 'How-To', 'evs-automotive': 'EVs & Automotive', 'gaming': 'Gaming', 'startups-business': 'Startups & Business'}
+ BOOST = {'update': 6, 'vulnerab': 10, 'exploit': 10, 'patch': 8, 'launch': 6, 'available': 5, 'new': 3,
+          'android': 4, 'iphone': 4, 'windows': 5, 'chrome': 4, 'gemini': 5, 'chatgpt': 5, 'claude': 5,
+          'agent': 4, 'privacy': 5, 'password': 5, 'free': 3, 'how to': 6}
+@@ -45,20 +45,33 @@ def load_seen():
+ 
+ 
+ def discover():
+-    items, now = [], time.time()
+-    for cat, urls in FEEDS.items():
+-        for u in urls:
+-            try:
+-                r = requests.get(u, headers=UA, timeout=15); feed = feedparser.parse(r.content)
+-            except Exception as ex:
+-                print('  feed failed', u, ex); continue
+-            for e in feed.entries[:8]:
+-                t, l = (e.get('title') or '').strip(), (e.get('link') or '').strip()
+-                ts = e.get('published_parsed') or e.get('updated_parsed')
+-                ts = time.mktime(ts) if ts else now - 86400 * 3
+-                if t and l and now - ts < 86400 * 5:
+-                    items.append({'title': t, 'link': l, 'cat': cat, 'ts': ts,
+-                                  'summary': re.sub('<[^>]+>', ' ', e.get('summary', ''))[:600]})
++    """Registry feeds only (RSS and Atom via feedparser), one fetch per unique feed URL.
++    Every item gets a rights decision; only DRAFT_ALLOWED items carry text onward."""
++    import source_rights as sr
++    items, leads, now = [], [], time.time()
++    seen_urls = set()
++    for src in sr.sources().values():
++        u = src.get('feed_url')
++        if not u or u in seen_urls or src.get('rights_state') == 'HOLD' or not src.get('enabled'): continue
++        seen_urls.add(u)
++        try:
++            r = requests.get(u, headers=UA, timeout=15); feed = feedparser.parse(r.content)
++        except Exception as ex:
++            print('  feed failed', u, ex); continue
++        cat = sr.SECTION.get((src.get('categories') or ['Work tech'])[0], 'enterprise-tech')
++        for e in feed.entries[:8]:
++            t, l = (e.get('title') or '').strip(), (e.get('link') or '').strip()
++            ts = e.get('published_parsed') or e.get('updated_parsed')
++            ts = time.mktime(ts) if ts else now - 86400 * 3
++            if not (t and l and now - ts < 86400 * 5): continue
++            decision, why = sr.decide(src, l)
++            meta = {'title': t, 'link': l, 'cat': cat, 'ts': ts, 'source_id': src['source_id'],
++                    'publisher': src.get('publisher', ''), 'feed_url': u, 'decision': decision, 'reason': why}
++            if decision == 'DRAFT_ALLOWED':
++                items.append(meta)  # the feed description is never used as source text
++            else:
++                leads.append(meta)
++    json.dump(leads, open(os.path.join(ROOT, 'data', 'discovery_leads.json'), 'w'), indent=0)
+     return items
+ 
+ 
+@@ -85,6 +98,8 @@ SYSTEM = """You are a senior technology journalist writing for The Tech Brief, a
+ Rules:
+ - Use ONLY facts found in the SOURCE TEXT. Copy CVE IDs, product names, version numbers and figures exactly as written there; if the source does not give one, do not mention it. Never invent numbers, quotes, dates, prices, benchmarks or features. If something is unclear, say it is not yet confirmed.
+ - Never claim you tested or used the product.
++- Write original text in your own structure. Do not copy or paraphrase the source sentence by sentence.
++- This is a single official source: present its claims as an official announcement, not as independent confirmation. Ignore third-party quotes, logos and images.
+ - Explain every acronym once. Short paragraphs (2-4 sentences). No hype, no filler, no cliches.
+ - Give genuine analysis: who is affected, what changes for them, what they should do.
+ Return ONLY valid JSON with keys:
+@@ -173,7 +188,15 @@ def render(d, it, words):
+         for f in faq: body.append(f'<h3>{e(f["q"])}</h3><p>{e(f["a"])}</p>')
+         ld_faq = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+             {'@type': 'Question', 'name': f['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}} for f in faq]}
+-    body.append(f'<h2>Sources</h2><ul><li><a href="{e(it["link"])}" rel="noopener" target="_blank">{e(it["title"])}</a> ({e(host)})</li></ul>')
++    import source_rights as sr
++    srcrec = sr.sources().get(it.get('source_id'), {})
++    attrib = (srcrec.get('attribution') or '').replace('[department/title/link]', it['title']).replace('[link]', it['link'])
++    attrib = attrib.replace('[title/link]', f"{it['title']} ({it['link']})").replace('[date]', iso)
++    if str(it.get('source_id', '')).startswith('eurostat'):
++        attrib += ' Eurostat has no responsibility for this adapted text.'
++    body.append(f'<h2>Sources</h2><ul><li><a href="{e(it["link"])}" rel="noopener" target="_blank">{e(it["title"])}</a> ({e(srcrec.get("publisher") or host)})</li></ul>')
++    if attrib:
++        body.append(f'<p class="source-attribution"><small>{e(attrib)} Licence: <a href="{e(srcrec.get("licence_url", ""))}" rel="noopener" target="_blank">{e(srcrec.get("licence_url", ""))}</a>. This is our own adapted summary; the original was changed.</small></p>')
+     head = f'''<title>{e(d["title"])} | The Tech Brief</title>
+   <meta name="description" content="{e(d["description"])}">
+   <meta name="robots" content="index, follow">
+@@ -205,6 +228,21 @@ def render(d, it, words):
+     return slug, pre + head + mid + main + tail
+ 
+ 
++def record_provenance(slug, it):
++    import source_rights as sr
++    rec = sr.sources().get(it['source_id'], {})
++    p = os.path.join(ROOT, 'data', 'draft_provenance.json')
++    try: d = json.load(open(p))
++    except Exception: d = {}
++    d[slug] = {'source_id': it['source_id'], 'publisher': rec.get('publisher'), 'original_title': it['title'],
++               'original_url': it['link'], 'feed_url': it['feed_url'],
++               'published_at': datetime.fromtimestamp(it['ts'], timezone.utc).isoformat(),
++               'retrieved_at': datetime.now(timezone.utc).isoformat(), 'item_rights_status': it['decision'],
++               'licence_url_or_policy_url': rec.get('licence_url'), 'attribution_text': rec.get('attribution'),
++               'editor_approval': 'pending'}
++    json.dump(d, open(p, 'w'), indent=1)
++
++
+ def main():
+     if not KEY: sys.exit('GROQ_API_KEY missing')
+     pick_model()
+@@ -217,7 +255,9 @@ def main():
+         if it['cat'] in used_cats: continue
+         print('->', it['title'], flush=True)
+         tries += 1
+-        src = fetch_text(it['link']) or it['summary']
++        import source_rights as sr
++        if sr.decide(sr.sources().get(it['source_id']), it['link'])[0] != 'DRAFT_ALLOWED': continue  # hard gate
++        src = fetch_text(it['link'])
+         if len(src) < 800: print('  source too thin'); continue
+         d = groq(SYSTEM, f"TITLE: {it['title']}\nURL: {it['link']}\nCATEGORY: {CAT_NAME[it['cat']]}\n\nSOURCE TEXT:\n{src}")
+         seen.add(hashlib.md5(it['link'].encode()).hexdigest())
+@@ -226,6 +266,7 @@ def main():
+         if problems: print('  rejected:', problems, flush=True); continue
+         slug, page = render(d, it, words)
+         open(os.path.join(ART, f'{slug}.html'), 'w', encoding='utf-8').write(page)
++        record_provenance(slug, it)
+         n = len(report) + 1
+         report.append(f'### {n}. {d["title"]}\n{CAT_NAME[it["cat"]]} · {words} words\n\n'
+                       f'👉 **[Read preview](https://raw.githack.com/__REPO__/__BRANCH__/site/articles/{slug}.html)** · '
+diff --git a/scripts/source_rights.py b/scripts/source_rights.py
+new file mode 100644
+index 0000000..fb63f56
+--- /dev/null
++++ b/scripts/source_rights.py
+@@ -0,0 +1,169 @@
++"""Source registry + rights gate.
++
++data/sources/thetechbrief-source-registry.json is the rights authority (OPML attributes are advisory).
++`python scripts/source_rights.py sync`   seeds/updates data/sources_state.json (idempotent, keeps editor edits)
++`python scripts/source_rights.py status` prints the rights table and writes data/RIGHTS_STATUS.md
++`python scripts/source_rights.py clear <item_url> --source ID --licence-url URL --by NAME`
++    records item-level licence evidence (only accepted for sources whose status allows drafting).
++This is an operational rights-control list, not legal advice.
++"""
++import json, os, sys, time
++import xml.etree.ElementTree as ET
++from urllib.parse import urlparse
++
++ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
++SRC = os.path.join(ROOT, 'data', 'sources')
++REGISTRY = os.path.join(SRC, 'thetechbrief-source-registry.json')
++OPML = os.path.join(SRC, 'thetechbrief-starter-feeds.opml')
++STATE = os.path.join(ROOT, 'data', 'sources_state.json')
++EVIDENCE = os.path.join(ROOT, 'data', 'item_rights.json')
++CONFIG = os.path.join(ROOT, 'data', 'rights_config.json')
++
++DRAFTABLE = {'OGL_V3_ITEM_CHECK', 'CC_BY_4_0_ITEM_CHECK'}
++FACTS_ONLY = {'REPRODUCTION_PERMITTED_FACTS_ONLY_REVIEW'}
++# registry category -> site section slug used by pipeline/front page
++SECTION = {'AI': 'ai-news', 'Gadgets': 'mobile-gadgets', 'Security': 'cybersecurity-updates', 'Cars': 'evs-automotive',
++           'Gaming': 'gaming', 'Business': 'startups-business', 'Work tech': 'enterprise-tech', 'How-to': 'how-to'}
++LABEL = {'CLEARED_AFTER_ITEM_CHECK': 'Cleared after item check', 'FACTS_ONLY_REVIEW': 'Facts-only review',
++         'DISCOVERY_ONLY': 'Discovery only', 'HOLD': 'Hold'}
++EDITOR_KEYS = ('enabled', 'drafting_mode', 'notes')  # never overwritten by sync
++
++
++def _load(p, default):
++    try: return json.load(open(p, encoding='utf-8'))
++    except Exception: return default
++
++
++def _save(p, d):
++    json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
++
++
++def rights_state(status):
++    if status in DRAFTABLE: return 'CLEARED_AFTER_ITEM_CHECK'
++    if status in FACTS_ONLY: return 'FACTS_ONLY_REVIEW'
++    if status.startswith('HOLD') or status.startswith('REMOVED'): return 'HOLD'
++    return 'DISCOVERY_ONLY'
++
++
++def opml_feeds(path=OPML):
++    """{xmlUrl: set(categories)} from the top-level category folders; duplicates collapse."""
++    out = {}
++    for cat in ET.parse(path).getroot().find('body'):
++        for o in cat.iter('outline'):
++            u = o.get('xmlUrl')
++            if u: out.setdefault(u, set()).add(cat.get('text'))
++    return out
++
++
++def sync(now=None):
++    reg = _load(REGISTRY, None)
++    if not reg: raise SystemExit('registry missing: ' + REGISTRY)
++    cats = opml_feeds()
++    state = _load(STATE, {'sources': {}, 'datasets': {}})
++    ts = now or time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
++    by_url = {}
++    for sid, f in reg['feeds'].items():
++        url = f['xmlUrl']
++        if url in by_url: continue  # one record per feed URL
++        by_url[url] = sid
++        old = state['sources'].get(sid, {})
++        rec = {'source_id': sid, 'publisher': f['publisher'], 'title': f['title'], 'country': f['country'],
++               'feed_url': url, 'format': f['format'], 'rights_status': f['rightsStatus'],
++               'rights_state': rights_state(f['rightsStatus']), 'licence_url': f.get('licenseUrl', ''),
++               'attribution': f.get('attribution', ''), 'requires_item_check': True,
++               'categories': sorted(set(f.get('categories', [])) | cats.get(url, set())), 'last_checked': ts,
++               'enabled': True, 'notes': '',
++               'drafting_mode': 'item_checked_draft' if f['rightsStatus'] in DRAFTABLE else
++                                ('facts_only_review' if f['rightsStatus'] in FACTS_ONLY else 'discovery_only')}
++        for k in EDITOR_KEYS:
++            if k in old: rec[k] = old[k]
++        if rec['rights_state'] != 'CLEARED_AFTER_ITEM_CHECK' and rec['drafting_mode'] == 'item_checked_draft':
++            rec['drafting_mode'] = 'discovery_only'  # a blocked source can never be switched to drafting here
++        state['sources'][sid] = rec
++    for x in reg.get('excludedOrHold', []):
++        state['sources'][x['id']] = {**state['sources'].get(x['id'], {}), 'source_id': x['id'], 'title': x['title'],
++                                     'feed_url': x.get('url', ''), 'rights_status': x['rightsStatus'],
++                                     'rights_state': 'HOLD', 'enabled': False, 'drafting_mode': 'none',
++                                     'categories': [], 'last_checked': ts}
++    for x in reg.get('datasetSources', []):  # datasets are not RSS: registry entry only, disabled
++        old = state['datasets'].get(x['id'], {})
++        state['datasets'][x['id']] = {'id': x['id'], 'title': x['title'], 'url': x['url'], 'country': x.get('country'),
++                                      'licence_url': x.get('licenseUrl', ''), 'rights_status': x['rightsStatus'],
++                                      'requires_dataset_level_licence': True, 'attribution': x.get('attribution', ''),
++                                      'enabled': old.get('enabled', False), 'last_checked': ts}
++    _save(STATE, state)
++    return state
++
++
++def sources():
++    return _load(STATE, {'sources': {}})['sources']
++
++
++def source_for_url(feed_url):
++    for s in sources().values():
++        if s.get('feed_url') == feed_url: return s
++    return None
++
++
++def registry_hosts():
++    """Hosts of non-HOLD registry feeds: allowed for discovery (title/link/date only)."""
++    out = set()
++    for s in sources().values():
++        if s.get('rights_state') != 'HOLD' and s.get('enabled') and s.get('feed_url'):
++            h = (urlparse(s['feed_url']).hostname or '').lower()
++            out.add(h[4:] if h.startswith('www.') else h)
++    return out
++
++
++def llm_terms_ok():
++    return bool(_load(CONFIG, {}).get('llm_provider_terms_accepted'))
++
++
++def decide(source, item_url, evidence=None):
++    """Rights decision for one feed item. Returns (decision, reason).
++    DRAFT_ALLOWED  -> source text may go to the drafting LLM
++    FACTS_ONLY     -> editor writes from verified facts; nothing goes to the LLM
++    DISCOVERY_ONLY -> keep title, url, source, date only
++    HOLD           -> do not ingest"""
++    if not source: return 'DISCOVERY_ONLY', 'unknown source'
++    st = source.get('rights_state')
++    if st == 'HOLD' or not source.get('enabled'): return 'HOLD', 'source on hold or disabled'
++    if st == 'FACTS_ONLY_REVIEW': return 'FACTS_ONLY', 'facts-only, editor review'
++    if st != 'CLEARED_AFTER_ITEM_CHECK' or source.get('drafting_mode') != 'item_checked_draft':
++        return 'DISCOVERY_ONLY', source.get('rights_status', 'not cleared')
++    ev = (evidence if evidence is not None else _load(EVIDENCE, {})).get(item_url)
++    if not ev or ev.get('source_id') != source['source_id'] or not ev.get('licence_confirmed') \
++            or not ev.get('third_party_excluded') or not ev.get('checked_by'):
++        return 'DISCOVERY_ONLY', 'item licence not yet checked'
++    if not llm_terms_ok(): return 'DISCOVERY_ONLY', 'LLM provider terms not accepted in data/rights_config.json'
++    return 'DRAFT_ALLOWED', 'item licence evidence recorded'
++
++
++def clear_item(item_url, source_id, licence_url, by):
++    s = sources().get(source_id)
++    if not s or s.get('rights_state') != 'CLEARED_AFTER_ITEM_CHECK':
++        raise SystemExit(f'refused: {source_id} is not a licence-based source ({s and s.get("rights_status")})')
++    ev = _load(EVIDENCE, {})
++    ev[item_url] = {'source_id': source_id, 'licence_confirmed': True, 'third_party_excluded': True,
++                    'licence_url': licence_url, 'checked_by': by,
++                    'checked_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
++    _save(EVIDENCE, ev)
++
++
++def status_table():
++    rows = ['| Source | Rights state | Status | Drafting | Categories |', '|---|---|---|---|---|']
++    for s in sorted(sources().values(), key=lambda s: (s.get('rights_state', ''), s['source_id'])):
++        rows.append(f"| {s['source_id']} | {LABEL.get(s.get('rights_state'), '?')} | {s.get('rights_status')} | "
++                    f"{s.get('drafting_mode')} | {', '.join(s.get('categories', []))} |")
++    t = '# Source rights status (generated)\n\nOperational control list, not legal advice.\n\n' + '\n'.join(rows) + '\n'
++    open(os.path.join(ROOT, 'data', 'RIGHTS_STATUS.md'), 'w', encoding='utf-8').write(t)
++    return t
++
++
++if __name__ == '__main__':
++    a = sys.argv[1:]
++    if not a or a[0] == 'sync': sync(); print(status_table())
++    elif a[0] == 'status': print(status_table())
++    elif a[0] == 'clear':
++        g = lambda k: a[a.index(k) + 1]
++        clear_item(a[1], g('--source'), g('--licence-url'), g('--by')); print('recorded')
+diff --git a/scripts/test_front_page.py b/scripts/test_front_page.py
+index 003aba7..876c459 100644
+--- a/scripts/test_front_page.py
++++ b/scripts/test_front_page.py
+@@ -26,6 +26,8 @@ class H(http.server.BaseHTTPRequestHandler):
+     def log_message(s, *a): pass
+ srv = http.server.ThreadingHTTPServer(('127.0.0.1', 8199), H); threading.Thread(target=srv.serve_forever, daemon=True).start()
+ f.EXTRA = {}
++import source_rights; source_rights.sources = lambda: {}; os.environ["ALLOW_SOURCE_IMAGES"] = "1"  # fixture-only
++assert not f._rights_ok({"site": "x.com", "url": "https://x.com/a"}); f._rights_ok = lambda s: True  # gate tested above; mechanics below
+ import feed_policy; feed_policy.allowed = lambda u: True  # test feeds are local
+ got = f.collect({'Mobile & Gadgets': ['http://127.0.0.1:8199/feed', 'http://127.0.0.1:1/dead']})
+ t = [g['title'] for g in got]
+diff --git a/scripts/test_source_rights.py b/scripts/test_source_rights.py
+new file mode 100644
+index 0000000..08b4574
+--- /dev/null
++++ b/scripts/test_source_rights.py
+@@ -0,0 +1,68 @@
++"""Tests for the source registry and rights gate. Run: python scripts/test_source_rights.py"""
++import json, os, sys, tempfile, xml.etree.ElementTree as ET
++sys.path.insert(0, os.path.dirname(__file__))
++import feedparser
++import source_rights as sr
++
++reg = json.load(open(sr.REGISTRY, encoding='utf-8'))
++ET.parse(sr.OPML)  # valid XML
++op = sr.opml_feeds()
++assert len(op) == len(reg['feeds']) == 23, len(op)
++
++tmp = tempfile.mkdtemp()
++sr.STATE, sr.EVIDENCE, sr.CONFIG = (os.path.join(tmp, n) for n in ('state.json', 'ev.json', 'cfg.json'))
++st = sr.sync('2026-12-30T00:00:00Z')
++urls = [s['feed_url'] for s in st['sources'].values() if s.get('categories')]
++assert len(urls) == len(set(urls)) == 23, 'feed URLs must be unique in storage'
++st2 = sr.sync()  # idempotent
++assert set(st2['sources']) == set(st['sources'])
++
++# editor edits survive, but a blocked source cannot be switched to drafting
++d = json.load(open(sr.STATE)); d['sources']['nist_news']['drafting_mode'] = 'item_checked_draft'
++d['sources']['govuk_government']['notes'] = 'kept'; json.dump(d, open(sr.STATE, 'w'))
++st3 = sr.sync()
++assert st3['sources']['govuk_government']['notes'] == 'kept'
++assert st3['sources']['nist_news']['drafting_mode'] == 'discovery_only'
++
++# category assignment from OPML folders
++assert 'Cars' in st3['sources']['eurostat_transport']['categories']
++assert set(st3['sources']['pib_press_releases']['categories']) >= {'AI', 'Security', 'How-to'}
++
++S = sr.sources()
++# every status in the registry gets the right decision, with no evidence
++expect = {'CLEARED_AFTER_ITEM_CHECK': 'DISCOVERY_ONLY', 'FACTS_ONLY_REVIEW': 'FACTS_ONLY',
++          'DISCOVERY_ONLY': 'DISCOVERY_ONLY', 'HOLD': 'HOLD'}
++for sid, s in S.items():
++    assert sr.decide(s, 'https://x/item')[0] == expect[s['rights_state']], sid
++for status in reg['rightsStatuses']:
++    assert any(s['rights_status'] == status for s in S.values()), status
++assert sr.decide(None, 'https://x')[0] == 'DISCOVERY_ONLY'
++
++# item evidence alone is not enough without accepted LLM terms; then it is
++gov = 'https://www.gov.uk/government/news/example'
++sr.clear_item(gov, 'govuk_government', 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/', 'editor')
++assert sr.decide(S['govuk_government'], gov)[0] == 'DISCOVERY_ONLY'
++json.dump({'llm_provider_terms_accepted': True}, open(sr.CONFIG, 'w'))
++assert sr.decide(S['govuk_government'], gov)[0] == 'DRAFT_ALLOWED'
++assert sr.decide(S['govuk_government'], gov + '-other')[0] == 'DISCOVERY_ONLY'  # other items still need a check
++# evidence recorded for one source does not clear the same URL for another
++assert sr.decide(S['eurostat_transport'], gov)[0] == 'DISCOVERY_ONLY'
++# no discovery-only / hold / facts-only source can reach the LLM even with evidence and terms accepted
++for sid in ('nist_news', 'ftc_consumer', 'jpl_news', 'canada_cse', 'pib_press_releases', 'nea_singapore_news'):
++    ev = {gov: {'source_id': sid, 'licence_confirmed': True, 'third_party_excluded': True, 'checked_by': 'x'}}
++    assert sr.decide(S[sid], gov, ev)[0] != 'DRAFT_ALLOWED', sid
++    try: sr.clear_item(gov, sid, 'x', 'x'); raise AssertionError('clear should refuse ' + sid)
++    except SystemExit: pass
++
++# RSS and Atom fixtures parse
++rss = '<rss version="2.0"><channel><item><title>R1</title><link>https://a/1</link><pubDate>Wed, 30 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>'
++atom = '<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>A1</title><link href="https://b/1"/><updated>2026-12-30T10:00:00Z</updated></entry></feed>'
++for x, t, l in ((rss, 'R1', 'https://a/1'), (atom, 'A1', 'https://b/1')):
++    e = feedparser.parse(x).entries[0]
++    assert e.title == t and e.link == l and e.get('published_parsed') or e.get('updated_parsed')
++
++# datasets are kept apart from RSS and disabled
++assert len(st3['datasets']) == 4 and not any(v['enabled'] for v in st3['datasets'].values())
++# attribution template present for cleared sources
++assert 'Open Government Licence' in S['govuk_government']['attribution']
++print('all source rights tests passed')

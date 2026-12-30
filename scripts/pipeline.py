@@ -31,7 +31,7 @@ FEEDS = {
     'consumer-tech': ['https://blog.google/products/chrome/rss/', 'https://blog.mozilla.org/en/feed/'],
 }
 CAT_NAME = {'ai-news': 'AI News', 'cybersecurity-updates': 'Cybersecurity', 'mobile-gadgets': 'Mobile & Gadgets',
-            'enterprise-tech': 'Enterprise Tech', 'consumer-tech': 'Consumer Tech', 'how-to': 'How-To'}
+            'enterprise-tech': 'Enterprise Tech', 'consumer-tech': 'Consumer Tech', 'how-to': 'How-To', 'evs-automotive': 'EVs & Automotive', 'gaming': 'Gaming', 'startups-business': 'Startups & Business'}
 BOOST = {'update': 6, 'vulnerab': 10, 'exploit': 10, 'patch': 8, 'launch': 6, 'available': 5, 'new': 3,
          'android': 4, 'iphone': 4, 'windows': 5, 'chrome': 4, 'gemini': 5, 'chatgpt': 5, 'claude': 5,
          'agent': 4, 'privacy': 5, 'password': 5, 'free': 3, 'how to': 6}
@@ -45,20 +45,33 @@ def load_seen():
 
 
 def discover():
-    items, now = [], time.time()
-    for cat, urls in FEEDS.items():
-        for u in urls:
-            try:
-                r = requests.get(u, headers=UA, timeout=15); feed = feedparser.parse(r.content)
-            except Exception as ex:
-                print('  feed failed', u, ex); continue
-            for e in feed.entries[:8]:
-                t, l = (e.get('title') or '').strip(), (e.get('link') or '').strip()
-                ts = e.get('published_parsed') or e.get('updated_parsed')
-                ts = time.mktime(ts) if ts else now - 86400 * 3
-                if t and l and now - ts < 86400 * 5:
-                    items.append({'title': t, 'link': l, 'cat': cat, 'ts': ts,
-                                  'summary': re.sub('<[^>]+>', ' ', e.get('summary', ''))[:600]})
+    """Registry feeds only (RSS and Atom via feedparser), one fetch per unique feed URL.
+    Every item gets a rights decision; only DRAFT_ALLOWED items carry text onward."""
+    import source_rights as sr
+    items, leads, now = [], [], time.time()
+    seen_urls = set()
+    for src in sr.sources().values():
+        u = src.get('feed_url')
+        if not u or u in seen_urls or src.get('rights_state') == 'HOLD' or not src.get('enabled'): continue
+        seen_urls.add(u)
+        try:
+            r = requests.get(u, headers=UA, timeout=15); feed = feedparser.parse(r.content)
+        except Exception as ex:
+            print('  feed failed', u, ex); continue
+        cat = sr.SECTION.get((src.get('categories') or ['Work tech'])[0], 'enterprise-tech')
+        for e in feed.entries[:8]:
+            t, l = (e.get('title') or '').strip(), (e.get('link') or '').strip()
+            ts = e.get('published_parsed') or e.get('updated_parsed')
+            ts = time.mktime(ts) if ts else now - 86400 * 3
+            if not (t and l and now - ts < 86400 * 5): continue
+            decision, why = sr.decide(src, l)
+            meta = {'title': t, 'link': l, 'cat': cat, 'ts': ts, 'source_id': src['source_id'],
+                    'publisher': src.get('publisher', ''), 'feed_url': u, 'decision': decision, 'reason': why}
+            if decision == 'DRAFT_ALLOWED':
+                items.append(meta)  # the feed description is never used as source text
+            else:
+                leads.append(meta)
+    json.dump(leads, open(os.path.join(ROOT, 'data', 'discovery_leads.json'), 'w'), indent=0)
     return items
 
 
@@ -85,6 +98,8 @@ SYSTEM = """You are a senior technology journalist writing for The Tech Brief, a
 Rules:
 - Use ONLY facts found in the SOURCE TEXT. Copy CVE IDs, product names, version numbers and figures exactly as written there; if the source does not give one, do not mention it. Never invent numbers, quotes, dates, prices, benchmarks or features. If something is unclear, say it is not yet confirmed.
 - Never claim you tested or used the product.
+- Write original text in your own structure. Do not copy or paraphrase the source sentence by sentence.
+- This is a single official source: present its claims as an official announcement, not as independent confirmation. Ignore third-party quotes, logos and images.
 - Explain every acronym once. Short paragraphs (2-4 sentences). No hype, no filler, no cliches.
 - Give genuine analysis: who is affected, what changes for them, what they should do.
 Return ONLY valid JSON with keys:
@@ -173,7 +188,15 @@ def render(d, it, words):
         for f in faq: body.append(f'<h3>{e(f["q"])}</h3><p>{e(f["a"])}</p>')
         ld_faq = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
             {'@type': 'Question', 'name': f['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}} for f in faq]}
-    body.append(f'<h2>Sources</h2><ul><li><a href="{e(it["link"])}" rel="noopener" target="_blank">{e(it["title"])}</a> ({e(host)})</li></ul>')
+    import source_rights as sr
+    srcrec = sr.sources().get(it.get('source_id'), {})
+    attrib = (srcrec.get('attribution') or '').replace('[department/title/link]', it['title']).replace('[link]', it['link'])
+    attrib = attrib.replace('[title/link]', f"{it['title']} ({it['link']})").replace('[date]', iso)
+    if str(it.get('source_id', '')).startswith('eurostat'):
+        attrib += ' Eurostat has no responsibility for this adapted text.'
+    body.append(f'<h2>Sources</h2><ul><li><a href="{e(it["link"])}" rel="noopener" target="_blank">{e(it["title"])}</a> ({e(srcrec.get("publisher") or host)})</li></ul>')
+    if attrib:
+        body.append(f'<p class="source-attribution"><small>{e(attrib)} Licence: <a href="{e(srcrec.get("licence_url", ""))}" rel="noopener" target="_blank">{e(srcrec.get("licence_url", ""))}</a>. This is our own adapted summary; the original was changed.</small></p>')
     head = f'''<title>{e(d["title"])} | The Tech Brief</title>
   <meta name="description" content="{e(d["description"])}">
   <meta name="robots" content="index, follow">
@@ -205,6 +228,21 @@ def render(d, it, words):
     return slug, pre + head + mid + main + tail
 
 
+def record_provenance(slug, it):
+    import source_rights as sr
+    rec = sr.sources().get(it['source_id'], {})
+    p = os.path.join(ROOT, 'data', 'draft_provenance.json')
+    try: d = json.load(open(p))
+    except Exception: d = {}
+    d[slug] = {'source_id': it['source_id'], 'publisher': rec.get('publisher'), 'original_title': it['title'],
+               'original_url': it['link'], 'feed_url': it['feed_url'],
+               'published_at': datetime.fromtimestamp(it['ts'], timezone.utc).isoformat(),
+               'retrieved_at': datetime.now(timezone.utc).isoformat(), 'item_rights_status': it['decision'],
+               'licence_url_or_policy_url': rec.get('licence_url'), 'attribution_text': rec.get('attribution'),
+               'editor_approval': 'pending'}
+    json.dump(d, open(p, 'w'), indent=1)
+
+
 def main():
     if not KEY: sys.exit('GROQ_API_KEY missing')
     pick_model()
@@ -217,7 +255,9 @@ def main():
         if it['cat'] in used_cats: continue
         print('->', it['title'], flush=True)
         tries += 1
-        src = fetch_text(it['link']) or it['summary']
+        import source_rights as sr
+        if sr.decide(sr.sources().get(it['source_id']), it['link'])[0] != 'DRAFT_ALLOWED': continue  # hard gate
+        src = fetch_text(it['link'])
         if len(src) < 800: print('  source too thin'); continue
         d = groq(SYSTEM, f"TITLE: {it['title']}\nURL: {it['link']}\nCATEGORY: {CAT_NAME[it['cat']]}\n\nSOURCE TEXT:\n{src}")
         seen.add(hashlib.md5(it['link'].encode()).hexdigest())
@@ -226,6 +266,7 @@ def main():
         if problems: print('  rejected:', problems, flush=True); continue
         slug, page = render(d, it, words)
         open(os.path.join(ART, f'{slug}.html'), 'w', encoding='utf-8').write(page)
+        record_provenance(slug, it)
         n = len(report) + 1
         report.append(f'### {n}. {d["title"]}\n{CAT_NAME[it["cat"]]} · {words} words\n\n'
                       f'👉 **[Read preview](https://raw.githack.com/__REPO__/__BRANCH__/site/articles/{slug}.html)** · '

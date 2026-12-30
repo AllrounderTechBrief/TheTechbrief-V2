@@ -87,6 +87,8 @@ def open_licence(e):
 
 
 def _image_url(e):
+    if os.environ.get('ALLOW_SOURCE_IMAGES') != '1':  # publisher images, logos and thumbnails are off by default
+        return None
     for k in ('media_content', 'media_thumbnail', 'enclosures'):
         for m in e.get(k, []) or []:
             u = m.get('url') or m.get('href') or ''
@@ -99,6 +101,14 @@ def collect(feeds):
     import feedparser
     items, now = [], time.time()
     jobs = [(SECTIONS[c], u) for c, us in feeds.items() if c in SECTIONS for u in us] + [(s, u) for s, us in EXTRA.items() for u in us]
+    import source_rights as sr  # registry feeds: one job per unique feed URL, discovery only unless cleared
+    REG = {'AI': 'ai', 'Gadgets': 'gadgets', 'Security': 'security', 'Cars': 'cars', 'Gaming': 'gaming',
+           'Business': 'business', 'Work tech': 'enterprise', 'How-to': 'enterprise'}
+    have = {u for _, u in jobs}
+    for x in sr.sources().values():
+        if x.get('rights_state') == 'HOLD' or not x.get('enabled') or x.get('feed_url') in have: continue
+        if x.get('categories'):
+            jobs.append((REG[x['categories'][0]] if x['categories'][0] in REG else 'enterprise', x['feed_url'])); have.add(x['feed_url'])
     bsites, burls = _takedowns()
     bsites |= BLOCKED
     from feed_policy import allowed
@@ -216,13 +226,20 @@ def ask_ai(key, model, ask):
     return {int(b['id']): str(b.get('text') or '') for b in json.loads(t[t.index('{'):t.rindex('}') + 1])['briefs']}
 
 
+def _rights_ok(s):
+    """Feed text goes to the AI only when the rights gate says DRAFT_ALLOWED for this item."""
+    import source_rights as sr
+    src = next((x for x in sr.sources().values() if _site(x.get('feed_url', '')) == s.get('site')), None)
+    return sr.decide(src, s.get('url', ''))[0] == 'DRAFT_ALLOWED'
+
+
 def summarise(stories):
     key = os.environ.get('GROQ_API_KEY', '')
     cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
     todo = []
     for s in stories:
         if s.get('summary'): continue
-        if s.get('site') in HEADLINE_ONLY: s['summary'] = None; continue
+        if s.get('site') in HEADLINE_ONLY or not _rights_ok(s): s['summary'] = None; continue
         hit = cache.get(s['url'])
         if hit and (hit['t'] or hit.get('n', 1) > 1): s['summary'] = hit['t'] or None
         elif len(s.get('text', '')) > 60: todo.append(s)

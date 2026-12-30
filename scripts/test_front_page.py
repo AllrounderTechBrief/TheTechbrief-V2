@@ -26,6 +26,8 @@ class H(http.server.BaseHTTPRequestHandler):
     def log_message(s, *a): pass
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 8199), H); threading.Thread(target=srv.serve_forever, daemon=True).start()
 f.EXTRA = {}
+import source_rights; source_rights.sources = lambda: {}; os.environ["ALLOW_SOURCE_IMAGES"] = "1"  # fixture-only
+assert not f._rights_ok({"site": "x.com", "url": "https://x.com/a"}); f._rights_ok = lambda s: True  # gate tested above; mechanics below
 import feed_policy; feed_policy.allowed = lambda u: True  # test feeds are local
 got = f.collect({'Mobile & Gadgets': ['http://127.0.0.1:8199/feed', 'http://127.0.0.1:1/dead']})
 t = [g['title'] for g in got]

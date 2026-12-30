@@ -1,0 +1,767 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-30",
+  "project": "The Tech Brief",
+  "projectUrl": "https://thetechbrief.net/",
+  "purpose": "Starter source data for original, concise technology briefs. An RSS URL is a discovery mechanism, not a licence. This registry is the rights authority; OPML readers may ignore custom attributes.",
+  "jurisdictionContext": "The Tech Brief is operated from Ireland. Do not assume that a U.S. public-domain rule automatically resolves copyright in Ireland/EU. Record item-level licence evidence before allowing a draft.",
+  "defaultPolicy": {
+    "unknownRights": "DISCOVERY_ONLY",
+    "autodraftDefault": false,
+    "neverRepublishFullArticles": true,
+    "neverRepublishRssDescriptionsOrArticleParagraphs": true,
+    "imagesDefault": "DO_NOT_REUSE; no publisher photos, illustrations, thumbnails, logos, flags, seals or trademarks unless separately licensed and item-level cleared",
+    "publication": "Draft only. Human approval required before publication.",
+    "requiredProvenance": [
+      "source_id",
+      "publisher",
+      "original_title",
+      "original_url",
+      "feed_url",
+      "published_at",
+      "retrieved_at",
+      "item_rights_status",
+      "licence_url_or_policy_url",
+      "attribution_text",
+      "editor_approval"
+    ],
+    "contentMethod": "Write genuinely original text from verified facts. Do not paraphrase sentence-by-sentence, imitate source style, or treat an RSS description as free text. Separate facts from expression. If a rights check fails or is ambiguous, keep as a link-only lead or discard."
+  },
+  "rightsStatuses": {
+    "OGL_V3_ITEM_CHECK": {
+      "draftingAllowedAfterItemCheck": true,
+      "meaning": "GOV.UK item is confirmed to be covered by OGL v3.0; adapt with required attribution and identify changes. Exclude third-party/non-OGL elements."
+    },
+    "CC_BY_4_0_ITEM_CHECK": {
+      "draftingAllowedAfterItemCheck": true,
+      "meaning": "Eurostat item is EU-owned and CC BY 4.0 applies; credit source, link licence, identify changes. Check individual notices and data origin / exceptions."
+    },
+    "REPRODUCTION_PERMITTED_FACTS_ONLY_REVIEW": {
+      "draftingAllowedAfterItemCheck": false,
+      "meaning": "PIB policy permits accurate reproduction of eligible government material, but is not an explicit blanket AI-adaptation licence. Use only facts for original editorial reporting after human review; no copy or close paraphrase."
+    },
+    "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW": {
+      "draftingAllowedAfterItemCheck": false,
+      "meaning": "NIST states unmarked content is public information and may be copied, but U.S.-based public-domain status is not treated as blanket worldwide clearance for an Ireland-based website. Review individual rights and cross-border applicability."
+    },
+    "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW": {
+      "draftingAllowedAfterItemCheck": false,
+      "meaning": "FTC/NSF state most relevant text is U.S. federal/public-domain content, but third-party exceptions and cross-border applicability require a separate item-level decision."
+    },
+    "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS": {
+      "draftingAllowedAfterItemCheck": false,
+      "meaning": "Canada RSS feeds are offered for discovery/integration. OGL Canada applies only where the individual information is offered under it; departmental web terms can be more restrictive."
+    },
+    "DISCOVERY_ONLY_ITEM_RIGHTS_REVIEW": {
+      "draftingAllowedAfterItemCheck": false,
+      "meaning": "NASA/JPL feed discovery only. Item may include NASA, JPL/Caltech, contractor or third-party rights; no automatic reuse."
+    }
+  },
+  "feeds": {
+    "pib_press_releases": {
+      "title": "Press Information Bureau (PIB) — Press Releases",
+      "publisher": "Press Information Bureau, Government of India",
+      "country": "India",
+      "format": "RSS",
+      "xmlUrl": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+      "htmlUrl": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1",
+      "rightsStatus": "REPRODUCTION_PERMITTED_FACTS_ONLY_REVIEW",
+      "licenseUrl": "https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=132&reg=1",
+      "rightsSummary": "PIB states site material may be reproduced free of charge without prior approval, but third-party material is excluded; material must be accurate, not derogatory or misleading, and prominently attributed. The policy does not expressly specify an AI-summary/adaptation licence.",
+      "draftingPolicy": "Do not copy the feed description or article wording. Use only independently verified facts to prepare an original factual brief; require editor review before publishing. Do not use images, infographics, or media unless individually cleared.",
+      "autodraftAllowed": false,
+      "attribution": "Source: Press Information Bureau, Government of India. Original source: [link].",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Security",
+        "Cars",
+        "Gaming",
+        "Business",
+        "Work tech",
+        "How-to"
+      ],
+      "officialFeedDirectory": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1"
+    },
+    "govuk_government": {
+      "title": "GOV.UK — Government feed",
+      "publisher": "Government Digital Service / GOV.UK",
+      "country": "United Kingdom",
+      "format": "RSS/Atom (reader-dependent)",
+      "xmlUrl": "https://www.gov.uk/government/feed",
+      "htmlUrl": "https://www.gov.uk/",
+      "rightsStatus": "OGL_V3_ITEM_CHECK",
+      "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "rightsSummary": "Most GOV.UK content is under the Open Government Licence v3.0, which permits copying, adaptation and commercial reuse with attribution. Some content is excluded or separately credited/licensed; verify the individual page and any legal notice.",
+      "draftingPolicy": "Draft an original summary only when the individual item is confirmed as OGL-covered. Exclude third-party content, logos, personal data, and separately credited works. Credit GOV.UK/department and link the licence; state that the content was adapted.",
+      "autodraftAllowed": true,
+      "requiresItemCheck": true,
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: [department/title/link]. Adapted; changes made.",
+      "categories": [
+        "AI",
+        "Business",
+        "Work tech",
+        "How-to"
+      ],
+      "officialFeedDirectory": "https://www.gov.uk/help/terms-conditions"
+    },
+    "eurostat_science_technology": {
+      "title": "Eurostat — News releases: Science and technology",
+      "publisher": "Eurostat, European Union",
+      "country": "European Union",
+      "format": "Atom",
+      "xmlUrl": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_RESDEV&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
+      "htmlUrl": "https://ec.europa.eu/eurostat/en/web/rss/",
+      "rightsStatus": "CC_BY_4_0_ITEM_CHECK",
+      "licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "rightsSummary": "EU-owned Eurostat editorial content is CC BY 4.0; statistical data, metadata, publications and dissemination tools may be reused with acknowledgement, subject to item-specific notices and exceptions. Third-party material, logos/trademarks and some non-EU-origin data are excluded or restricted, particularly for commercial reuse.",
+      "draftingPolicy": "Create original summaries only after checking the individual item notice and whether any cited figures/data have restricted source-country rights. Attribute Eurostat/EU, link to original, indicate adaptation and include the CC BY 4.0 link. Do not reuse third-party imagery.",
+      "autodraftAllowed": true,
+      "requiresItemCheck": true,
+      "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Business",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://ec.europa.eu/eurostat/en/web/rss/"
+    },
+    "eurostat_transport": {
+      "title": "Eurostat — News releases: Transport",
+      "publisher": "Eurostat, European Union",
+      "country": "European Union",
+      "format": "Atom",
+      "xmlUrl": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_TRANSP&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
+      "htmlUrl": "https://ec.europa.eu/eurostat/en/web/rss/",
+      "rightsStatus": "CC_BY_4_0_ITEM_CHECK",
+      "licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "rightsSummary": "EU-owned Eurostat editorial content is CC BY 4.0; statistics reuse is permitted with attribution subject to item notices, third-party rights and specific data-origin exceptions.",
+      "draftingPolicy": "Original summaries after item-level notice and underlying data-origin check. Credit Eurostat/EU, indicate adaptation, link licence. No photos or logos.",
+      "autodraftAllowed": true,
+      "requiresItemCheck": true,
+      "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
+      "categories": [
+        "Cars"
+      ],
+      "officialFeedDirectory": "https://ec.europa.eu/eurostat/en/web/rss/"
+    },
+    "eurostat_economy_finance": {
+      "title": "Eurostat — News releases: Economy and finance",
+      "publisher": "Eurostat, European Union",
+      "country": "European Union",
+      "format": "Atom",
+      "xmlUrl": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_ECOFIN&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
+      "htmlUrl": "https://ec.europa.eu/eurostat/en/web/rss/",
+      "rightsStatus": "CC_BY_4_0_ITEM_CHECK",
+      "licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "rightsSummary": "EU-owned Eurostat editorial content is CC BY 4.0; statistics and publications are reusable with source acknowledgement subject to item notices and specific exceptions.",
+      "draftingPolicy": "Original summaries after item-level notice and data-origin check. Credit Eurostat/EU, indicate adaptation, link licence. No third-party imagery or logos.",
+      "autodraftAllowed": true,
+      "requiresItemCheck": true,
+      "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
+      "categories": [
+        "Business"
+      ],
+      "officialFeedDirectory": "https://ec.europa.eu/eurostat/en/web/rss/"
+    },
+    "eurostat_industry_trade": {
+      "title": "Eurostat — News releases: Industry, trade and services",
+      "publisher": "Eurostat, European Union",
+      "country": "European Union",
+      "format": "Atom",
+      "xmlUrl": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_INDCOM&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
+      "htmlUrl": "https://ec.europa.eu/eurostat/en/web/rss/",
+      "rightsStatus": "CC_BY_4_0_ITEM_CHECK",
+      "licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "rightsSummary": "EU-owned Eurostat editorial content is CC BY 4.0; statistics and publications are reusable with acknowledgement subject to item notices and specific exceptions.",
+      "draftingPolicy": "Original summaries after item-level notice and data-origin check. Credit Eurostat/EU, indicate adaptation, link licence. No third-party imagery or logos.",
+      "autodraftAllowed": true,
+      "requiresItemCheck": true,
+      "attribution": "Source: Eurostat, European Union, [title/link], accessed [date]. Licensed under CC BY 4.0. Adapted; changes made.",
+      "categories": [
+        "Business",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://ec.europa.eu/eurostat/en/web/rss/"
+    },
+    "nist_news": {
+      "title": "NIST — News",
+      "publisher": "National Institute of Standards and Technology",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.nist.gov/news-events/news/rss.xml",
+      "htmlUrl": "https://www.nist.gov/pao/nist-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.nist.gov/copyrights-disclaimers",
+      "rightsSummary": "NIST states material not marked copyrighted is public information and may be copied/distributed. U.S. federal public-domain status does not automatically settle rights in every country; check item credits and cross-border position. Third-party media and logos excluded.",
+      "draftingPolicy": "Discovery only by default for an Ireland-based site. Do not copy RSS descriptions or article text, use images, or create AI summaries until an item-level rights decision is recorded. Independently report bare facts only after editor review.",
+      "autodraftAllowed": false,
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Business",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://www.nist.gov/pao/nist-rss-feeds"
+    },
+    "nist_cybersecurity": {
+      "title": "NIST — Cybersecurity",
+      "publisher": "National Institute of Standards and Technology",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.nist.gov/news-events/cybersecurity/rss.xml",
+      "htmlUrl": "https://www.nist.gov/pao/nist-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.nist.gov/copyrights-disclaimers",
+      "rightsSummary": "NIST public-information statement excludes marked copyrighted material. U.S. public-domain treatment is not a blanket worldwide licence; item-level and cross-border review required.",
+      "draftingPolicy": "Discovery only until item-level rights approval; no RSS excerpt or article-text rewriting. Facts-only independent brief only after editor approval.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Security",
+        "How-to"
+      ],
+      "officialFeedDirectory": "https://www.nist.gov/pao/nist-rss-feeds"
+    },
+    "nist_electronics": {
+      "title": "NIST — Electronics",
+      "publisher": "National Institute of Standards and Technology",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.nist.gov/news-events/electronics/rss.xml",
+      "htmlUrl": "https://www.nist.gov/pao/nist-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.nist.gov/copyrights-disclaimers",
+      "rightsSummary": "NIST public-information statement excludes marked copyrighted material. Cross-border rights and third-party material require item-level checks.",
+      "draftingPolicy": "Discovery only until rights approved. No article-text or image reuse. Facts-only brief only after editor approval.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Gadgets",
+        "Gaming"
+      ],
+      "officialFeedDirectory": "https://www.nist.gov/pao/nist-rss-feeds"
+    },
+    "nist_it": {
+      "title": "NIST — Information Technology",
+      "publisher": "National Institute of Standards and Technology",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.nist.gov/news-events/information%20technology/rss.xml",
+      "htmlUrl": "https://www.nist.gov/pao/nist-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.nist.gov/copyrights-disclaimers",
+      "rightsSummary": "NIST public-information statement excludes marked copyrighted material. Cross-border treatment and third-party material require item-level review.",
+      "draftingPolicy": "Discovery only until rights approved. Facts-only original reporting after editor review; no RSS excerpt or article-text rewrite.",
+      "autodraftAllowed": false,
+      "categories": [
+        "AI",
+        "Gaming",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://www.nist.gov/pao/nist-rss-feeds"
+    },
+    "nist_transportation": {
+      "title": "NIST — Transportation",
+      "publisher": "National Institute of Standards and Technology",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.nist.gov/news-events/transportation/rss.xml",
+      "htmlUrl": "https://www.nist.gov/pao/nist-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.nist.gov/copyrights-disclaimers",
+      "rightsSummary": "NIST public-information statement excludes marked copyrighted material. Cross-border and third-party item checks required.",
+      "draftingPolicy": "Discovery only until rights approved; no reuse of text or images. Facts-only brief after editor approval.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Cars"
+      ],
+      "officialFeedDirectory": "https://www.nist.gov/pao/nist-rss-feeds"
+    },
+    "nist_cyber_blog": {
+      "title": "NIST — Cybersecurity Insights Blog",
+      "publisher": "National Institute of Standards and Technology",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml",
+      "htmlUrl": "https://www.nist.gov/pao/nist-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_INFORMATION_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.nist.gov/copyrights-disclaimers",
+      "rightsSummary": "NIST public-information statement excludes marked copyrighted material. Cross-border and third-party item checks required.",
+      "draftingPolicy": "Discovery only until rights approved. Do not republish blog text; facts-only independent how-to content after editor review.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Security",
+        "How-to"
+      ],
+      "officialFeedDirectory": "https://www.nist.gov/pao/nist-rss-feeds"
+    },
+    "ftc_press_releases": {
+      "title": "FTC — Press Releases",
+      "publisher": "U.S. Federal Trade Commission",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.ftc.gov/feeds/press-release.xml",
+      "htmlUrl": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.ftc.gov/policy-notices/website-policy",
+      "rightsSummary": "Most FTC material is identified as U.S. Government public-domain work; third-party materials may appear and are not covered. U.S. public-domain status is not a blanket worldwide rights grant.",
+      "draftingPolicy": "Discovery only by default for Ireland. Check every item and cross-border rights; no third-party materials, seals or logos. Facts-only independent brief after editor approval.",
+      "autodraftAllowed": false,
+      "categories": [
+        "AI",
+        "Security",
+        "Business"
+      ],
+      "officialFeedDirectory": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds"
+    },
+    "ftc_competition": {
+      "title": "FTC — Competition Press Releases",
+      "publisher": "U.S. Federal Trade Commission",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.ftc.gov/feeds/press-release-competition.xml",
+      "htmlUrl": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.ftc.gov/policy-notices/website-policy",
+      "rightsSummary": "Most FTC material is U.S. Government public-domain work; third-party content excluded. Cross-border rights require review.",
+      "draftingPolicy": "Discovery only until item-level rights approval. Facts-only original reporting after editor review; do not reuse third-party material or seals.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Gaming",
+        "Business"
+      ],
+      "officialFeedDirectory": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds"
+    },
+    "ftc_consumer": {
+      "title": "FTC — Consumer Protection Press Releases",
+      "publisher": "U.S. Federal Trade Commission",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+      "htmlUrl": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.ftc.gov/policy-notices/website-policy",
+      "rightsSummary": "Most FTC material is U.S. Government public-domain work; third-party content excluded. Cross-border rights require review.",
+      "draftingPolicy": "Discovery only until item-level rights approval. Facts-only original consumer guidance after editor review; no third-party materials or logos.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Security",
+        "Gaming",
+        "How-to"
+      ],
+      "officialFeedDirectory": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds"
+    },
+    "nsf_news": {
+      "title": "NSF — News",
+      "publisher": "U.S. National Science Foundation",
+      "country": "United States",
+      "format": "RSS",
+      "xmlUrl": "https://www.nsf.gov/rss/rss_www_news.xml",
+      "htmlUrl": "https://www.nsf.gov/rss",
+      "rightsStatus": "DISCOVERY_ONLY_US_PUBLIC_DOMAIN_CROSS_BORDER_REVIEW",
+      "licenseUrl": "https://www.nsf.gov/policies/digital",
+      "rightsSummary": "NSF says most website text is U.S. government employee work or text under contract placed in the public domain; copyright-marked text is excluded. Visual media is case-by-case and should not be reused without permission. Cross-border rights require review.",
+      "draftingPolicy": "Discovery only by default for Ireland. Do not use graphics/photos. Check each page for marked copyrighted text; facts-only independent brief only after editor approval.",
+      "autodraftAllowed": false,
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Business",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://www.nsf.gov/rss"
+    },
+    "canada_ised": {
+      "title": "Canada — Innovation, Science and Economic Development Canada",
+      "publisher": "Government of Canada — ISED",
+      "country": "Canada",
+      "format": "Atom",
+      "xmlUrl": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Innovation%2C+Science+and+Economic+Development+Canada&dept=departmentofindustry&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "htmlUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rightsStatus": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
+      "licenseUrl": "https://open.canada.ca/en/open-government-licence-canada/",
+      "rightsSummary": "Government of Canada RSS is officially offered for discovery/integration, but feed availability is not a blanket republication licence. Canada OGL applies only to information made available under it; departmental terms may differ and some restrict commercial or adapted reuse.",
+      "draftingPolicy": "Discovery only. Before drafting, inspect the linked page and verify that the specific material is licensed under OGL-Canada or another licence allowing adaptation and the intended use. No assumptions from the RSS endpoint.",
+      "autodraftAllowed": false,
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Business",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://www.canada.ca/en/news/subscribe-emails.html"
+    },
+    "canada_cse": {
+      "title": "Canada — Communications Security Establishment",
+      "publisher": "Government of Canada — CSE",
+      "country": "Canada",
+      "format": "Atom",
+      "xmlUrl": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Communications+Security+Establishment&dept=communicationssecurity&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "htmlUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rightsStatus": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
+      "licenseUrl": "https://open.canada.ca/en/open-government-licence-canada/",
+      "rightsSummary": "Official feed for discovery. Do not assume RSS grants rights to reuse linked content. Verify item licence and departmental terms; OGL applies only if the specific information is offered under it.",
+      "draftingPolicy": "Discovery only pending item-level OGL or other adaptation licence check.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Security"
+      ],
+      "officialFeedDirectory": "https://www.canada.ca/en/news/subscribe-emails.html"
+    },
+    "canada_transport": {
+      "title": "Canada — Transport Canada",
+      "publisher": "Government of Canada — Transport Canada",
+      "country": "Canada",
+      "format": "Atom",
+      "xmlUrl": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Transport+Canada&dept=departmentoftransport&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "htmlUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rightsStatus": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
+      "licenseUrl": "https://open.canada.ca/en/open-government-licence-canada/",
+      "rightsSummary": "Official feed for discovery. Specific department and item licence must be checked before text adaptation; feed availability does not grant republication permission.",
+      "draftingPolicy": "Discovery only pending item-level OGL or other adaptation licence check.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Cars"
+      ],
+      "officialFeedDirectory": "https://www.canada.ca/en/news/subscribe-emails.html"
+    },
+    "canada_crtc": {
+      "title": "Canada — CRTC",
+      "publisher": "Government of Canada — Canadian Radio-television and Telecommunications Commission",
+      "country": "Canada",
+      "format": "Atom",
+      "xmlUrl": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Radio-television+and+Telecommunications+Commission&dept=canadianradiotelevisionandtelecommunicationscommission&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "htmlUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rightsStatus": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
+      "licenseUrl": "https://open.canada.ca/en/open-government-licence-canada/",
+      "rightsSummary": "Official feed for discovery. Verify the page-specific licence and departmental terms before adaptation.",
+      "draftingPolicy": "Discovery only pending item-level OGL or other adaptation licence check.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Gadgets",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://www.canada.ca/en/news/subscribe-emails.html"
+    },
+    "canada_competition": {
+      "title": "Canada — Competition Bureau",
+      "publisher": "Government of Canada — Competition Bureau",
+      "country": "Canada",
+      "format": "Atom",
+      "xmlUrl": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "htmlUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rightsStatus": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
+      "licenseUrl": "https://open.canada.ca/en/open-government-licence-canada/",
+      "rightsSummary": "Official feed for discovery. Verify item-level OGL or other rights and the department terms before reusing text or adapting.",
+      "draftingPolicy": "Discovery only pending item-level OGL or other adaptation licence check.",
+      "autodraftAllowed": false,
+      "categories": [
+        "Business",
+        "Gaming"
+      ],
+      "officialFeedDirectory": "https://www.canada.ca/en/news/subscribe-emails.html"
+    },
+    "canada_space": {
+      "title": "Canada — Canadian Space Agency",
+      "publisher": "Government of Canada — Canadian Space Agency",
+      "country": "Canada",
+      "format": "Atom",
+      "xmlUrl": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "htmlUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rightsStatus": "DISCOVERY_ONLY_CHECK_DEPARTMENT_AND_ITEM_TERMS",
+      "licenseUrl": "https://open.canada.ca/en/open-government-licence-canada/",
+      "rightsSummary": "Official feed for discovery; check specific item and departmental terms. Do not presume OGL applies to all content or media.",
+      "draftingPolicy": "Discovery only pending item-level OGL or other adaptation licence check.",
+      "autodraftAllowed": false,
+      "categories": [
+        "AI",
+        "Gadgets"
+      ],
+      "officialFeedDirectory": "https://www.canada.ca/en/news/subscribe-emails.html"
+    },
+    "jpl_news": {
+      "title": "NASA JPL — News and feature stories",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "country": "United States",
+      "format": "RSS (as labelled by JPL)",
+      "xmlUrl": "https://www.jpl.nasa.gov/feeds/news/",
+      "htmlUrl": "https://www.jpl.nasa.gov/rss/",
+      "rightsStatus": "DISCOVERY_ONLY_ITEM_RIGHTS_REVIEW",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rightsSummary": "JPL publishes the feed, but the RSS directory is not itself a content licence. NASA and third-party material may be mixed; verify rights, contractor/Caltech ownership, images, marks and item notices.",
+      "draftingPolicy": "Discovery only until item-level text rights are established. Never assume images, logos or third-party material are reusable.",
+      "autodraftAllowed": false,
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Gaming",
+        "Work tech"
+      ],
+      "officialFeedDirectory": "https://www.jpl.nasa.gov/rss/"
+    }
+  },
+  "categories": {
+    "AI": [
+      "govuk_government",
+      "eurostat_science_technology",
+      "pib_press_releases",
+      "nist_news",
+      "nist_it",
+      "nsf_news",
+      "canada_ised",
+      "canada_space",
+      "jpl_news"
+    ],
+    "Gadgets": [
+      "pib_press_releases",
+      "nist_electronics",
+      "canada_crtc",
+      "canada_space",
+      "eurostat_science_technology",
+      "jpl_news"
+    ],
+    "Security": [
+      "nist_cybersecurity",
+      "nist_cyber_blog",
+      "ftc_consumer",
+      "ftc_press_releases",
+      "pib_press_releases",
+      "canada_cse"
+    ],
+    "Cars": [
+      "eurostat_transport",
+      "nist_transportation",
+      "pib_press_releases",
+      "canada_transport"
+    ],
+    "Gaming": [
+      "ftc_competition",
+      "ftc_consumer",
+      "nist_it",
+      "pib_press_releases",
+      "canada_competition"
+    ],
+    "Business": [
+      "govuk_government",
+      "eurostat_economy_finance",
+      "eurostat_industry_trade",
+      "ftc_competition",
+      "pib_press_releases",
+      "canada_ised",
+      "canada_competition"
+    ],
+    "Work tech": [
+      "govuk_government",
+      "eurostat_science_technology",
+      "nist_it",
+      "pib_press_releases",
+      "canada_ised",
+      "canada_crtc"
+    ],
+    "How-to": [
+      "govuk_government",
+      "nist_cyber_blog",
+      "ftc_consumer",
+      "pib_press_releases"
+    ]
+  },
+  "datasetSources": [
+    {
+      "id": "india_ogd_portal",
+      "title": "Open Government Data Platform India",
+      "country": "India",
+      "url": "https://data.gov.in/",
+      "licenseUrl": "https://data.gov.in/Godl",
+      "rightsStatus": "GODL_INDIA_DATASET_LEVEL",
+      "isRss": false,
+      "isNewsFeed": false,
+      "rightsSummary": "Government Open Data Licence–India grants worldwide, royalty-free, non-exclusive rights to use, adapt, publish and create derivative works, including for commercial and non-commercial purposes, for eligible shareable, non-sensitive data published under the licence.",
+      "constraints": "Check each dataset is actually published under GODL-India, is shareable/non-sensitive, and does not include third-party or personal information. Preserve provider/source/URL or DOI attribution; do not imply endorsement.",
+      "useCases": [
+        "AI",
+        "Gadgets",
+        "Security",
+        "Cars",
+        "Business",
+        "Work tech"
+      ],
+      "attribution": "Source: [data provider], [dataset title], [dataset URL/DOI], accessed [date]. Licensed under Government Open Data Licence–India."
+    },
+    {
+      "id": "singapore_data_gov_sg",
+      "title": "data.gov.sg — Singapore Open Data Portal",
+      "country": "Singapore",
+      "url": "https://data.gov.sg/",
+      "licenseUrl": "https://data.gov.sg/open-data-licence",
+      "rightsStatus": "SINGAPORE_ODL_DATASET_LEVEL",
+      "isRss": false,
+      "isNewsFeed": false,
+      "rightsSummary": "Singapore Open Data Licence permits copying, distributing, modifying and adapting datasets and derived analyses/applications for commercial or non-commercial use, subject to terms.",
+      "constraints": "Licence applies to datasets offered on the relevant websites; excludes personal data, rights the agency cannot license, patents, trademarks and design rights. Include conspicuous source acknowledgement and link to current licence; no implication of official endorsement.",
+      "useCases": [
+        "AI",
+        "Gadgets",
+        "Security",
+        "Cars",
+        "Business",
+        "Work tech"
+      ],
+      "attribution": "Contains information from [dataset] accessed [date] from [source], made available under the Singapore Open Data Licence v1.0 [licence URL]."
+    },
+    {
+      "id": "eurostat_data",
+      "title": "Eurostat Statistics and Data Browser",
+      "country": "European Union",
+      "url": "https://ec.europa.eu/eurostat/",
+      "licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "rightsStatus": "EUROSTAT_DATA_REUSE_WITH_EXCEPTIONS",
+      "isRss": false,
+      "isNewsFeed": false,
+      "rightsSummary": "Reuse of Eurostat statistics, metadata, publications and dissemination tools is generally authorised with source acknowledgement, subject to item-specific notices and source-country / third-party exceptions.",
+      "constraints": "Check each table/product notice. Some third-party source data and data for non-EU/non-EFTA/non-candidate countries are restricted for commercial reuse. State if data/text have been modified.",
+      "useCases": [
+        "AI",
+        "Cars",
+        "Business",
+        "Work tech"
+      ],
+      "attribution": "Source: Eurostat, [dataset/product title and code/DOI], accessed [date], [URL]. Adapted where applicable."
+    },
+    {
+      "id": "canada_open_data",
+      "title": "Open Government Portal — Canada",
+      "country": "Canada",
+      "url": "https://open.canada.ca/en/open-data",
+      "licenseUrl": "https://open.canada.ca/en/open-government-licence-canada/",
+      "rightsStatus": "OGL_CANADA_DATASET_ITEM_LEVEL",
+      "isRss": false,
+      "isNewsFeed": false,
+      "rightsSummary": "Open Government Licence–Canada grants worldwide, royalty-free, perpetual rights, including commercial reuse, for information made available under that licence.",
+      "constraints": "Check the licence metadata of each dataset/resource; exclude personal information, third-party material, names/crests/logos/official symbols, patents, trademarks and official marks. Use required attribution; datasets may have separate licences.",
+      "useCases": [
+        "AI",
+        "Cars",
+        "Business",
+        "Work tech"
+      ],
+      "attribution": "Contains information licensed under the Open Government Licence – Canada. [Dataset title/link], accessed [date]."
+    }
+  ],
+  "manualSources": [
+    {
+      "id": "isro_manual",
+      "title": "ISRO / Department of Space website material",
+      "country": "India",
+      "url": "https://www.isro.gov.in/Website_Policy.html",
+      "rightsStatus": "REPRODUCTION_PERMITTED_ACCURATELY_THIRD_PARTY_EXCLUDED",
+      "isRss": false,
+      "rightsSummary": "ISRO says material belonging to DOS/ISRO may be reproduced free of charge without specific permission, provided it is accurate, not derogatory or misleading, and prominently acknowledged. Third-party material is excluded.",
+      "constraints": "No generic current RSS feed confirmed in this research; use manual discovery. Policy says reproduce accurately but does not expressly license AI transformations. Use facts-only independent briefs with editor review. No third-party images."
+    }
+  ],
+  "excludedOrHold": [
+    {
+      "id": "nea_singapore_news",
+      "title": "Singapore NEA News Release RSS",
+      "country": "Singapore",
+      "url": "https://www.nea.gov.sg/rss/news_update",
+      "rightsStatus": "HOLD_PERMISSION_REQUIRED",
+      "termsUrl": "https://www.nea.gov.sg/corporate-functions/terms-of-use",
+      "reason": "The NEA terms protect site contents and generally require prior written permission for reproduction, republishing or distribution except limited personal/internal/non-commercial/informational use. Do not use for automatic AI article generation without written permission."
+    },
+    {
+      "id": "fortune",
+      "title": "Fortune",
+      "rightsStatus": "REMOVED_PENDING_PERMISSION",
+      "reason": "Previously marked removed in the user source register due to personal/non-commercial terms. Keep disabled until written permission or updated applicable licence is confirmed."
+    }
+  ],
+  "discoveryOnlyCandidates": [
+    "Canada ISED/CSE/Transport/CRTC/Competition Bureau and Canadian Space Agency RSS feeds are included in OPML for discovery only; verify department-specific and item-specific reuse terms.",
+    "NASA JPL news RSS is included for discovery only; inspect rights of each item and do not assume all JPL/NASA/Caltech/contractor media is reusable.",
+    "Singapore NEA offers RSS, but its terms make it unsuitable for automatic article reuse without written permission.",
+    "No general gaming-news feed with clearly verified adaptation rights was identified. Gaming category should remain limited to competition, consumer protection, security and technology policy until a suitable licence is confirmed."
+  ],
+  "references": [
+    {
+      "name": "PIB RSS directory",
+      "url": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1"
+    },
+    {
+      "name": "PIB copyright policy",
+      "url": "https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=132&reg=1"
+    },
+    {
+      "name": "GOV.UK terms and content reuse",
+      "url": "https://www.gov.uk/help/terms-conditions"
+    },
+    {
+      "name": "Open Government Licence v3.0",
+      "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+      "name": "Eurostat RSS directory",
+      "url": "https://ec.europa.eu/eurostat/en/web/rss/"
+    },
+    {
+      "name": "Eurostat copyright and reuse",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice"
+    },
+    {
+      "name": "NIST RSS directory",
+      "url": "https://www.nist.gov/pao/nist-rss-feeds"
+    },
+    {
+      "name": "NIST copyright and disclaimers",
+      "url": "https://www.nist.gov/copyrights-disclaimers"
+    },
+    {
+      "name": "FTC RSS directory",
+      "url": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds"
+    },
+    {
+      "name": "FTC website policy",
+      "url": "https://www.ftc.gov/policy-notices/website-policy"
+    },
+    {
+      "name": "NSF RSS directory",
+      "url": "https://www.nsf.gov/rss"
+    },
+    {
+      "name": "NSF copyright and digital policies",
+      "url": "https://www.nsf.gov/policies/digital"
+    },
+    {
+      "name": "Government of Canada RSS directory",
+      "url": "https://www.canada.ca/en/news/subscribe-emails.html"
+    },
+    {
+      "name": "Open Government Licence Canada",
+      "url": "https://open.canada.ca/en/open-government-licence-canada/"
+    },
+    {
+      "name": "India Government Open Data Licence",
+      "url": "https://data.gov.in/Godl"
+    },
+    {
+      "name": "Singapore Open Data Licence",
+      "url": "https://data.gov.sg/open-data-licence"
+    },
+    {
+      "name": "Singapore NEA terms",
+      "url": "https://www.nea.gov.sg/corporate-functions/terms-of-use"
+    },
+    {
+      "name": "ISRO website policy",
+      "url": "https://www.isro.gov.in/Website_Policy.html"
+    },
+    {
+      "name": "NASA JPL RSS directory",
+      "url": "https://www.jpl.nasa.gov/rss/"
+    },
+    {
+      "name": "NASA media use guidance",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    }
+  ]
+}

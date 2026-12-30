@@ -1,0 +1,4 @@
+{
+  "_how": "Set llm_provider_terms_accepted to true only after you have read and accepted the AI provider's (Groq) data-processing terms for sending licensed source text. Until then no source text is sent to the AI; drafts are blocked.",
+  "llm_provider_terms_accepted": false
+}

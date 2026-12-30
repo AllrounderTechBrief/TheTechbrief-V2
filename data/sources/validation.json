@@ -1,0 +1,18 @@
+{
+  "opmlVersion": "2.0",
+  "categoryFolders": [
+    "AI",
+    "Gadgets",
+    "Security",
+    "Cars",
+    "Gaming",
+    "Business",
+    "Work tech",
+    "How-to"
+  ],
+  "uniqueFeedUrls": 23,
+  "feedRecordsInRegistry": 23,
+  "opmlFeedEntriesWithCategoryDuplicates": 47,
+  "datasetSourcesNotInOPML": 4,
+  "note": "Raw endpoints could not be fetched in this build environment. URLs were obtained from the relevant official RSS directories/pages; the implementation prompt instructs live endpoint/parser validation and requires failures to be reported, not silently replaced."
+}

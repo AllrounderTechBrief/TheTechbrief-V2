@@ -18,5 +18,11 @@ def approved_sites():
 
 
 def allowed(url):
-    s, ok = _site(url), approved_sites()
+    """Approved publishers, plus registry sources for discovery (headline, link, date only)."""
+    try:
+        import source_rights
+        extra = source_rights.registry_hosts()
+    except Exception:
+        extra = set()
+    s, ok = _site(url), approved_sites() | extra
     return any(s == a or s.endswith('.' + a) for a in ok)
