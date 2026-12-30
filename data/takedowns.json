@@ -1,0 +1,5 @@
+{
+ "_how": "Add a publisher domain to 'sites' or an article link to 'urls' to remove it from the site at the next build.",
+ "sites": [],
+ "urls": []
+}

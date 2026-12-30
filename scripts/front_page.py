@@ -37,6 +37,19 @@ NAMES = {'techcrunch.com': 'TechCrunch', 'wired.com': 'WIRED', 'technologyreview
          'ign.com': 'IGN', 'electrek.co': 'Electrek', 'insideevs.com': 'InsideEVs', 'caranddriver.com': 'Car and Driver', 'motortrend.com': 'MotorTrend',
          'mashable.com': 'Mashable', 'fortune.com': 'Fortune', 'businessinsider.com': 'Business Insider', 'crunchbase.com': 'Crunchbase News',
          'nasa.gov': 'NASA', 'arstechnica.com': 'Ars Technica', 'bleepingcomputer.com': 'BleepingComputer', 'krebsonsecurity.com': 'Krebs on Security', 'blog.google': 'Google blog', 'nytimes.com': 'Wirecutter'}
+# Publisher rules (see data/source_register.csv). BLOCKED: terms allow personal, non-commercial use only.
+# HEADLINE_ONLY: feed terms forbid changing their content, so we show headline + link, no summary.
+BLOCKED = {'fortune.com'}
+HEADLINE_ONLY = {'techcrunch.com'}
+
+
+def _takedowns():
+    """data/takedowns.json: {"sites": ["example.com"], "urls": ["https://..."]} — removals asked for by rights holders."""
+    try: t = json.load(open(os.path.join(DATA, 'takedowns.json'), encoding='utf-8'))
+    except Exception: t = {}
+    return set(t.get('sites', [])), set(t.get('urls', []))
+
+
 OPEN_SOURCES = {'nasa.gov': ('Image: NASA', 'https://www.nasa.gov/nasa-brand-center/images-and-media/')}
 NOT_OURS = re.compile(r'getty|shutterstock|reuters|associated press|\bAP\b|\bESA\b|courtesy|spacex|©|copyright', re.I)
 SKIP = re.compile(r"\b(deals?|coupons?|promo codes?|% off|discount|on sale|gift guide|gift ideas|black friday|cyber monday|prime day|wordle|connections (hint|answer)s?|"
@@ -86,6 +99,9 @@ def collect(feeds):
     import feedparser
     items, now = [], time.time()
     jobs = [(SECTIONS[c], u) for c, us in feeds.items() if c in SECTIONS for u in us] + [(s, u) for s, us in EXTRA.items() for u in us]
+    bsites, burls = _takedowns()
+    bsites |= BLOCKED
+    jobs = [(sec, u) for sec, u in jobs if _site(u) not in bsites]
     for sec, url in jobs:
         try:
             r = requests.get(url, headers=UA, timeout=20)
@@ -100,6 +116,7 @@ def collect(feeds):
             ts = calendar.timegm(t) if t else 0
             desc = _text(e.get('summary') or e.get('description'))[:700]
             if not title or not link.startswith('http') or not ts or ts > now + 3600: continue
+            if link in burls or _site(link) in bsites: continue
             if now - ts > (10 if sec in ('space', 'broadcast', 'ai') else 4) * 86400: continue
             if SKIP.search(title) or SENSITIVE.search(title + ' ' + desc[:200]): continue
             if NOISE.search(title) or title.startswith('The Download') or re.search(r'sponsored|in (association|partnership) with|produced by insights', desc or '', re.I) or (_site(link) in GENERAL and not TECH.search(title)): continue
@@ -204,6 +221,7 @@ def summarise(stories):
     todo = []
     for s in stories:
         if s.get('summary'): continue
+        if s.get('site') in HEADLINE_ONLY: s['summary'] = None; continue
         hit = cache.get(s['url'])
         if hit and (hit['t'] or hit.get('n', 1) > 1): s['summary'] = hit['t'] or None
         elif len(s.get('text', '')) > 60: todo.append(s)
