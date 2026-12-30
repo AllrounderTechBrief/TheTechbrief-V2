@@ -1,0 +1,1432 @@
+diff --git a/data/feed_permissions.json b/data/feed_permissions.json
+new file mode 100644
+index 0000000..a9b985a
+--- /dev/null
++++ b/data/feed_permissions.json
+@@ -0,0 +1,4 @@
++{
++  "_how": "Only publishers listed in 'approved' are fetched. Add a domain (e.g. 'theverge.com') only after the publisher has given written permission, and update data/source_register.csv.",
++  "approved": ["nasa.gov"]
++}
+diff --git a/data/source_register.csv b/data/source_register.csv
+index de69bf9..0295c51 100644
+--- a/data/source_register.csv
++++ b/data/source_register.csv
+@@ -1,52 +1,52 @@
+ Publisher,Feed URL,Section,Status,What we show,Terms found,Terms link,Next step
+-TechCrunch,https://techcrunch.com/tag/ai/feed/,AI News,Restricted — headline + link only,"Headline, publisher name, link; no publisher photos","RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,None
+-WIRED,https://www.wired.com/feed/tag/artificial-intelligence/latest/rss,AI News,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-MIT Technology Review,https://www.technologyreview.com/feed/tag/artificial-intelligence/,AI News,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-VentureBeat,https://venturebeat.com/category/ai/feed/,AI News,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-The Verge,https://www.theverge.com/rss/artificial-intelligence/index.xml,AI News,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-TVBEurope,https://www.tvbeurope.com/feed,Broadcast Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-NewscastStudio,https://www.newscaststudio.com/feed/,Broadcast Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-AWS,https://aws.amazon.com/blogs/media/category/media-entertainment/feed/,Broadcast Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-ZDNET,https://www.zdnet.com/topic/enterprise/rss.xml,Enterprise Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-InfoWorld,https://www.infoworld.com/category/enterprise-it/index.rss,Enterprise Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-The Register,https://www.theregister.com/headlines.atom,Enterprise Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-SiliconANGLE,https://siliconangle.com/feed/,Enterprise Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-CRN,https://www.crn.com/rss.xml,Enterprise Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-CSO,https://www.csoonline.com/index.rss,Cybersecurity Updates,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Dark Reading,https://www.darkreading.com/rss.xml,Cybersecurity Updates,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-The Verge,https://www.theverge.com/rss/gadgets/index.xml,Mobile & Gadgets,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Engadget,https://www.engadget.com/rss.xml,Mobile & Gadgets,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Gizmodo,https://gizmodo.com/rss,Mobile & Gadgets,Restricted,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",Old Gawker feed terms: commercial sites must strip images (we never use feed images),https://gizmodo.com/gizmodo-terms-of-use-303941,Ask publisher for written OK
+-Android Authority,https://www.androidauthority.com/feed/,Mobile & Gadgets,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-GSMArena,https://www.gsmarena.com/rss-news-reviews.php3,Mobile & Gadgets,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-CNET,https://www.cnet.com/rss/all/,Consumer Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-TechRadar,https://www.techradar.com/rss,Consumer Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Tom's Guide,https://www.tomsguide.com/feeds/all,Consumer Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-The Verge,https://www.theverge.com/rss/reviews/index.xml,Consumer Tech,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Kotaku,https://kotaku.com/rss,Gaming,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Eurogamer,https://www.eurogamer.net/?format=rss,Gaming,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-PC Gamer,https://www.pcgamer.com/rss/,Gaming,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Polygon,https://www.polygon.com/rss/index.xml,Gaming,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Rock Paper Shotgun,https://www.rockpapershotgun.com/feed,Gaming,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-IGN,https://www.ign.com/articles/rss,Gaming,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Electrek,https://electrek.co/feed/,EVs & Automotive,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-InsideEVs,https://insideevs.com/feed/,EVs & Automotive,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-TechCrunch,https://techcrunch.com/category/transportation/feed/,EVs & Automotive,Restricted — headline + link only,"Headline, publisher name, link; no publisher photos","RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,None
+-Car and Driver,https://www.caranddriver.com/rss/all.xml,EVs & Automotive,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-MotorTrend,https://www.motortrend.com/feeds/,EVs & Automotive,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-TechCrunch,https://techcrunch.com/feed/,Startups & Business,Restricted — headline + link only,"Headline, publisher name, link; no publisher photos","RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,None
+-VentureBeat,https://venturebeat.com/feed/,Startups & Business,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-WIRED,https://www.wired.com/feed/category/business/latest/rss,Startups & Business,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Mashable,https://mashable.com/feed/,Startups & Business,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Business Insider,https://www.businessinsider.com/sai/rss,Startups & Business,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-feeds.feedburner.com,https://feeds.feedburner.com/crunchbase-news,Startups & Business,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Crunchbase News,https://news.crunchbase.com/feed/,Startups & Business,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
++TechCrunch,https://techcrunch.com/tag/ai/feed/,AI News,Disabled — awaiting written permission,Nothing (feed switched off),"RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++WIRED,https://www.wired.com/feed/tag/artificial-intelligence/latest/rss,AI News,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++MIT Technology Review,https://www.technologyreview.com/feed/tag/artificial-intelligence/,AI News,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++VentureBeat,https://venturebeat.com/category/ai/feed/,AI News,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++The Verge,https://www.theverge.com/rss/artificial-intelligence/index.xml,AI News,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++TVBEurope,https://www.tvbeurope.com/feed,Broadcast Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++NewscastStudio,https://www.newscaststudio.com/feed/,Broadcast Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++AWS,https://aws.amazon.com/blogs/media/category/media-entertainment/feed/,Broadcast Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++ZDNET,https://www.zdnet.com/topic/enterprise/rss.xml,Enterprise Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++InfoWorld,https://www.infoworld.com/category/enterprise-it/index.rss,Enterprise Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++The Register,https://www.theregister.com/headlines.atom,Enterprise Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++SiliconANGLE,https://siliconangle.com/feed/,Enterprise Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++CRN,https://www.crn.com/rss.xml,Enterprise Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++CSO,https://www.csoonline.com/index.rss,Cybersecurity Updates,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Dark Reading,https://www.darkreading.com/rss.xml,Cybersecurity Updates,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++The Verge,https://www.theverge.com/rss/gadgets/index.xml,Mobile & Gadgets,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Engadget,https://www.engadget.com/rss.xml,Mobile & Gadgets,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Gizmodo,https://gizmodo.com/rss,Mobile & Gadgets,Disabled — awaiting written permission,Nothing (feed switched off),Old Gawker feed terms: commercial sites must strip images (we never use feed images),https://gizmodo.com/gizmodo-terms-of-use-303941,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Android Authority,https://www.androidauthority.com/feed/,Mobile & Gadgets,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++GSMArena,https://www.gsmarena.com/rss-news-reviews.php3,Mobile & Gadgets,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++CNET,https://www.cnet.com/rss/all/,Consumer Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++TechRadar,https://www.techradar.com/rss,Consumer Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Tom's Guide,https://www.tomsguide.com/feeds/all,Consumer Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++The Verge,https://www.theverge.com/rss/reviews/index.xml,Consumer Tech,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Kotaku,https://kotaku.com/rss,Gaming,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Eurogamer,https://www.eurogamer.net/?format=rss,Gaming,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++PC Gamer,https://www.pcgamer.com/rss/,Gaming,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Polygon,https://www.polygon.com/rss/index.xml,Gaming,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Rock Paper Shotgun,https://www.rockpapershotgun.com/feed,Gaming,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++IGN,https://www.ign.com/articles/rss,Gaming,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Electrek,https://electrek.co/feed/,EVs & Automotive,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++InsideEVs,https://insideevs.com/feed/,EVs & Automotive,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++TechCrunch,https://techcrunch.com/category/transportation/feed/,EVs & Automotive,Disabled — awaiting written permission,Nothing (feed switched off),"RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Car and Driver,https://www.caranddriver.com/rss/all.xml,EVs & Automotive,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++MotorTrend,https://www.motortrend.com/feeds/,EVs & Automotive,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++TechCrunch,https://techcrunch.com/feed/,Startups & Business,Disabled — awaiting written permission,Nothing (feed switched off),"RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++VentureBeat,https://venturebeat.com/feed/,Startups & Business,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++WIRED,https://www.wired.com/feed/category/business/latest/rss,Startups & Business,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Mashable,https://mashable.com/feed/,Startups & Business,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Business Insider,https://www.businessinsider.com/sai/rss,Startups & Business,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++feeds.feedburner.com,https://feeds.feedburner.com/crunchbase-news,Startups & Business,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Crunchbase News,https://news.crunchbase.com/feed/,Startups & Business,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
+ NASA,https://www.nasa.gov/feeds/iotd-feed/,space,Approved,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",US government work; images used with NASA credit,https://www.nasa.gov/nasa-brand-center/images-and-media/,None
+-Google blog,https://blog.google/technology/ai/rss/,ai,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-WIRED,https://www.wired.com/feed/tag/ai/latest/rss,ai,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Ars Technica,https://arstechnica.com/ai/feed/,ai,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-MIT Technology Review,https://www.technologyreview.com/feed/,ai,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-TechCrunch,https://techcrunch.com/category/artificial-intelligence/feed/,ai,Restricted — headline + link only,"Headline, publisher name, link; no publisher photos","RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,None
+-BleepingComputer,https://www.bleepingcomputer.com/feed/,security,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
+-Krebs on Security,https://krebsonsecurity.com/feed/,security,Restricted — permission not yet confirmed,"Headline, publisher name, link, one-line AI summary in own words; no publisher photos",No public feed licence found,,Ask publisher for written OK
++Google blog,https://blog.google/technology/ai/rss/,ai,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++WIRED,https://www.wired.com/feed/tag/ai/latest/rss,ai,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Ars Technica,https://arstechnica.com/ai/feed/,ai,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++MIT Technology Review,https://www.technologyreview.com/feed/,ai,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++TechCrunch,https://techcrunch.com/category/artificial-intelligence/feed/,ai,Disabled — awaiting written permission,Nothing (feed switched off),"RSS terms: show feed content unmodified, with attribution and link; no added summaries",https://techcrunch.com/rss-terms-of-use,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++BleepingComputer,https://www.bleepingcomputer.com/feed/,security,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
++Krebs on Security,https://krebsonsecurity.com/feed/,security,Disabled — awaiting written permission,Nothing (feed switched off),No public feed licence found,,Permission email sent? Add domain to data/feed_permissions.json only after a written yes
+ Fortune,https://fortune.com/feed/,Startups & Business,Removed,Nothing,"Site terms: personal, non-commercial use only",https://fortune.com/terms-and-conditions,Only re-add with written permission
+diff --git a/docs/about.html b/docs/about.html
+index b2ca804..f390f14 100644
+--- a/docs/about.html
++++ b/docs/about.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>About The Tech Brief — Independent Technology Publication</title>
+   <meta name="description" content="The Tech Brief is an independent technology publication covering AI, cybersecurity, enterprise tech, mobile and more. Learn about our editorial approach and team.">
+@@ -29,8 +30,6 @@
+   </script>
+   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ 
+@@ -93,24 +92,24 @@
+     <h1>About The Tech Brief</h1>
+     <p class="page-lead">The Tech Brief is an independent technology publication created to simplify the fast-moving world of innovation. The platform covers AI, enterprise systems, cybersecurity, broadcast technology, consumer gadgets, startups, electric vehicles, and the tools shaping the future of work and digital life. Every article is written with clarity, accuracy, and real-world context so readers understand not just what is happening in tech, but why it matters.</p>
+ 
+-    <h2 id="who-we-are">Who I Am</h2>
+-    <p>My name is <strong>Prerak Mehta</strong>, and I have spent more than 25&nbsp;years working in the IT industry, supporting large-scale systems, broadcast environments, and enterprise technology operations. My career has been built around solving complex technical problems, evaluating new tools, and helping teams adopt technology that actually works in real-world conditions.</p>
+-    <p>Alongside my professional work, I run a YouTube channel called <a href="https://www.youtube.com/@PreraksTechWorld" target="_blank" rel="noopener noreferrer">Prerak&#8217;s Tech World</a>, where I review gadgets, explore new technologies, and break down industry trends for everyday users and tech enthusiasts. The same approach &mdash; clear, practical, and experience-driven &mdash; guides the content on this website.</p>
++    <h2 id="who-we-are">Who runs this site</h2>
++    <p>The Tech Brief is run by <strong>The Streamic Publications</strong>, Dublin - Ireland, an independent operator with more than 25&nbsp;years of experience across IT, broadcast and enterprise technology. Contact: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.</p>
++    <p>We act as a <strong>news orchestrator</strong>: we gather headlines from other publishers and send you to the original publisher to read the full story. The reporting, words and pictures belong to those publishers. Our own longer articles are marked &ldquo;From our desk&rdquo;.</p>
+ 
+ 
+ 
+     <h2 id="editorial-process">Editorial Approach</h2>
+-    <p>Every article published on The Tech Brief is written by our editorial team as original analysis and commentary. We cover technology developments across AI, enterprise tech, cybersecurity, mobile, gaming, EVs, and more — applying editorial judgment to explain not just what is happening, but what it means for industry and consumers. Our coverage is independent, commercially unbiased, and updated continuously.</p>
++    <p>The Tech Brief points readers to the best technology reporting from other publishers and adds its own longer articles. Headlines and links belong to the publishers who wrote them; we always name them and send you to their page. We cover technology developments across AI, enterprise tech, cybersecurity, mobile, gaming, EVs, and more — applying editorial judgment to explain not just what is happening, but what it means for industry and consumers. Our coverage is independent, commercially unbiased, and updated continuously.</p>
+ 
+     <h2>Use of AI Tools &amp; Automated Systems</h2>
+     <div class="info-box">
+       <p><strong>How we use AI (EU AI Act, Regulation (EU) 2024/1689, Art.&nbsp;50):</strong><br>
+-      The Tech Brief uses AI tools to help monitor sources, organise research and prepare first drafts. Every longer article is chosen, fact-checked, edited and approved by Prerak Mehta before publication. The daily front page and headline lists work differently: they are put together automatically from publishers' news feeds, and their one-sentence summaries are written with AI without a person checking each one. We never publish AI output without human review.</p>
++      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by our editor before publication.</p>
+     </div>
+-    <p>We do not use AI to fabricate quotes, invent facts or claim hands-on testing that did not happen. Every article links to its original sources. If you spot an error, tell us and we will correct it promptly and note the correction on the article.</p>
++    <p>We do not use AI to fabricate quotes, invent facts or claim hands-on testing that did not happen. Every headline and article links to its original source. Publishers can ask us to remove anything at any time (see <a href="legal/copyright.html">Sources, copyright and complaints</a>). If you spot an error, tell us and we will correct it promptly and note the correction on the article.</p>
+ 
+     <h2>Independence</h2>
+-    <p>The Tech Brief is an independent publication. We are not affiliated with, sponsored by, or editorially directed by any manufacturer, software vendor, publisher, or technology provider. Coverage decisions are based solely on relevance and reader value.</p>
++    <p>The Tech Brief is an independent news orchestrator. We are not affiliated with, sponsored by, or editorially directed by any manufacturer, software vendor, publisher, or technology provider. Coverage decisions are based solely on relevance and reader value.</p>
+ 
+     <h2>Funding &amp; Commercial Transparency</h2>
+     <p>The Tech Brief is currently self-funded and does not carry advertising. If advertising, sponsorships, or affiliate partnerships are introduced in the future, they will be <strong>clearly disclosed</strong> on all relevant pages in accordance with:</p>
+@@ -173,14 +172,16 @@
+   </div>
+ </footer>
+ 
++
++
+ <script>
+   document.getElementById('footer-year').textContent = new Date().getFullYear();
+-  
+   (function() {
+     var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+     if (!t||!n) return;
+     t.addEventListener('click', function() { var o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+   })();
+ </script>
+-  </body>
++
++</body>
+ </html>
+diff --git a/docs/contact.html b/docs/contact.html
+index fc4c6ec..6625bc0 100644
+--- a/docs/contact.html
++++ b/docs/contact.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Contact The Tech Brief — Editorial Enquiries, Tips &amp; Copyright Requests</title>
+   <meta name="description" content="Contact The Tech Brief for editorial enquiries, copyright takedown requests, story tips, or general feedback. We respond within two business days.">
+@@ -31,8 +32,6 @@
+ 
+   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ 
+@@ -105,11 +104,6 @@
+         <p>Adamstown Park, Adamstown, Lucan, Dublin, Ireland</p>
+       </div>
+ 
+-      <div class="contact-info-block">
+-        <h3>&#x1F4FA; YouTube</h3>
+-        <p><a href="https://www.youtube.com/@PreraksTechWorld" target="_blank" rel="noopener noreferrer">Prerak's Tech World</a> — gadget reviews, tech breakdowns and industry trends.</p>
+-      </div>
+-
+       <div class="contact-info-block">
+         <h3>&#x2696;&#xFE0F; Copyright &amp; Takedown</h3>
+         <p>If you are a rights holder and believe content on this site infringes your copyright, please email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the infringing URL, proof of ownership, and your contact details. All valid requests are acted on within 48 hours.</p>
+@@ -157,9 +151,10 @@
+   </div>
+ </footer>
+ 
++
++
+ <script>
+   document.getElementById('footer-year').textContent = new Date().getFullYear();
+-  
+   (function() {
+     var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+     if (!t||!n) return;
+@@ -184,5 +179,6 @@
+     });
+   }
+ </script>
+-  </body>
++
++</body>
+ </html>
+diff --git a/docs/legal/affiliate.html b/docs/legal/affiliate.html
+index e90b15b..9697729 100644
+--- a/docs/legal/affiliate.html
++++ b/docs/legal/affiliate.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Affiliate Disclosure | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Affiliate Disclosure. We may earn commissions from affiliate links. Our editorial decisions are never influenced by affiliate relationships.">
+@@ -9,8 +10,6 @@
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/affiliate.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ <a class="skip-link" href="#main-content">Skip to main content</a>
+@@ -54,6 +53,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
++
+ <script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  </body>
++  
++</body>
+ </html>
+diff --git a/docs/legal/copyright.html b/docs/legal/copyright.html
+index 06add5e..3df204f 100644
+--- a/docs/legal/copyright.html
++++ b/docs/legal/copyright.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Copyright Policy | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Copyright Policy. We respect intellectual property rights and provide a clear process for rights holders to request removal of content.">
+@@ -9,8 +10,6 @@
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/copyright.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ <a class="skip-link" href="#main-content">Skip to main content</a>
+@@ -25,20 +24,21 @@
+ </header>
+ <main id="main-content">
+   <div class="legal-wrap">
+-<h1>Sources, copyright and complaints</h1><span class="legal-date">Last updated: 17 December 2026</span>
++<h1>Sources, copyright and complaints</h1><span class="legal-date">Last updated: 30 December 2026</span>
+ <h2>What we show from other publishers</h2>
+ <ul><li>The headline, the publisher's name and a link to the publisher's own page.</li><li>On some stories, one short sentence in our own words. We do not copy article text, and the sentence is not meant to replace the article.</li></ul>
+ <p>The stories belong to their publishers. We ask you to read them there.</p>
+ <h2>AI-written summaries</h2>
+-<p>The front page and the headline lists are put together automatically. The one-sentence summaries are written with AI from the description the publisher puts in its public news feed. Software checks their length, that they are not copied and that they add no new numbers. A person does not check each one before it appears, so they can be wrong. Longer articles marked “From our desk” are edited by Prerak Mehta, who is responsible for them.</p>
++<p>The front page and the headline lists are put together automatically. The one-sentence summaries are written with AI from the description the publisher puts in its public news feed. Software checks their length, that they are not copied and that they add no new numbers. A person does not check each one before it appears, so they can be wrong. Longer articles marked “From our desk” are edited by our editor, who is responsible for them.</p>
+ <h2>Pictures</h2>
+ <ul><li>The colourful covers are drawn by our own software for each story. They are illustrations, not photographs of the event.</li><li>We do not use publishers' news photos. A photograph appears only when the source allows reuse, for example NASA or a Creative Commons licence stated in the feed, and the credit is shown on the picture.</li><li>NASA and other sources do not endorse this site.</li></ul>
+ <h2>Our own apps</h2>
+-<p>Vault Studio, Media Vault, Vista Image Studio, Lazy Reader and DayMapper are made by the publisher of this site. We say so wherever we promote them.</p>
++<p>Vault Studio, MobiArchive, Vista Image Studio, Lazy Reader, My Desktop Hub and Vista Recorder are made by The Streamic Publications, which runs this site. We say so wherever we promote them.</p>
+ <h2>Publishers and rights holders</h2>
+-<p>If you would like a story, a summary or your whole feed changed or removed, email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link. You do not have to give a reason. We remove first and discuss afterwards.</p>
++<p>We now only use a publisher&rsquo;s feed after that publisher has given us written permission. Until then its stories are switched off on this site.</p>
++<p>If you would like a story, a summary or your whole feed changed or removed, email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link. You do not have to give a reason. We remove first and discuss afterwards, normally within 2 working days. Where a publisher's feed terms ask for it, we show only the headline and link without a summary, and we do not use feeds whose terms allow personal, non-commercial use only.</p>
+ <h2>Corrections and complaints</h2>
+-<p>Found something wrong or harmful? Write to <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link and what is wrong. Prerak Mehta handles complaints for this site, including grievances from readers in India. We aim to confirm that we received it within 24 hours and to decide within 15 days.</p>
++<p>Found something wrong or harmful? Write to <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link and what is wrong. The Streamic Publications handles complaints for this site, including grievances from readers in India. We aim to confirm that we received it within 24 hours and to decide within 15 days.</p>
+   </div>
+ </main>
+ <footer class="site-footer" role="contentinfo">
+@@ -49,6 +49,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
++
+ <script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  </body>
++  
++</body>
+ </html>
+diff --git a/docs/legal/disclaimer.html b/docs/legal/disclaimer.html
+index 8656240..53b45d3 100644
+--- a/docs/legal/disclaimer.html
++++ b/docs/legal/disclaimer.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Disclaimer | The Tech Brief</title>
+   <meta name="description" content="Disclaimer for The Tech Brief. Content on this site is for informational purposes only. We are not responsible for accuracy of third-party content or decisions made based on our summaries.">
+@@ -9,8 +10,6 @@
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/disclaimer.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ <a class="skip-link" href="#main-content">Skip to main content</a>
+@@ -26,7 +25,7 @@
+ <main id="main-content">
+   <div class="legal-wrap">
+     <h1>Disclaimer</h1>
+-    <span class="legal-date">Last updated: February 2025</span>
++    <span class="legal-date">Last updated: 30 December 2026</span>
+ 
+     <h2>Informational Purpose Only</h2>
+     <p>All content published on The Tech Brief — including article summaries, editorial commentary, and category descriptions — is provided for general informational purposes only. Nothing on this Site constitutes professional advice, including but not limited to investment, financial, legal, or technical advice.</p>
+@@ -38,13 +37,13 @@
+     <p>Inclusion of a story in our feed does not constitute endorsement of the views, products, or services described in the original article. Links to external sites are provided for convenience and do not imply any affiliation, sponsorship, or approval by The Tech Brief.</p>
+ 
+     <h2>AI-Generated Summaries</h2>
+-    <p>Summaries on this Site are editorially reviewed and may occasionally omit nuance or context present in the full article. We encourage readers to follow the "Read original" link on every card to access complete reporting.</p>
++    <p>The one-line summaries on the front page and in the headline lists are written automatically with AI from the publisher's public feed and are not checked by a person before they appear. They can be incomplete or wrong, and they describe what the publisher reported, not facts verified by us. Any claim, allegation or figure belongs to the original publisher. We encourage readers to follow the "Read original" link on every card to access complete reporting.</p>
+ 
+     <h2>External Links</h2>
+     <p>We are not responsible for the content, accuracy, privacy practices, or availability of external websites linked to from this Site. External links are checked periodically but we cannot guarantee they remain active or accurate over time.</p>
+ 
+     <h2>Limitation of Liability</h2>
+-    <p>The Tech Brief and its operators accept no liability for any loss or damage — direct, indirect, or consequential — arising from reliance on information published on this Site. Use of this Site is at your own risk.</p>
++    <p>The Tech Brief and its operator, The Streamic Publications, accept no liability for any loss or damage — direct, indirect, or consequential — arising from reliance on information published on this Site. Use of this Site is at your own risk. Where the law does not allow liability to be excluded completely, our total liability is limited to &euro;1. Nothing here limits liability that cannot be limited by law, such as for death or personal injury caused by negligence, or for fraud.</p>
+ 
+     <h2>Contact</h2>
+     <p>If you believe a summary contains a factual error or misrepresents the original source, please notify us at <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> or via our <a href="../contact.html">Contact page</a>. We will review and correct valid concerns promptly.</p>
+@@ -58,6 +57,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
++
+ <script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  </body>
++  
++</body>
+ </html>
+diff --git a/docs/legal/privacy.html b/docs/legal/privacy.html
+index 4a104fb..9399ffd 100644
+--- a/docs/legal/privacy.html
++++ b/docs/legal/privacy.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Privacy Policy | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Privacy Policy. Learn how we collect, use and protect your data. GDPR-compliant disclosure covering cookies, analytics, affiliate links and your rights.">
+@@ -9,8 +10,6 @@
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/privacy.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ 
+@@ -40,7 +39,7 @@
+ <h1>Privacy policy</h1><span class="legal-date">Last updated: 17 December 2026 | Version 3.0</span>
+ <p>The short version: you can read The Tech Brief without giving us anything. We count visits only if you press “Accept”. There are no adverts from ad networks, no accounts and no selling of data.</p>
+ <h2>1. Who is responsible</h2>
+-<p>The Tech Brief (www.thetechbrief.net) is published by Prerak Mehta, Dublin, Ireland, who is the controller under the EU and UK General Data Protection Regulation (GDPR) and the data fiduciary under India's Digital Personal Data Protection Act, 2023. Contact for any privacy question or complaint: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.</p>
++<p>The Tech Brief (www.thetechbrief.net) is operated by The Streamic Publications, Dublin - Ireland, which is the controller under the EU and UK General Data Protection Regulation (GDPR) and the data fiduciary under India's Digital Personal Data Protection Act, 2023. Contact for any privacy question or complaint: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.</p>
+ <h2>2. What we use, why, and for how long</h2>
+ <table style="width:100%;border-collapse:collapse" border="1" cellpadding="8"><tr><th>What</th><th>Why</th><th>Legal basis (GDPR)</th><th>How long</th></tr>
+ <tr><td><b>Server data.</b> Your IP address and browser details reach GitHub, which hosts this site, as with any website.</td><td>To deliver the page and keep it secure</td><td>Legitimate interest, Art. 6(1)(f): running a working, safe website</td><td>Set by GitHub. We do not receive these logs.</td></tr>
+@@ -94,10 +93,12 @@
+   </div>
+ </footer>
+ 
++
++
+ <script>
+   document.getElementById('footer-year').textContent = new Date().getFullYear();
+-  
+   (function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();
+ </script>
+-  </body>
++  
++</body>
+ </html>
+diff --git a/docs/legal/security.html b/docs/legal/security.html
+index 3ce8bf4..e75eeaa 100644
+--- a/docs/legal/security.html
++++ b/docs/legal/security.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Security Policy | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Security Policy. Learn about our security practices and how to report vulnerabilities responsibly.">
+@@ -9,8 +10,6 @@
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/security.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ <a class="skip-link" href="#main-content">Skip to main content</a>
+@@ -61,6 +60,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
++
+ <script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  </body>
++  
++</body>
+ </html>
+diff --git a/docs/legal/terms.html b/docs/legal/terms.html
+index 5be644f..e4e5059 100644
+--- a/docs/legal/terms.html
++++ b/docs/legal/terms.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Terms of Use | The Tech Brief</title>
+   <meta name="description" content="Terms of Use for The Tech Brief. Covers permitted use, intellectual property, AI-generated content disclosure, GDPR, EU consumer rights, governing law (Republic of Ireland / EU), and limitations of liability.">
+@@ -9,8 +10,6 @@
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/terms.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ <a class="skip-link" href="#main-content">Skip to main content</a>
+@@ -37,9 +36,9 @@
+ <main id="main-content">
+   <div class="legal-wrap">
+     <h1>Terms of Use</h1>
+-    <span class="legal-date">Last updated: March 2026 &nbsp;&middot;&nbsp; Governing law: Republic of Ireland / European Union</span>
++    <span class="legal-date">Last updated: 30 December 2026 &nbsp;&middot;&nbsp; Governing law: Republic of Ireland / European Union</span>
+ 
+-    <p>These Terms govern your access to and use of The Tech Brief website (the &ldquo;Site&rdquo;), operated by Prerak Mehta, Dublin, Ireland. By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, please discontinue use immediately.</p>
++    <p>These Terms govern your access to and use of The Tech Brief website (the &ldquo;Site&rdquo;), operated by The Streamic Publications, Dublin - Ireland. By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, please discontinue use immediately.</p>
+ 
+     <nav aria-label="Terms contents" style="background:var(--surface-2);border-radius:var(--radius);padding:20px 24px;margin:24px 0;">
+       <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--ink-3);margin-bottom:10px;">Contents</p>
+@@ -74,9 +73,9 @@
+     <h2 id="s4">4. AI-Generated &amp; Automated Content</h2>
+     <div class="info-box">
+       <p><strong>How we use AI (EU AI Act, Regulation (EU) 2024/1689, Art.&nbsp;50):</strong><br>
+-      The Site uses AI tools to help monitor sources, organise research and prepare first drafts. Every article is reviewed, edited and approved by a human editor before publication.</p>
++      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by our editor before publication.</p>
+     </div>
+-    <p>Articles are written for general information. While we check facts against original sources, we cannot guarantee completeness or timeliness. Consult the linked original sources before relying on any information for professional, commercial or personal decisions.</p>
++    <p>All content is general information only, not professional, legal, financial, investment or security advice. Headlines and summaries report what other publishers said; we do not adopt or verify their claims. We cannot guarantee accuracy, completeness or timeliness. Consult the linked original sources before relying on any information for professional, commercial or personal decisions.</p>
+ 
+     <h2 id="s5">5. Prohibited Activities</h2>
+     <p>You may not engage in any of the following when accessing or using the Site:</p>
+@@ -104,7 +103,11 @@
+     <p>The Site and its content are provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis without warranties of any kind, express or implied, including but not limited to accuracy, completeness, fitness for a particular purpose, or non-infringement. We do not warrant that the Site will be uninterrupted, error-free, or free of harmful code.</p>
+ 
+     <h2 id="s10">10. Limitation of Liability</h2>
+-    <p>To the fullest extent permitted by applicable law, The Tech Brief and its operators shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of, or inability to use, the Site or any content on it, including losses resulting from reliance on information published on the Site.</p>
++    <p>The Site is free. To the fullest extent permitted by applicable law, The Tech Brief and its operator, The Streamic Publications, shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of, or inability to use, the Site or any content on it, including losses resulting from reliance on information published on the Site or on any linked site. Where liability cannot be excluded completely, our total liability to you for all claims together is limited to &euro;1. Nothing in these Terms limits liability that cannot be limited by law, such as for death or personal injury caused by negligence, or for fraud.</p>
++    <h3>Third-party content and removals</h3>
++    <p>Headlines, publisher names and links on the Site come from publishers' public news feeds and belong to those publishers. We show only the headline, the publisher's name, a link to the original and, for some stories, one short sentence in our own words. We do not reproduce article text or publishers' photographs. If you hold rights in anything shown here and want it changed or removed, email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link. We remove first and discuss afterwards, normally within 2 working days of receiving the request.</p>
++    <h3>Your responsibility</h3>
++    <p>If you use the Site in breach of these Terms or the law (for example by scraping it or reusing its content commercially), you are responsible for the consequences of that use and you agree to cover the reasonable costs we incur because of it.</p>
+     <div class="info-box">
+       <p><strong>Note for EU/EEA consumers:</strong> Nothing in this section limits or excludes any rights you have under applicable EU or Irish consumer protection law, including the EU Consumer Rights Directive (2011/83/EU). Where any clause in these Terms conflicts with your mandatory statutory rights, your statutory rights prevail.</p>
+     </div>
+@@ -141,6 +144,8 @@
+   </div>
+   <div class="footer-bottom"><span>&copy; <span id="footer-year"></span> The Tech Brief &mdash; thetechbrief.net. All rights reserved.</span><span>Independent technology journalism. Trademarks belong to their respective owners.</span></div>
+ </footer>
++
+ <script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  </body>
++  
++</body>
+ </html>
+diff --git a/docs/template_home.html b/docs/template_home.html
+index 117d527..27c3614 100644
+--- a/docs/template_home.html
++++ b/docs/template_home.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="color-scheme" content="light">
+   <title>{{ meta.title }}</title>
+@@ -37,8 +38,6 @@
+   </script>
+   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="assets/styles.css">
+-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+-  <script src="/assets/consent.js" defer></script>
+ </head>
+ <body>
+ <a href="#main" class="skip-link">Skip to content</a>
+@@ -120,8 +119,11 @@
+     <div class="vad-screen" style="aspect-ratio:1280/670"><video muted loop playsinline preload="none" poster="assets/vista/remove-background.jpg" aria-label="Screen recording of Vista Image Studio: removing a photo background in one click"><source src="assets/vista/remove-background.mp4" type="video/mp4"></video><span class="vad-live">● REAL APP · SCREEN RECORDING</span></div>
+   </aside>
+ 
++  <!-- AD SLOT — Leaderboard -->
+   <div class="section" style="padding-bottom: 0; padding-top: 28px;">
+-    </div>
++    <!-- Google AdSense will inject here -->
++    <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXX" data-ad-slot="YYYYYYYY" data-ad-format="auto" data-full-width-responsive="true"></ins> -->
++  </div>
+ 
+   <!-- ===== LATEST INTELLIGENCE ===== -->
+   <div class="section">
+@@ -178,8 +180,10 @@
+     <div class="intel-grid" id="trending-grid"></div>
+   </div>
+ 
++  <!-- AD SLOT — Rectangle -->
+   <div class="section" style="padding-top: 0;">
+-    </div>
++    <!-- <ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-XXXXXXXX" data-ad-slot="ZZZZZZZZ"></ins> -->
++  </div>
+ 
+   <!-- ===== AI DEEP DIVES ===== -->
+   {% if ai_articles %}
+@@ -239,7 +243,7 @@
+   <div class="section">
+     <div class="section-head">
+       <h2>📝 Original <span class="accent">Analysis</span></h2>
+-      <span class="section-sub">Researched with AI · edited and approved by Prerak Mehta</span>
++      <span class="section-sub">Researched with AI · reviewed by our editor</span>
+     </div>
+     <div class="grid">
+       {% for article in editorial_articles[:6] %}
+@@ -305,7 +309,7 @@
+   </div>
+   <div class="section" style="padding-top: 0;">
+     <div class="info-box">
+-      <p><strong>About The Tech Brief:</strong> We are an independent technology publication. Every article is researched with the help of AI tools, then fact-checked, edited and approved by Prerak Mehta before publication. We cover AI, cybersecurity, enterprise technology, mobile, EVs, gaming, startups, broadcast tech, and consumer technology with expert-level depth. <a href="about.html">Learn about our editorial process →</a></p>
++      <p><strong>About The Tech Brief:</strong> We are an independent technology news orchestrator run by The Streamic Publications, Dublin - Ireland. Headlines link to the original publishers. Our own articles are drafted with AI tools and reviewed by our editor before publication. We cover AI, cybersecurity, enterprise technology, mobile, EVs, gaming, startups, broadcast tech, and consumer technology with expert-level depth. <a href="about.html">Learn about our editorial process →</a></p>
+     </div>
+   </div>
+ 
+@@ -471,6 +475,8 @@
+ </footer>
+ 
+ <!-- ===== COOKIE BANNER ===== -->
++
++
+ <script>
+ document.getElementById('footer-year').textContent = new Date().getFullYear();
+ 
+@@ -484,8 +490,6 @@ document.getElementById('footer-year').textContent = new Date().getFullYear();
+     t.setAttribute('aria-expanded', o);
+   });
+ })();
+-
+-
+ </script>
+ <script src="assets/trending-loader.js" defer></script>
+ <script src="assets/vista-promo.js" defer></script>
+diff --git a/scripts/build.py b/scripts/build.py
+index aff6ec0..bf0f537 100644
+--- a/scripts/build.py
++++ b/scripts/build.py
+@@ -426,7 +426,9 @@ def build_trending():
+     print('  Building trending articles…')
+     today = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+     stories = []
++    from feed_policy import allowed
+     for feed_cfg in _TRENDING_FEEDS:
++        if not allowed(feed_cfg['url']): continue
+         try:
+             feed = feedparser.parse(feed_cfg['url'])
+             for entry in feed.entries[:2]:
+@@ -871,7 +873,8 @@ def build_internal_article_page(title, editorial_summary, category, cat_slug, ca
+ 
+ def build_category(category: str, urls: list, editorial_articles: list, cache: dict, rewrites_done: list) -> list:
+     raw_items = []
+-    for url in (urls if RSS_PAGES else []):
++    from feed_policy import allowed
++    for url in ([u for u in urls if allowed(u)] if RSS_PAGES else []):
+         try:
+             feed = feedparser.parse(url)
+             for e in feed.entries[:10]:
+diff --git a/scripts/feed_policy.py b/scripts/feed_policy.py
+new file mode 100644
+index 0000000..6c72ba4
+--- /dev/null
++++ b/scripts/feed_policy.py
+@@ -0,0 +1,22 @@
++"""Only feeds whose publisher is listed in data/feed_permissions.json are used."""
++import json, os
++from urllib.parse import urlparse
++
++_F = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'feed_permissions.json')
++
++
++def _site(u):
++    h = (urlparse(u).hostname or '').lower()
++    return h[4:] if h.startswith('www.') else h
++
++
++def approved_sites():
++    try:
++        return {s.lower() for s in json.load(open(_F, encoding='utf-8')).get('approved', [])}
++    except Exception:
++        return set()
++
++
++def allowed(url):
++    s, ok = _site(url), approved_sites()
++    return any(s == a or s.endswith('.' + a) for a in ok)
+diff --git a/scripts/front_page.py b/scripts/front_page.py
+index 3ac43b7..cd122a0 100644
+--- a/scripts/front_page.py
++++ b/scripts/front_page.py
+@@ -101,7 +101,8 @@ def collect(feeds):
+     jobs = [(SECTIONS[c], u) for c, us in feeds.items() if c in SECTIONS for u in us] + [(s, u) for s, us in EXTRA.items() for u in us]
+     bsites, burls = _takedowns()
+     bsites |= BLOCKED
+-    jobs = [(sec, u) for sec, u in jobs if _site(u) not in bsites]
++    from feed_policy import allowed
++    jobs = [(sec, u) for sec, u in jobs if _site(u) not in bsites and allowed(u)]
+     for sec, url in jobs:
+         try:
+             r = requests.get(url, headers=UA, timeout=20)
+diff --git a/scripts/generate_articles.py b/scripts/generate_articles.py
+index aec1387..6df7f5f 100644
+--- a/scripts/generate_articles.py
++++ b/scripts/generate_articles.py
+@@ -257,8 +257,9 @@ def pick_image(cat_slug: str, seed: str) -> str:
+ 
+ def fetch_rss_topics(feeds: list, fallbacks: list) -> str:
+     """Return a comma-separated headline list for Groq topic context."""
++    from feed_policy import allowed
+     headlines = []
+-    for url in feeds:
++    for url in [u for u in feeds if allowed(u)]:
+         try:
+             feed = feedparser.parse(url)
+             for e in feed.entries[:4]:
+diff --git a/scripts/generate_trending.py b/scripts/generate_trending.py
+index fe4c82a..54e1e6a 100644
+--- a/scripts/generate_trending.py
++++ b/scripts/generate_trending.py
+@@ -91,7 +91,9 @@ def save_cache(cache: dict):
+ def fetch_top_stories(n: int = 12) -> list:
+     """Fetch top headlines from all feeds, pick best n by recency."""
+     stories = []
++    from feed_policy import allowed
+     for feed_cfg in TRENDING_FEEDS:
++        if not allowed(feed_cfg["url"]): continue
+         try:
+             feed = feedparser.parse(feed_cfg["url"])
+             for entry in feed.entries[:3]:
+diff --git a/scripts/pipeline.py b/scripts/pipeline.py
+index f2bd930..c3d0215 100644
+--- a/scripts/pipeline.py
++++ b/scripts/pipeline.py
+@@ -160,7 +160,7 @@ def render(d, it, words):
+     cat = it['cat']; host = re.sub(r'^www\.', '', requests.utils.urlparse(it['link']).netloc)
+     ld = {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': d['title'],
+           'description': d['description'], 'datePublished': iso, 'dateModified': iso,
+-          'author': {'@type': 'Person', 'name': 'Prerak Mehta', 'url': f'{SITE}/about.html'},
++          'author': {'@type': 'Organization', 'name': 'The Streamic Publications', 'url': f'{SITE}/about.html'},
+           'publisher': {'@type': 'Organization', 'name': 'The Tech Brief', 'url': SITE + '/'},
+           'mainEntityOfPage': url, 'isBasedOn': it['link']}
+     faq = d.get('faq') or []
+@@ -192,13 +192,13 @@ def render(d, it, words):
+     <div style="margin-bottom:12px;"><a href="../{cat}.html" style="font-size:13px;color:var(--accent);font-weight:700;">← {e(CAT_NAME.get(cat, cat))}</a></div>
+     <h1 style="font-family:var(--font-serif);font-size:clamp(28px,4vw,42px);line-height:1.18;margin-bottom:12px;">{e(d["title"])}</h1>
+     <div style="display:flex;gap:16px;align-items:center;margin-bottom:32px;padding-bottom:20px;border-bottom:2px solid var(--border);flex-wrap:wrap;">
+-      <span style="font-size:13px;color:var(--ink-3);">By <a href="../about.html"><strong style="color:var(--ink);">Prerak Mehta</strong></a></span>
++      <span style="font-size:13px;color:var(--ink-3);">By <a href="../about.html"><strong style="color:var(--ink);">The Tech Brief editor</strong></a></span>
+       <span style="font-size:13px;color:var(--ink-3);">Published: {nice}</span>
+       <span style="font-size:13px;color:var(--ink-3);">~{max(3, words // 220)} min read</span>
+     </div>
+     {chr(10).join("    " + b for b in body)}
+     <div style="margin-top:36px;padding-top:24px;border-top:2px solid var(--border);">
+-      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> AI tools helped gather and organise the source material and prepare a first draft. Prerak Mehta checked the facts against the sources above, edited and approved this article. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
++      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> AI tools helped gather and organise the source material and prepare a first draft. Our editor checked the facts against the sources above, edited and approved this article. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
+     </div>
+   </article>
+ '''
+diff --git a/scripts/test_front_page.py b/scripts/test_front_page.py
+index b68c43b..003aba7 100644
+--- a/scripts/test_front_page.py
++++ b/scripts/test_front_page.py
+@@ -26,6 +26,7 @@ class H(http.server.BaseHTTPRequestHandler):
+     def log_message(s, *a): pass
+ srv = http.server.ThreadingHTTPServer(('127.0.0.1', 8199), H); threading.Thread(target=srv.serve_forever, daemon=True).start()
+ f.EXTRA = {}
++import feed_policy; feed_policy.allowed = lambda u: True  # test feeds are local
+ got = f.collect({'Mobile & Gadgets': ['http://127.0.0.1:8199/feed', 'http://127.0.0.1:1/dead']})
+ t = [g['title'] for g in got]
+ assert len(got) == 5 and not any('deals' in x or 'killed' in x or 'Old story' in x for x in t), t
+diff --git a/site/about.html b/site/about.html
+index 79eb05b..f390f14 100644
+--- a/site/about.html
++++ b/site/about.html
+@@ -2,24 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>About The Tech Brief — Independent Technology Publication</title>
+   <meta name="description" content="The Tech Brief is an independent technology publication covering AI, cybersecurity, enterprise tech, mobile and more. Learn about our editorial approach and team.">
+@@ -46,9 +29,6 @@
+   }
+   </script>
+   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="assets/styles.css">
+ </head>
+ <body>
+@@ -112,9 +92,9 @@
+     <h1>About The Tech Brief</h1>
+     <p class="page-lead">The Tech Brief is an independent technology publication created to simplify the fast-moving world of innovation. The platform covers AI, enterprise systems, cybersecurity, broadcast technology, consumer gadgets, startups, electric vehicles, and the tools shaping the future of work and digital life. Every article is written with clarity, accuracy, and real-world context so readers understand not just what is happening in tech, but why it matters.</p>
+ 
+-    <h2 id="who-we-are">Who I Am</h2>
+-    <p>My name is <strong>Prerak Mehta</strong>, and I have spent more than 25&nbsp;years working in the IT industry, supporting large-scale systems, broadcast environments, and enterprise technology operations. My career has been built around solving complex technical problems, evaluating new tools, and helping teams adopt technology that actually works in real-world conditions.</p>
+-    <p>Alongside my professional work, I run a YouTube channel called <a href="https://www.youtube.com/@PreraksTechWorld" target="_blank" rel="noopener noreferrer">Prerak&#8217;s Tech World</a>, where I review gadgets, explore new technologies, and break down industry trends for everyday users and tech enthusiasts. The same approach &mdash; clear, practical, and experience-driven &mdash; guides the content on this website.</p>
++    <h2 id="who-we-are">Who runs this site</h2>
++    <p>The Tech Brief is run by <strong>The Streamic Publications</strong>, Dublin - Ireland, an independent operator with more than 25&nbsp;years of experience across IT, broadcast and enterprise technology. Contact: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.</p>
++    <p>We act as a <strong>news orchestrator</strong>: we gather headlines from other publishers and send you to the original publisher to read the full story. The reporting, words and pictures belong to those publishers. Our own longer articles are marked &ldquo;From our desk&rdquo;.</p>
+ 
+ 
+ 
+@@ -124,12 +104,12 @@
+     <h2>Use of AI Tools &amp; Automated Systems</h2>
+     <div class="info-box">
+       <p><strong>How we use AI (EU AI Act, Regulation (EU) 2024/1689, Art.&nbsp;50):</strong><br>
+-      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by Prerak Mehta before publication.</p>
++      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by our editor before publication.</p>
+     </div>
+     <p>We do not use AI to fabricate quotes, invent facts or claim hands-on testing that did not happen. Every headline and article links to its original source. Publishers can ask us to remove anything at any time (see <a href="legal/copyright.html">Sources, copyright and complaints</a>). If you spot an error, tell us and we will correct it promptly and note the correction on the article.</p>
+ 
+     <h2>Independence</h2>
+-    <p>The Tech Brief is an independent publication. We are not affiliated with, sponsored by, or editorially directed by any manufacturer, software vendor, publisher, or technology provider. Coverage decisions are based solely on relevance and reader value.</p>
++    <p>The Tech Brief is an independent news orchestrator. We are not affiliated with, sponsored by, or editorially directed by any manufacturer, software vendor, publisher, or technology provider. Coverage decisions are based solely on relevance and reader value.</p>
+ 
+     <h2>Funding &amp; Commercial Transparency</h2>
+     <p>The Tech Brief is currently self-funded and does not carry advertising. If advertising, sponsorships, or affiliate partnerships are introduced in the future, they will be <strong>clearly disclosed</strong> on all relevant pages in accordance with:</p>
+@@ -192,28 +172,16 @@
+   </div>
+ </footer>
+ 
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" aria-live="polite">
+-  <p>We use cookies to improve your experience, analyse traffic, and support affiliate partnerships. See our <a href="legal/privacy.html">Privacy Policy</a> for details.</p>
+-  <div class="cookie-actions">
+-    <button class="btn primary" id="cookieAccept">Accept All</button>
+-    <button class="btn secondary" id="cookieReject">Reject</button>
+-  </div>
+-</div>
++
+ 
+ <script>
+   document.getElementById('footer-year').textContent = new Date().getFullYear();
+-  (function() {
+-    var c = localStorage.getItem('cookieConsent');
+-    if (c) { document.getElementById('cookieBanner').remove(); return; }
+-    document.getElementById('cookieAccept').onclick = function() { localStorage.setItem('cookieConsent','yes'); document.getElementById('cookieBanner').remove(); };
+-    document.getElementById('cookieReject').onclick = function() { localStorage.setItem('cookieConsent','no'); document.getElementById('cookieBanner').remove(); };
+-  })();
+   (function() {
+     var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+     if (!t||!n) return;
+     t.addEventListener('click', function() { var o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+   })();
+ </script>
+-  <script src="assets/cookie-consent.js"></script>
++
+ </body>
+ </html>
+diff --git a/site/contact.html b/site/contact.html
+index 0bba459..6625bc0 100644
+--- a/site/contact.html
++++ b/site/contact.html
+@@ -2,24 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Contact The Tech Brief — Editorial Enquiries, Tips &amp; Copyright Requests</title>
+   <meta name="description" content="Contact The Tech Brief for editorial enquiries, copyright takedown requests, story tips, or general feedback. We respond within two business days.">
+@@ -48,9 +31,6 @@
+   </script>
+ 
+   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="assets/styles.css">
+ </head>
+ <body>
+@@ -124,11 +104,6 @@
+         <p>Adamstown Park, Adamstown, Lucan, Dublin, Ireland</p>
+       </div>
+ 
+-      <div class="contact-info-block">
+-        <h3>&#x1F4FA; YouTube</h3>
+-        <p><a href="https://www.youtube.com/@PreraksTechWorld" target="_blank" rel="noopener noreferrer">Prerak's Tech World</a> — gadget reviews, tech breakdowns and industry trends.</p>
+-      </div>
+-
+       <div class="contact-info-block">
+         <h3>&#x2696;&#xFE0F; Copyright &amp; Takedown</h3>
+         <p>If you are a rights holder and believe content on this site infringes your copyright, please email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the infringing URL, proof of ownership, and your contact details. All valid requests are acted on within 48 hours.</p>
+@@ -176,22 +151,10 @@
+   </div>
+ </footer>
+ 
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" aria-live="polite">
+-  <p>We use cookies to improve your experience, analyse traffic, and support affiliate partnerships. See our <a href="legal/privacy.html">Privacy Policy</a> for details.</p>
+-  <div class="cookie-actions">
+-    <button class="btn primary" id="cookieAccept">Accept All</button>
+-    <button class="btn secondary" id="cookieReject">Reject</button>
+-  </div>
+-</div>
++
+ 
+ <script>
+   document.getElementById('footer-year').textContent = new Date().getFullYear();
+-  (function() {
+-    var c = localStorage.getItem('cookieConsent');
+-    if (c) { document.getElementById('cookieBanner').remove(); return; }
+-    document.getElementById('cookieAccept').onclick = function() { localStorage.setItem('cookieConsent','yes'); document.getElementById('cookieBanner').remove(); };
+-    document.getElementById('cookieReject').onclick = function() { localStorage.setItem('cookieConsent','no'); document.getElementById('cookieBanner').remove(); };
+-  })();
+   (function() {
+     var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+     if (!t||!n) return;
+@@ -216,6 +179,6 @@
+     });
+   }
+ </script>
+-  <script src="assets/cookie-consent.js"></script>
++
+ </body>
+ </html>
+diff --git a/site/legal/affiliate.html b/site/legal/affiliate.html
+index fc42197..9697729 100644
+--- a/site/legal/affiliate.html
++++ b/site/legal/affiliate.html
+@@ -2,33 +2,13 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Affiliate Disclosure | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Affiliate Disclosure. We may earn commissions from affiliate links. Our editorial decisions are never influenced by affiliate relationships.">
+   <meta name="robots" content="index, follow">
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/affiliate.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../assets/styles.css">
+ </head>
+ <body>
+@@ -73,8 +53,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
+-<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  <script src="../assets/cookie-consent.js"></script>
++
++<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
++  
+ </body>
+ </html>
+diff --git a/site/legal/copyright.html b/site/legal/copyright.html
+index 4d30a16..3df204f 100644
+--- a/site/legal/copyright.html
++++ b/site/legal/copyright.html
+@@ -2,33 +2,13 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Copyright Policy | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Copyright Policy. We respect intellectual property rights and provide a clear process for rights holders to request removal of content.">
+   <meta name="robots" content="index, follow">
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/copyright.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../assets/styles.css">
+ </head>
+ <body>
+@@ -49,15 +29,16 @@
+ <ul><li>The headline, the publisher's name and a link to the publisher's own page.</li><li>On some stories, one short sentence in our own words. We do not copy article text, and the sentence is not meant to replace the article.</li></ul>
+ <p>The stories belong to their publishers. We ask you to read them there.</p>
+ <h2>AI-written summaries</h2>
+-<p>The front page and the headline lists are put together automatically. The one-sentence summaries are written with AI from the description the publisher puts in its public news feed. Software checks their length, that they are not copied and that they add no new numbers. A person does not check each one before it appears, so they can be wrong. Longer articles marked “From our desk” are edited by Prerak Mehta, who is responsible for them.</p>
++<p>The front page and the headline lists are put together automatically. The one-sentence summaries are written with AI from the description the publisher puts in its public news feed. Software checks their length, that they are not copied and that they add no new numbers. A person does not check each one before it appears, so they can be wrong. Longer articles marked “From our desk” are edited by our editor, who is responsible for them.</p>
+ <h2>Pictures</h2>
+ <ul><li>The colourful covers are drawn by our own software for each story. They are illustrations, not photographs of the event.</li><li>We do not use publishers' news photos. A photograph appears only when the source allows reuse, for example NASA or a Creative Commons licence stated in the feed, and the credit is shown on the picture.</li><li>NASA and other sources do not endorse this site.</li></ul>
+ <h2>Our own apps</h2>
+-<p>Vault Studio, MobiArchive, Vista Image Studio, Lazy Reader, My Desktop Hub and Vista Recorder are made by the publisher of this site. We say so wherever we promote them.</p>
++<p>Vault Studio, MobiArchive, Vista Image Studio, Lazy Reader, My Desktop Hub and Vista Recorder are made by The Streamic Publications, which runs this site. We say so wherever we promote them.</p>
+ <h2>Publishers and rights holders</h2>
++<p>We now only use a publisher&rsquo;s feed after that publisher has given us written permission. Until then its stories are switched off on this site.</p>
+ <p>If you would like a story, a summary or your whole feed changed or removed, email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link. You do not have to give a reason. We remove first and discuss afterwards, normally within 2 working days. Where a publisher's feed terms ask for it, we show only the headline and link without a summary, and we do not use feeds whose terms allow personal, non-commercial use only.</p>
+ <h2>Corrections and complaints</h2>
+-<p>Found something wrong or harmful? Write to <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link and what is wrong. Prerak Mehta handles complaints for this site, including grievances from readers in India. We aim to confirm that we received it within 24 hours and to decide within 15 days.</p>
++<p>Found something wrong or harmful? Write to <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link and what is wrong. The Streamic Publications handles complaints for this site, including grievances from readers in India. We aim to confirm that we received it within 24 hours and to decide within 15 days.</p>
+   </div>
+ </main>
+ <footer class="site-footer" role="contentinfo">
+@@ -68,8 +49,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
+-<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  <script src="../assets/cookie-consent.js"></script>
++
++<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
++  
+ </body>
+ </html>
+diff --git a/site/legal/disclaimer.html b/site/legal/disclaimer.html
+index 8bffe87..53b45d3 100644
+--- a/site/legal/disclaimer.html
++++ b/site/legal/disclaimer.html
+@@ -2,33 +2,13 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Disclaimer | The Tech Brief</title>
+   <meta name="description" content="Disclaimer for The Tech Brief. Content on this site is for informational purposes only. We are not responsible for accuracy of third-party content or decisions made based on our summaries.">
+   <meta name="robots" content="index, follow">
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/disclaimer.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../assets/styles.css">
+ </head>
+ <body>
+@@ -63,7 +43,7 @@
+     <p>We are not responsible for the content, accuracy, privacy practices, or availability of external websites linked to from this Site. External links are checked periodically but we cannot guarantee they remain active or accurate over time.</p>
+ 
+     <h2>Limitation of Liability</h2>
+-    <p>The Tech Brief and its operator, Prerak Mehta, accept no liability for any loss or damage — direct, indirect, or consequential — arising from reliance on information published on this Site. Use of this Site is at your own risk. Where the law does not allow liability to be excluded completely, our total liability is limited to &euro;1. Nothing here limits liability that cannot be limited by law, such as for death or personal injury caused by negligence, or for fraud.</p>
++    <p>The Tech Brief and its operator, The Streamic Publications, accept no liability for any loss or damage — direct, indirect, or consequential — arising from reliance on information published on this Site. Use of this Site is at your own risk. Where the law does not allow liability to be excluded completely, our total liability is limited to &euro;1. Nothing here limits liability that cannot be limited by law, such as for death or personal injury caused by negligence, or for fraud.</p>
+ 
+     <h2>Contact</h2>
+     <p>If you believe a summary contains a factual error or misrepresents the original source, please notify us at <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> or via our <a href="../contact.html">Contact page</a>. We will review and correct valid concerns promptly.</p>
+@@ -77,8 +57,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
+-<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  <script src="../assets/cookie-consent.js"></script>
++
++<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
++  
+ </body>
+ </html>
+diff --git a/site/legal/privacy.html b/site/legal/privacy.html
+index af63f08..9399ffd 100644
+--- a/site/legal/privacy.html
++++ b/site/legal/privacy.html
+@@ -2,33 +2,13 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Privacy Policy | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Privacy Policy. Learn how we collect, use and protect your data. GDPR-compliant disclosure covering cookies, analytics, affiliate links and your rights.">
+   <meta name="robots" content="index, follow">
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/privacy.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../assets/styles.css">
+ </head>
+ <body>
+@@ -59,7 +39,7 @@
+ <h1>Privacy policy</h1><span class="legal-date">Last updated: 17 December 2026 | Version 3.0</span>
+ <p>The short version: you can read The Tech Brief without giving us anything. We count visits only if you press “Accept”. There are no adverts from ad networks, no accounts and no selling of data.</p>
+ <h2>1. Who is responsible</h2>
+-<p>The Tech Brief (www.thetechbrief.net) is published by Prerak Mehta, Dublin, Ireland, who is the controller under the EU and UK General Data Protection Regulation (GDPR) and the data fiduciary under India's Digital Personal Data Protection Act, 2023. Contact for any privacy question or complaint: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.</p>
++<p>The Tech Brief (www.thetechbrief.net) is operated by The Streamic Publications, Dublin - Ireland, which is the controller under the EU and UK General Data Protection Regulation (GDPR) and the data fiduciary under India's Digital Personal Data Protection Act, 2023. Contact for any privacy question or complaint: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.</p>
+ <h2>2. What we use, why, and for how long</h2>
+ <table style="width:100%;border-collapse:collapse" border="1" cellpadding="8"><tr><th>What</th><th>Why</th><th>Legal basis (GDPR)</th><th>How long</th></tr>
+ <tr><td><b>Server data.</b> Your IP address and browser details reach GitHub, which hosts this site, as with any website.</td><td>To deliver the page and keep it secure</td><td>Legitimate interest, Art. 6(1)(f): running a working, safe website</td><td>Set by GitHub. We do not receive these logs.</td></tr>
+@@ -113,19 +93,12 @@
+   </div>
+ </footer>
+ 
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+-  <p>We use cookies to improve your experience and, with your consent, for analytics and advertising. See our <a href="privacy.html">Privacy Policy</a>.</p>
+-  <div class="cookie-actions">
+-    <button class="btn primary" id="cookieAccept">Accept All</button>
+-    <button class="btn secondary" id="cookieReject">Reject</button>
+-  </div>
+-</div>
++
+ 
+ <script>
+   document.getElementById('footer-year').textContent = new Date().getFullYear();
+-  (function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();
+   (function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();
+ </script>
+-  <script src="../assets/cookie-consent.js"></script>
++  
+ </body>
+ </html>
+diff --git a/site/legal/security.html b/site/legal/security.html
+index 334a6ee..e75eeaa 100644
+--- a/site/legal/security.html
++++ b/site/legal/security.html
+@@ -2,33 +2,13 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Security Policy | The Tech Brief</title>
+   <meta name="description" content="The Tech Brief Security Policy. Learn about our security practices and how to report vulnerabilities responsibly.">
+   <meta name="robots" content="index, follow">
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/security.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../assets/styles.css">
+ </head>
+ <body>
+@@ -80,8 +60,8 @@
+   </div>
+   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+ </footer>
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
+-<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  <script src="../assets/cookie-consent.js"></script>
++
++<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
++  
+ </body>
+ </html>
+diff --git a/site/legal/terms.html b/site/legal/terms.html
+index efb33fd..e4e5059 100644
+--- a/site/legal/terms.html
++++ b/site/legal/terms.html
+@@ -2,33 +2,13 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied',
+-      'ad_storage': 'denied',
+-      'ad_user_data': 'denied',
+-      'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <!-- Google tag (gtag.js) -->
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>
+-    gtag('js', new Date());
+-    gtag('config', 'G-YCJEGDPW7G');
+-  </script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Terms of Use | The Tech Brief</title>
+   <meta name="description" content="Terms of Use for The Tech Brief. Covers permitted use, intellectual property, AI-generated content disclosure, GDPR, EU consumer rights, governing law (Republic of Ireland / EU), and limitations of liability.">
+   <meta name="robots" content="index, follow">
+   <link rel="canonical" href="https://www.thetechbrief.net/legal/terms.html">
+   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../assets/styles.css">
+ </head>
+ <body>
+@@ -58,7 +38,7 @@
+     <h1>Terms of Use</h1>
+     <span class="legal-date">Last updated: 30 December 2026 &nbsp;&middot;&nbsp; Governing law: Republic of Ireland / European Union</span>
+ 
+-    <p>These Terms govern your access to and use of The Tech Brief website (the &ldquo;Site&rdquo;), operated by Prerak Mehta, Dublin, Ireland. By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, please discontinue use immediately.</p>
++    <p>These Terms govern your access to and use of The Tech Brief website (the &ldquo;Site&rdquo;), operated by The Streamic Publications, Dublin - Ireland. By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, please discontinue use immediately.</p>
+ 
+     <nav aria-label="Terms contents" style="background:var(--surface-2);border-radius:var(--radius);padding:20px 24px;margin:24px 0;">
+       <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--ink-3);margin-bottom:10px;">Contents</p>
+@@ -93,7 +73,7 @@
+     <h2 id="s4">4. AI-Generated &amp; Automated Content</h2>
+     <div class="info-box">
+       <p><strong>How we use AI (EU AI Act, Regulation (EU) 2024/1689, Art.&nbsp;50):</strong><br>
+-      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by Prerak Mehta before publication.</p>
++      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by our editor before publication.</p>
+     </div>
+     <p>All content is general information only, not professional, legal, financial, investment or security advice. Headlines and summaries report what other publishers said; we do not adopt or verify their claims. We cannot guarantee accuracy, completeness or timeliness. Consult the linked original sources before relying on any information for professional, commercial or personal decisions.</p>
+ 
+@@ -123,7 +103,7 @@
+     <p>The Site and its content are provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis without warranties of any kind, express or implied, including but not limited to accuracy, completeness, fitness for a particular purpose, or non-infringement. We do not warrant that the Site will be uninterrupted, error-free, or free of harmful code.</p>
+ 
+     <h2 id="s10">10. Limitation of Liability</h2>
+-    <p>The Site is free. To the fullest extent permitted by applicable law, The Tech Brief and its operator, Prerak Mehta, shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of, or inability to use, the Site or any content on it, including losses resulting from reliance on information published on the Site or on any linked site. Where liability cannot be excluded completely, our total liability to you for all claims together is limited to &euro;1. Nothing in these Terms limits liability that cannot be limited by law, such as for death or personal injury caused by negligence, or for fraud.</p>
++    <p>The Site is free. To the fullest extent permitted by applicable law, The Tech Brief and its operator, The Streamic Publications, shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of, or inability to use, the Site or any content on it, including losses resulting from reliance on information published on the Site or on any linked site. Where liability cannot be excluded completely, our total liability to you for all claims together is limited to &euro;1. Nothing in these Terms limits liability that cannot be limited by law, such as for death or personal injury caused by negligence, or for fraud.</p>
+     <h3>Third-party content and removals</h3>
+     <p>Headlines, publisher names and links on the Site come from publishers' public news feeds and belong to those publishers. We show only the headline, the publisher's name, a link to the original and, for some stories, one short sentence in our own words. We do not reproduce article text or publishers' photographs. If you hold rights in anything shown here and want it changed or removed, email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link. We remove first and discuss afterwards, normally within 2 working days of receiving the request.</p>
+     <h3>Your responsibility</h3>
+@@ -164,8 +144,8 @@
+   </div>
+   <div class="footer-bottom"><span>&copy; <span id="footer-year"></span> The Tech Brief &mdash; thetechbrief.net. All rights reserved.</span><span>Independent technology journalism. Trademarks belong to their respective owners.</span></div>
+ </footer>
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies to improve your experience. See our <a href="privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
+-<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+-  <script src="../assets/cookie-consent.js"></script>
++
++<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
++  
+ </body>
+ </html>
+diff --git a/site/template_front.html b/site/template_front.html
+index b24ca25..14ad170 100644
+--- a/site/template_front.html
++++ b/site/template_front.html
+@@ -12,7 +12,7 @@
+ <meta property="og:title" content="The Tech Brief: today's tech and AI news, made short">
+ <meta property="og:description" content="Short briefs with links to the original publishers, and one useful thing to try with AI every day.">
+ <meta property="og:url" content="https://www.thetechbrief.net/">
+-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Person","name":"Prerak Mehta"}}</script>
++<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Organization","name":"The Streamic Publications","email":"feedback@thestreamic.in"}}</script>
+ <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="assets/front.css">
+ </head>
+@@ -79,7 +79,7 @@
+ </section>
+ 
+ {% if editorial %}<section class="wrap desk">
+-  <div class="head"><h2>From our desk</h2><p>Longer pieces and how-tos, edited by Prerak Mehta.</p></div>
++  <div class="head"><h2>From our desk</h2><p>Longer pieces and how-tos, reviewed by our editor before publishing.</p></div>
+   <ul>{% for a in editorial %}<li><a href="{{ a.url }}">{{ a.title }}</a><span>{{ a.category }}</span></li>{% endfor %}</ul>
+ </section>{% endif %}
+ 
+@@ -91,7 +91,7 @@
+ 
+ <footer><div class="wrap">
+   <p class="brand">The Tech Brief</p>
+-  <p>Published by Prerak Mehta, Dublin, Ireland. <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p>
++  <p>The Streamic Publications, Dublin - Ireland. <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p>
+   <p class="links"><a href="about.html">About</a><a href="contact.html">Contact and complaints</a><a href="legal/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="legal/copyright.html">Sources and copyright</a><a href="legal/terms.html">Terms</a><a href="legal/disclaimer.html">Disclaimer</a><a href="broadcast-tech.html">Broadcast tech</a><a href="consumer-tech.html">Consumer tech</a></p>
+   <p class="fine">© {{ year }} The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
+ </div></footer>
+diff --git a/site/template_home.html b/site/template_home.html
+index 9dc892c..27c3614 100644
+--- a/site/template_home.html
++++ b/site/template_home.html
+@@ -2,18 +2,7 @@
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+-  <!-- Google Consent Mode v2 (GDPR) -->
+-  <script>
+-    window.dataLayer = window.dataLayer || [];
+-    function gtag(){dataLayer.push(arguments);}
+-    gtag('consent', 'default', {
+-      'analytics_storage': 'denied', 'ad_storage': 'denied',
+-      'ad_user_data': 'denied', 'ad_personalization': 'denied',
+-      'wait_for_update': 500
+-    });
+-  </script>
+-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+-  <script>gtag('js', new Date()); gtag('config', 'G-YCJEGDPW7G');</script>
++  <script src="/assets/consent.js" defer></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="color-scheme" content="light">
+   <title>{{ meta.title }}</title>
+@@ -48,9 +37,6 @@
+   }
+   </script>
+   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="assets/styles.css">
+ </head>
+ <body>
+@@ -257,7 +243,7 @@
+   <div class="section">
+     <div class="section-head">
+       <h2>📝 Original <span class="accent">Analysis</span></h2>
+-      <span class="section-sub">Researched with AI · edited and approved by Prerak Mehta</span>
++      <span class="section-sub">Researched with AI · reviewed by our editor</span>
+     </div>
+     <div class="grid">
+       {% for article in editorial_articles[:6] %}
+@@ -323,7 +309,7 @@
+   </div>
+   <div class="section" style="padding-top: 0;">
+     <div class="info-box">
+-      <p><strong>About The Tech Brief:</strong> We are an independent technology publication. Every article is researched with the help of AI tools, then fact-checked, edited and approved by Prerak Mehta before publication. We cover AI, cybersecurity, enterprise technology, mobile, EVs, gaming, startups, broadcast tech, and consumer technology with expert-level depth. <a href="about.html">Learn about our editorial process →</a></p>
++      <p><strong>About The Tech Brief:</strong> We are an independent technology news orchestrator run by The Streamic Publications, Dublin - Ireland. Headlines link to the original publishers. Our own articles are drafted with AI tools and reviewed by our editor before publication. We cover AI, cybersecurity, enterprise technology, mobile, EVs, gaming, startups, broadcast tech, and consumer technology with expert-level depth. <a href="about.html">Learn about our editorial process →</a></p>
+     </div>
+   </div>
+ 
+@@ -489,13 +475,7 @@
+ </footer>
+ 
+ <!-- ===== COOKIE BANNER ===== -->
+-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+-  <p>We use cookies to improve your experience and analyse traffic. See our <a href="legal/privacy.html">Privacy Policy</a>.</p>
+-  <div class="cookie-actions">
+-    <button class="btn primary" id="cookieAccept">Accept</button>
+-    <button class="btn secondary" id="cookieReject">Decline</button>
+-  </div>
+-</div>
++
+ 
+ <script>
+ document.getElementById('footer-year').textContent = new Date().getFullYear();
+@@ -510,21 +490,6 @@ document.getElementById('footer-year').textContent = new Date().getFullYear();
+     t.setAttribute('aria-expanded', o);
+   });
+ })();
+-
+-// Cookie banner
+-(function(){
+-  var c = localStorage.getItem('cookieConsent');
+-  if(c){ document.getElementById('cookieBanner').remove(); return; }
+-  document.getElementById('cookieAccept').onclick = function(){
+-    localStorage.setItem('cookieConsent','yes');
+-    document.getElementById('cookieBanner').remove();
+-    gtag('consent','update',{'analytics_storage':'granted','ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});
+-  };
+-  document.getElementById('cookieReject').onclick = function(){
+-    localStorage.setItem('cookieConsent','no');
+-    document.getElementById('cookieBanner').remove();
+-  };
+-})();
+ </script>
+ <script src="assets/trending-loader.js" defer></script>
+ <script src="assets/vista-promo.js" defer></script>

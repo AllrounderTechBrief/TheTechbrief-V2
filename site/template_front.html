@@ -12,7 +12,7 @@
 <meta property="og:title" content="The Tech Brief: today's tech and AI news, made short">
 <meta property="og:description" content="Short briefs with links to the original publishers, and one useful thing to try with AI every day.">
 <meta property="og:url" content="https://www.thetechbrief.net/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Person","name":"Prerak Mehta"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Organization","name":"The Streamic Publications","email":"feedback@thestreamic.in"}}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/front.css">
 </head>
@@ -79,7 +79,7 @@
 </section>
 
 {% if editorial %}<section class="wrap desk">
-  <div class="head"><h2>From our desk</h2><p>Longer pieces and how-tos, edited by Prerak Mehta.</p></div>
+  <div class="head"><h2>From our desk</h2><p>Longer pieces and how-tos, reviewed by our editor before publishing.</p></div>
   <ul>{% for a in editorial %}<li><a href="{{ a.url }}">{{ a.title }}</a><span>{{ a.category }}</span></li>{% endfor %}</ul>
 </section>{% endif %}
 
@@ -91,7 +91,7 @@
 
 <footer><div class="wrap">
   <p class="brand">The Tech Brief</p>
-  <p>Published by Prerak Mehta, Dublin, Ireland. <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p>
+  <p>The Streamic Publications, Dublin - Ireland. <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p>
   <p class="links"><a href="about.html">About</a><a href="contact.html">Contact and complaints</a><a href="legal/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="legal/copyright.html">Sources and copyright</a><a href="legal/terms.html">Terms</a><a href="legal/disclaimer.html">Disclaimer</a><a href="broadcast-tech.html">Broadcast tech</a><a href="consumer-tech.html">Consumer tech</a></p>
   <p class="fine">© {{ year }} The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
 </div></footer>

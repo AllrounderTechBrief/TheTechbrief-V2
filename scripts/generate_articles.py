@@ -257,8 +257,9 @@ def pick_image(cat_slug: str, seed: str) -> str:
 
 def fetch_rss_topics(feeds: list, fallbacks: list) -> str:
     """Return a comma-separated headline list for Groq topic context."""
+    from feed_policy import allowed
     headlines = []
-    for url in feeds:
+    for url in [u for u in feeds if allowed(u)]:
         try:
             feed = feedparser.parse(url)
             for e in feed.entries[:4]:

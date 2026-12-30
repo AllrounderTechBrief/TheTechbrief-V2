@@ -26,6 +26,7 @@ class H(http.server.BaseHTTPRequestHandler):
     def log_message(s, *a): pass
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 8199), H); threading.Thread(target=srv.serve_forever, daemon=True).start()
 f.EXTRA = {}
+import feed_policy; feed_policy.allowed = lambda u: True  # test feeds are local
 got = f.collect({'Mobile & Gadgets': ['http://127.0.0.1:8199/feed', 'http://127.0.0.1:1/dead']})
 t = [g['title'] for g in got]
 assert len(got) == 5 and not any('deals' in x or 'killed' in x or 'Old story' in x for x in t), t

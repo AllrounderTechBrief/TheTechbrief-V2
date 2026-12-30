@@ -426,7 +426,9 @@ def build_trending():
     print('  Building trending articles…')
     today = datetime.now(timezone.utc).strftime('%Y-%m-%d')
     stories = []
+    from feed_policy import allowed
     for feed_cfg in _TRENDING_FEEDS:
+        if not allowed(feed_cfg['url']): continue
         try:
             feed = feedparser.parse(feed_cfg['url'])
             for entry in feed.entries[:2]:
@@ -871,7 +873,8 @@ def build_internal_article_page(title, editorial_summary, category, cat_slug, ca
 
 def build_category(category: str, urls: list, editorial_articles: list, cache: dict, rewrites_done: list) -> list:
     raw_items = []
-    for url in (urls if RSS_PAGES else []):
+    from feed_policy import allowed
+    for url in ([u for u in urls if allowed(u)] if RSS_PAGES else []):
         try:
             feed = feedparser.parse(url)
             for e in feed.entries[:10]:

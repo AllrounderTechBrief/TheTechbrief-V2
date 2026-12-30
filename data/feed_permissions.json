@@ -1,0 +1,4 @@
+{
+  "_how": "Only publishers listed in 'approved' are fetched. Add a domain (e.g. 'theverge.com') only after the publisher has given written permission, and update data/source_register.csv.",
+  "approved": ["nasa.gov"]
+}

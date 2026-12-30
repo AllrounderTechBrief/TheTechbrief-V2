@@ -160,7 +160,7 @@ def render(d, it, words):
     cat = it['cat']; host = re.sub(r'^www\.', '', requests.utils.urlparse(it['link']).netloc)
     ld = {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': d['title'],
           'description': d['description'], 'datePublished': iso, 'dateModified': iso,
-          'author': {'@type': 'Person', 'name': 'Prerak Mehta', 'url': f'{SITE}/about.html'},
+          'author': {'@type': 'Organization', 'name': 'The Streamic Publications', 'url': f'{SITE}/about.html'},
           'publisher': {'@type': 'Organization', 'name': 'The Tech Brief', 'url': SITE + '/'},
           'mainEntityOfPage': url, 'isBasedOn': it['link']}
     faq = d.get('faq') or []
@@ -192,13 +192,13 @@ def render(d, it, words):
     <div style="margin-bottom:12px;"><a href="../{cat}.html" style="font-size:13px;color:var(--accent);font-weight:700;">← {e(CAT_NAME.get(cat, cat))}</a></div>
     <h1 style="font-family:var(--font-serif);font-size:clamp(28px,4vw,42px);line-height:1.18;margin-bottom:12px;">{e(d["title"])}</h1>
     <div style="display:flex;gap:16px;align-items:center;margin-bottom:32px;padding-bottom:20px;border-bottom:2px solid var(--border);flex-wrap:wrap;">
-      <span style="font-size:13px;color:var(--ink-3);">By <a href="../about.html"><strong style="color:var(--ink);">Prerak Mehta</strong></a></span>
+      <span style="font-size:13px;color:var(--ink-3);">By <a href="../about.html"><strong style="color:var(--ink);">The Tech Brief editor</strong></a></span>
       <span style="font-size:13px;color:var(--ink-3);">Published: {nice}</span>
       <span style="font-size:13px;color:var(--ink-3);">~{max(3, words // 220)} min read</span>
     </div>
     {chr(10).join("    " + b for b in body)}
     <div style="margin-top:36px;padding-top:24px;border-top:2px solid var(--border);">
-      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> AI tools helped gather and organise the source material and prepare a first draft. Prerak Mehta checked the facts against the sources above, edited and approved this article. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
+      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> AI tools helped gather and organise the source material and prepare a first draft. Our editor checked the facts against the sources above, edited and approved this article. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
     </div>
   </article>
 '''

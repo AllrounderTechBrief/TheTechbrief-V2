@@ -101,7 +101,8 @@ def collect(feeds):
     jobs = [(SECTIONS[c], u) for c, us in feeds.items() if c in SECTIONS for u in us] + [(s, u) for s, us in EXTRA.items() for u in us]
     bsites, burls = _takedowns()
     bsites |= BLOCKED
-    jobs = [(sec, u) for sec, u in jobs if _site(u) not in bsites]
+    from feed_policy import allowed
+    jobs = [(sec, u) for sec, u in jobs if _site(u) not in bsites and allowed(u)]
     for sec, url in jobs:
         try:
             r = requests.get(url, headers=UA, timeout=20)

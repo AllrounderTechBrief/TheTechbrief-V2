@@ -2,33 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied',
-      'wait_for_update': 500
-    });
-  </script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-YCJEGDPW7G');
-  </script>
+  <script src="/assets/consent.js" defer></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Copyright Policy | The Tech Brief</title>
   <meta name="description" content="The Tech Brief Copyright Policy. We respect intellectual property rights and provide a clear process for rights holders to request removal of content.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.thetechbrief.net/legal/copyright.html">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
@@ -49,15 +29,16 @@
 <ul><li>The headline, the publisher's name and a link to the publisher's own page.</li><li>On some stories, one short sentence in our own words. We do not copy article text, and the sentence is not meant to replace the article.</li></ul>
 <p>The stories belong to their publishers. We ask you to read them there.</p>
 <h2>AI-written summaries</h2>
-<p>The front page and the headline lists are put together automatically. The one-sentence summaries are written with AI from the description the publisher puts in its public news feed. Software checks their length, that they are not copied and that they add no new numbers. A person does not check each one before it appears, so they can be wrong. Longer articles marked “From our desk” are edited by Prerak Mehta, who is responsible for them.</p>
+<p>The front page and the headline lists are put together automatically. The one-sentence summaries are written with AI from the description the publisher puts in its public news feed. Software checks their length, that they are not copied and that they add no new numbers. A person does not check each one before it appears, so they can be wrong. Longer articles marked “From our desk” are edited by our editor, who is responsible for them.</p>
 <h2>Pictures</h2>
 <ul><li>The colourful covers are drawn by our own software for each story. They are illustrations, not photographs of the event.</li><li>We do not use publishers' news photos. A photograph appears only when the source allows reuse, for example NASA or a Creative Commons licence stated in the feed, and the credit is shown on the picture.</li><li>NASA and other sources do not endorse this site.</li></ul>
 <h2>Our own apps</h2>
-<p>Vault Studio, MobiArchive, Vista Image Studio, Lazy Reader, My Desktop Hub and Vista Recorder are made by the publisher of this site. We say so wherever we promote them.</p>
+<p>Vault Studio, MobiArchive, Vista Image Studio, Lazy Reader, My Desktop Hub and Vista Recorder are made by The Streamic Publications, which runs this site. We say so wherever we promote them.</p>
 <h2>Publishers and rights holders</h2>
+<p>We now only use a publisher&rsquo;s feed after that publisher has given us written permission. Until then its stories are switched off on this site.</p>
 <p>If you would like a story, a summary or your whole feed changed or removed, email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link. You do not have to give a reason. We remove first and discuss afterwards, normally within 2 working days. Where a publisher's feed terms ask for it, we show only the headline and link without a summary, and we do not use feeds whose terms allow personal, non-commercial use only.</p>
 <h2>Corrections and complaints</h2>
-<p>Found something wrong or harmful? Write to <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link and what is wrong. Prerak Mehta handles complaints for this site, including grievances from readers in India. We aim to confirm that we received it within 24 hours and to decide within 15 days.</p>
+<p>Found something wrong or harmful? Write to <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a> with the link and what is wrong. The Streamic Publications handles complaints for this site, including grievances from readers in India. We aim to confirm that we received it within 24 hours and to decide within 15 days.</p>
   </div>
 </main>
 <footer class="site-footer" role="contentinfo">
@@ -68,8 +49,8 @@
   </div>
   <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
 </footer>
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
-<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
-  <script src="../assets/cookie-consent.js"></script>
+
+<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+  
 </body>
 </html>

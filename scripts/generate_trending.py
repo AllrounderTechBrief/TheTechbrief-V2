@@ -91,7 +91,9 @@ def save_cache(cache: dict):
 def fetch_top_stories(n: int = 12) -> list:
     """Fetch top headlines from all feeds, pick best n by recency."""
     stories = []
+    from feed_policy import allowed
     for feed_cfg in TRENDING_FEEDS:
+        if not allowed(feed_cfg["url"]): continue
         try:
             feed = feedparser.parse(feed_cfg["url"])
             for entry in feed.entries[:3]:

@@ -2,24 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied',
-      'wait_for_update': 500
-    });
-  </script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-YCJEGDPW7G');
-  </script>
+  <script src="/assets/consent.js" defer></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About The Tech Brief — Independent Technology Publication</title>
   <meta name="description" content="The Tech Brief is an independent technology publication covering AI, cybersecurity, enterprise tech, mobile and more. Learn about our editorial approach and team.">
@@ -46,9 +29,6 @@
   }
   </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -112,9 +92,9 @@
     <h1>About The Tech Brief</h1>
     <p class="page-lead">The Tech Brief is an independent technology publication created to simplify the fast-moving world of innovation. The platform covers AI, enterprise systems, cybersecurity, broadcast technology, consumer gadgets, startups, electric vehicles, and the tools shaping the future of work and digital life. Every article is written with clarity, accuracy, and real-world context so readers understand not just what is happening in tech, but why it matters.</p>
 
-    <h2 id="who-we-are">Who I Am</h2>
-    <p>My name is <strong>Prerak Mehta</strong>, and I have spent more than 25&nbsp;years working in the IT industry, supporting large-scale systems, broadcast environments, and enterprise technology operations. My career has been built around solving complex technical problems, evaluating new tools, and helping teams adopt technology that actually works in real-world conditions.</p>
-    <p>Alongside my professional work, I run a YouTube channel called <a href="https://www.youtube.com/@PreraksTechWorld" target="_blank" rel="noopener noreferrer">Prerak&#8217;s Tech World</a>, where I review gadgets, explore new technologies, and break down industry trends for everyday users and tech enthusiasts. The same approach &mdash; clear, practical, and experience-driven &mdash; guides the content on this website.</p>
+    <h2 id="who-we-are">Who runs this site</h2>
+    <p>The Tech Brief is run by <strong>The Streamic Publications</strong>, Dublin - Ireland, an independent operator with more than 25&nbsp;years of experience across IT, broadcast and enterprise technology. Contact: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.</p>
+    <p>We act as a <strong>news orchestrator</strong>: we gather headlines from other publishers and send you to the original publisher to read the full story. The reporting, words and pictures belong to those publishers. Our own longer articles are marked &ldquo;From our desk&rdquo;.</p>
 
 
 
@@ -124,12 +104,12 @@
     <h2>Use of AI Tools &amp; Automated Systems</h2>
     <div class="info-box">
       <p><strong>How we use AI (EU AI Act, Regulation (EU) 2024/1689, Art.&nbsp;50):</strong><br>
-      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by Prerak Mehta before publication.</p>
+      The Tech Brief works in two ways. <strong>Headlines and one-line summaries</strong> on the front page and in the headline lists are put together automatically from publishers' public news feeds. The one-line summaries are written with AI, checked by software (length, no copied wording, no new numbers) and are <strong>not checked by a person</strong> before they appear, so they can be wrong. <strong>Longer articles</strong> marked &ldquo;From our desk&rdquo; are drafted with AI help and are chosen, fact-checked, edited and approved by our editor before publication.</p>
     </div>
     <p>We do not use AI to fabricate quotes, invent facts or claim hands-on testing that did not happen. Every headline and article links to its original source. Publishers can ask us to remove anything at any time (see <a href="legal/copyright.html">Sources, copyright and complaints</a>). If you spot an error, tell us and we will correct it promptly and note the correction on the article.</p>
 
     <h2>Independence</h2>
-    <p>The Tech Brief is an independent publication. We are not affiliated with, sponsored by, or editorially directed by any manufacturer, software vendor, publisher, or technology provider. Coverage decisions are based solely on relevance and reader value.</p>
+    <p>The Tech Brief is an independent news orchestrator. We are not affiliated with, sponsored by, or editorially directed by any manufacturer, software vendor, publisher, or technology provider. Coverage decisions are based solely on relevance and reader value.</p>
 
     <h2>Funding &amp; Commercial Transparency</h2>
     <p>The Tech Brief is currently self-funded and does not carry advertising. If advertising, sponsorships, or affiliate partnerships are introduced in the future, they will be <strong>clearly disclosed</strong> on all relevant pages in accordance with:</p>
@@ -192,28 +172,16 @@
   </div>
 </footer>
 
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" aria-live="polite">
-  <p>We use cookies to improve your experience, analyse traffic, and support affiliate partnerships. See our <a href="legal/privacy.html">Privacy Policy</a> for details.</p>
-  <div class="cookie-actions">
-    <button class="btn primary" id="cookieAccept">Accept All</button>
-    <button class="btn secondary" id="cookieReject">Reject</button>
-  </div>
-</div>
+
 
 <script>
   document.getElementById('footer-year').textContent = new Date().getFullYear();
-  (function() {
-    var c = localStorage.getItem('cookieConsent');
-    if (c) { document.getElementById('cookieBanner').remove(); return; }
-    document.getElementById('cookieAccept').onclick = function() { localStorage.setItem('cookieConsent','yes'); document.getElementById('cookieBanner').remove(); };
-    document.getElementById('cookieReject').onclick = function() { localStorage.setItem('cookieConsent','no'); document.getElementById('cookieBanner').remove(); };
-  })();
   (function() {
     var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
     if (!t||!n) return;
     t.addEventListener('click', function() { var o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
   })();
 </script>
-  <script src="assets/cookie-consent.js"></script>
+
 </body>
 </html>
