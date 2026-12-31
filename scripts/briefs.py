@@ -369,7 +369,9 @@ PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <h2 style="margin-top:26px">Sources</h2><ul><li>Primary source: <a href="{{ s.primary.url }}" rel="noopener">{{ s.primary.name }}</a>{% if s.primary.licence_url %} ({% if s.primary.basis == 'licence' %}adapted; {% endif %}<a href="{{ s.primary.licence_url }}" rel="noopener license">{{ s.primary.licence }}</a>){% endif %}</li>
 {% for a in s.also %}<li>Also covered by <a href="{{ a.url }}" rel="noopener">{{ a.name }}</a></li>{% endfor %}</ul>
 <p class="src" style="margin-top:30px">This brief was written automatically by AI ({{ s.model }}) from the facts above. Spotted a mistake? Email <a href="mailto:feedback@thestreamic.in?subject=Correction:%20{{ s.slug }}">feedback@thestreamic.in</a> and we correct or remove it.</p>
-</main></body></html>"""
+</main>
+<footer class="wrap" style="padding:20px;font-size:13px"><a href="../legal/copyright.html">Sources, AI and corrections</a> · <a href="../legal/privacy.html">Privacy</a> · <a href="../legal/terms.html">Terms</a> · The Streamic Publications, Dublin, Ireland</footer>
+<script src="/assets/consent.js" defer></script></body></html>"""
 
 
 def render_pages(stories, out=None):

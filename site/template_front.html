@@ -5,12 +5,12 @@
 <title>The Tech Brief: today's tech and AI news, made short</title>
 <meta name="claude:search" content="Daily technology magazine front page. Visitors scan short AI and tech news briefs that link to the original publishers, get daily tips for using AI, and see the publisher's own apps. White page with bold flat colour blocks and drawn cover art, horizontal card rails and big headlines; a news magazine homepage.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Today's AI and technology news in short briefs, each with a link to the original publisher. Plus one useful thing to try with AI every day.">
+<meta name="description" content="Today's AI and technology news in short AI-written briefs, each with the source it is based on. Plus one useful thing to try with AI every day.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.thetechbrief.net/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Tech Brief">
 <meta property="og:title" content="The Tech Brief: today's tech and AI news, made short">
-<meta property="og:description" content="Short briefs with links to the original publishers, and one useful thing to try with AI every day.">
+<meta property="og:description" content="Short AI-written briefs with their sources, and one useful thing to try with AI every day.">
 <meta property="og:url" content="https://www.thetechbrief.net/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Organization","name":"The Streamic Publications","email":"feedback@thestreamic.in"}}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -79,12 +79,12 @@
 </section>
 
 {% if editorial %}<section class="wrap desk">
-  <div class="head"><h2>From our desk</h2><p>Longer pieces and how-tos, reviewed by our editor before publishing.</p></div>
+  <div class="head"><h2>Explainers</h2><p>Longer pieces and how-tos. Pages written by AI say so at the top.</p></div>
   <ul>{% for a in editorial %}<li><a href="{{ a.url }}">{{ a.title }}</a><span>{{ a.category }}</span></li>{% endfor %}</ul>
 </section>{% endif %}
 
 <section class="wrap how" id="how"><h2>How this page is made</h2>
-  <p>This page is put together automatically several times a day from the public news feeds of the publishers named on each story. The headline and link lead to the publisher, who owns the story. The short summaries are written with AI from the publisher's own description. They are not checked one by one by an editor and can contain mistakes, so please read the original.</p>
+  <p>This page is put together automatically several times a day. Stories marked &ldquo;AI-generated brief&rdquo; are written by AI from facts in official announcements and openly licensed sources, and are not reviewed by a human editor before they appear; each one names and links its source. Other headlines lead to official sources that own them. AI can make mistakes, so please check the source.</p>
   <p>The colourful covers are our own drawings, not news photos. Photographs appear only when the source allows reuse, with the credit on the picture. Are you a publisher and want something changed or removed? <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>. <a href="legal/copyright.html">Sources and copyright</a>.</p>
 </section>
 </main>
@@ -104,5 +104,6 @@
     for(const[t,d]of[['Previous',-1],['Next',1]]){const k=document.createElement('button');k.type='button';k.textContent=d<0?'←':'→';k.setAttribute('aria-label',t+' stories');k.onclick=()=>r.scrollBy({left:d*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});a.append(k)}}
 }
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

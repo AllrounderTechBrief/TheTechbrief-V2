@@ -42,7 +42,7 @@ GROQ_URL      = "https://api.groq.com/openai/v1/chat/completions"
 MODEL         = "see groq_model.py"
 SITE_URL      = "https://www.thetechbrief.net"
 GA_TAG        = "G-YCJEGDPW7G"
-AUTHOR        = "The Tech Brief Editorial Team"
+AUTHOR        = "The Tech Brief (AI-generated)"
 MAX_STORED    = 60  # Maximum articles to keep in generated_articles.json
 
 # ─── Category definitions ─────────────────────────────────────────────────────
@@ -632,7 +632,7 @@ def build_article_html(cat: dict, data: dict, date_str: str, slug: str) -> str:
 
     <!-- Meta bar -->
     <div class="article-meta-bar">
-      <span>By <strong>{AUTHOR}</strong></span>
+      <span><strong>AI-generated article</strong> · The Tech Brief</span>
       <span><time datetime="{date_str}">{pub_date}</time></span>
       <span>{read_min} min read</span>
       <span style="margin-left:auto;">
@@ -653,7 +653,7 @@ def build_article_html(cat: dict, data: dict, date_str: str, slug: str) -> str:
 
     <!-- Editorial trust notice -->
     <div style="margin-top:40px; padding:16px 20px; background:var(--surface-2); border-radius:var(--radius); font-size:13px; color:var(--ink-3);">
-      <strong style="color:var(--ink);">Editorial Note:</strong> This article was produced by The Tech Brief editorial team as original analysis and commentary. It does not reproduce content from any third-party publication.
+      <strong style="color:var(--ink);">AI-generated article:</strong> This explainer was written automatically by AI on a general technology topic and was not reviewed by a human editor before publication. It is general information, not advice, and does not reproduce content from any third-party publication. Spotted a mistake? Email <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>.
       <a href="../about.html#editorial-process" style="color:var(--accent); margin-left:6px;">About our process &rarr;</a>
     </div>
 

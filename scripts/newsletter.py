@@ -65,7 +65,8 @@ def render(items, title, intro, images=True):
             f'<p><b>{e(intro)}</b></p><p style="font-weight:800;margin:16px 0 6px">TL;DR</p><ul>{tldr}</ul>'
             f'<div style="background:#111318;color:#fff;text-align:center;padding:8px;font-weight:800;margin:20px 0 14px">LATEST DEVELOPMENTS</div>'
             f'{"".join(cards)}'
-            f'<p style="font-size:12px;color:#565b68">Headlines link to the original publishers; we do not copy their articles or photos. '
+            f'<p style="font-size:12px;color:#565b68"><b>AI-generated content:</b> the briefs in this email are written by AI from the linked sources and are not reviewed by a human editor. '
+            f'Please check the sources before relying on them. We do not copy other publishers&#39; articles or photos. '
             f'Cover art is our own. <a href="https://thestreamic.in">The Streamic Publications</a>, Dublin - Ireland. '
             f'<a href="{SITE}/legal/privacy.html">Privacy policy</a>.</p></div>')
 
