@@ -79,45 +79,12 @@
 "section": "ai",
 "site": "nist.gov",
 "also": [],
-"score": 4.488888888888889,
+"score": 1.9296296296296296,
 "name": "nist.gov",
 "summary": null
 }
 ],
 "ai": [
-{
-"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
-"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
-"ts": 1798545600,
-"section": "ai",
-"site": "nist.gov",
-"also": [],
-"score": 1.822222222222222,
-"name": "nist.gov",
-"summary": null
-},
-{
-"title": "Minister Joly announces appointment of new Chief Statistician of Canada and reappointments to Canadian Statistics Advisory Council",
-"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html",
-"ts": 1797880326,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
-},
-{
-"title": "Government of Canada appoints Isabelle T. Jacques as Commissioner of Competition",
-"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-appoints-isabelle-t-jacques-as-commissioner-of-competition.html",
-"ts": 1797880436,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
-},
 {
 "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
 "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
@@ -139,15 +106,26 @@
 "score": 1,
 "name": "canada.ca",
 "summary": null
+},
+{
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
+"section": "ai",
+"site": "nist.gov",
+"also": [],
+"score": 1,
+"name": "nist.gov",
+"summary": null
 }
 ],
 "gadgets": [],
 "security": [],
 "space": [
 {
-"title": "Snowy Chicago",
-"url": "https://www.nasa.gov/image-detail/iss075e0327335/",
-"ts": 1798648560,
+"title": "Artemis III SLS Short Stack Rolls Out",
+"url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+"ts": 1798731480,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
@@ -156,13 +134,13 @@
 "summary": null
 },
 {
-"title": "Dramatic, Colorful Scene in Orion A",
-"url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
-"ts": 1798557900,
+"title": "Snowy Chicago",
+"url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+"ts": 1798648560,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 1.2018518518518517,
+"score": 1.4407407407407407,
 "name": "NASA",
 "summary": null
 }
@@ -194,13 +172,24 @@
 "enterprise": [],
 "stream": [
 {
+"title": "Artemis III SLS Short Stack Rolls Out",
+"url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+"ts": 1798731480,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 4.0,
+"name": "NASA",
+"summary": null
+},
+{
 "title": "Snowy Chicago",
 "url": "https://www.nasa.gov/image-detail/iss075e0327335/",
 "ts": 1798648560,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 4.0,
+"score": 1.4407407407407407,
 "name": "NASA",
 "summary": null
 },
@@ -211,9 +200,8 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 1.2018518518518517,
-"name": "NASA",
-"summary": null
+"score": 0,
+"name": "NASA"
 },
 {
 "title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
@@ -222,7 +210,7 @@
 "section": "ai",
 "site": "nist.gov",
 "also": [],
-"score": 1.822222222222222,
+"score": 1,
 "name": "nist.gov",
 "summary": null
 },
@@ -265,17 +253,6 @@
 "also": [],
 "score": 0,
 "name": "NASA"
-},
-{
-"title": "Joshua Kutryk will head outside the International Space Station for a third time",
-"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
-"ts": 1798034952,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
 }
 ],
 "by_section": {
@@ -287,7 +264,7 @@
 "section": "ai",
 "site": "nist.gov",
 "also": [],
-"score": 4.488888888888889,
+"score": 1.9296296296296296,
 "name": "nist.gov",
 "summary": null
 },
@@ -298,7 +275,7 @@
 "section": "ai",
 "site": "nist.gov",
 "also": [],
-"score": 1.822222222222222,
+"score": 1,
 "name": "nist.gov",
 "summary": null
 },
@@ -322,28 +299,6 @@
 "also": [],
 "score": 1,
 "name": "ftc.gov",
-"summary": null
-},
-{
-"title": "Government of Canada appoints Isabelle T. Jacques as Commissioner of Competition",
-"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-appoints-isabelle-t-jacques-as-commissioner-of-competition.html",
-"ts": 1797880436,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
-},
-{
-"title": "Minister Joly announces appointment of new Chief Statistician of Canada and reappointments to Canadian Statistics Advisory Council",
-"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html",
-"ts": 1797880326,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
 "summary": null
 }
 ],
@@ -449,13 +404,24 @@
 "broadcast": [],
 "space": [
 {
+"title": "Artemis III SLS Short Stack Rolls Out",
+"url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+"ts": 1798731480,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 4.0,
+"name": "NASA",
+"summary": null
+},
+{
 "title": "Snowy Chicago",
 "url": "https://www.nasa.gov/image-detail/iss075e0327335/",
 "ts": 1798648560,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 4.0,
+"score": 1.4407407407407407,
 "name": "NASA",
 "summary": null
 },
@@ -466,9 +432,8 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 1.2018518518518517,
-"name": "NASA",
-"summary": null
+"score": 0,
+"name": "NASA"
 },
 {
 "title": "Webb Telescope Brings Hidden Stars to Light",
@@ -494,16 +459,6 @@
 "title": "Space Out in the Large Magellanic Cloud",
 "url": "https://www.nasa.gov/image-detail/lmc-bar/",
 "ts": 1797955020,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA"
-},
-{
-"title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-"url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-"ts": 1797883020,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
