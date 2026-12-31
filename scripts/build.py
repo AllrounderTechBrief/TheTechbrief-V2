@@ -555,6 +555,15 @@ def today_str():
 def load_editorial_articles() -> list:
     try: items = json.loads(_read(GEN_FILE)) if os.path.exists(GEN_FILE) else []
     except Exception: items = []
+    for a in items:  # generated entries carry 'description'/'date'; templates expect these names too
+        a.setdefault('summary', a.get('description', ''))
+        a.setdefault('category', a.get('cat_name', ''))
+        a.setdefault('image_url', a.get('image', ''))
+        a.setdefault('internal_url', a.get('url', ''))
+        a.setdefault('pub_date', a.get('date', ''))
+        a.setdefault('read_time', f"{a.get('read_minutes', 5)} min read")
+        try: a.setdefault('pub_date_fmt', datetime.strptime(a.get('date', ''), '%Y-%m-%d').strftime('%B %d, %Y'))
+        except Exception: a.setdefault('pub_date_fmt', a.get('date', ''))
     return items or _scan_static_articles()
 
 

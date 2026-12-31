@@ -77,6 +77,9 @@ class Chain:
         self.list = providers(env)
         self.transport = transport or _http
         self.timeout = timeout
+        self.wait_429 = True
+        import time as _t
+        self.sleep = _t.sleep
         self.down = set()
         self.today = datetime.datetime.utcnow().strftime('%Y-%m-%d')
 
@@ -96,6 +99,12 @@ class Chain:
                 body['response_format'] = {'type': 'json_object'}
             headers = {'Authorization': f"Bearer {p['key']}", 'Content-Type': 'application/json', **p.get('extra', {})}
             status, text = self.transport(p['url'], headers, json.dumps(body).encode(), self.timeout)
+            if status == 429 and self.wait_429:  # per-minute limit: wait as asked, then try once more
+                m = re.search(r'try again in (?:(\d+)m)?([\d.]+)s', text or '')
+                wait = (int(m.group(1) or 0) * 60 + float(m.group(2))) if m else 20
+                if wait <= 65:
+                    self.sleep(wait + 1)
+                    status, text = self.transport(p['url'], headers, json.dumps(body).encode(), self.timeout)
             usage['counts'][n] = usage['counts'].get(n, 0) + 1
             _save_usage(usage)
             if status != 200:

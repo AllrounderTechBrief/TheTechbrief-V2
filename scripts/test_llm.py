@@ -32,7 +32,9 @@ def fresh():
 def test_order_and_fallback():
     fresh()
     f = Fake({'groq': (429, 'limit'), 'cloudflare': ok('hello')})
-    r = llm.Chain(ENV, f).chat([{'role': 'user', 'content': 'x'}])
+    c = llm.Chain(ENV, f)
+    c.sleep = lambda s: None
+    r = c.chat([{'role': 'user', 'content': 'x'}])
     assert r['provider'] == 'cloudflare' and r['text'] == 'hello'
     assert any(x.startswith('groq: HTTP 429') for x in r['tried'])
 
@@ -41,6 +43,7 @@ def test_down_provider_skipped_for_rest_of_run():
     fresh()
     f = Fake({'groq': (429, ''), 'cloudflare': ok('a')})
     c = llm.Chain(ENV, f)
+    c.wait_429 = False
     c.chat([{'role': 'user', 'content': 'x'}])
     c.chat([{'role': 'user', 'content': 'y'}])
     assert sum('groq' in u for u, _ in f.calls) == 1
@@ -91,6 +94,16 @@ def test_no_keys():
     fresh()
     r = llm.Chain({}, Fake({})).chat([{'role': 'user', 'content': 'x'}])
     assert r['tried'] == ['no AI provider configured']
+
+
+def test_429_waits_then_retries():
+    fresh()
+    seq = [(429, 'Rate limit reached. Please try again in 7.5s.'), ok('second time')]
+    slept = []
+    c = llm.Chain({'GROQ_API_KEY': 'g'}, lambda *a: seq.pop(0))
+    c.sleep = slept.append
+    r = c.chat([{'role': 'user', 'content': 'x'}])
+    assert r['text'] == 'second time' and slept == [8.5]
 
 
 if __name__ == '__main__':

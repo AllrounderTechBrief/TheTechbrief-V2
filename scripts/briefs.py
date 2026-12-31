@@ -125,7 +125,7 @@ def read_feed(url, get=requests.get, days=3):
         if not ts or not link.startswith('https://') or ts > now + 3600 or now - ts > days * 86400:
             continue
         body = (e.get('content') or [{}])[0].get('value') or e.get('summary') or e.get('description') or ''
-        out.append({'title': _text(e.get('title')), 'url': link, 'ts': ts, 'text': _text(body)[:6000]})
+        out.append({'title': _text(e.get('title')), 'url': link, 'ts': ts, 'text': _text(body)[:4000]})
     return out
 
 
@@ -135,11 +135,11 @@ def page_text(url, get=requests.get):
         j = get('https://www.gov.uk/api/content' + urlparse(url).path, headers=UA, timeout=25).json()
         d = j.get('details', {})
         body = d.get('body') if isinstance(d.get('body'), str) else ''
-        return _text(j.get('description', '') + ' ' + body)[:6000]
+        return _text(j.get('description', '') + ' ' + body)[:4000]
     h = get(url, headers=UA, timeout=25).text
     m = re.search(r'<(main|article)\b.*?</\1>', h, re.S | re.I)
     h = re.sub(r'<(script|style|nav|footer|aside)\b.*?</\1>', ' ', m.group(0) if m else h, flags=re.S | re.I)
-    return _text(' '.join(re.findall(r'<p\b[^>]*>(.*?)</p>', h, re.S | re.I)))[:6000]
+    return _text(' '.join(re.findall(r'<p\b[^>]*>(.*?)</p>', h, re.S | re.I)))[:4000]
 
 
 THIRD_PARTY = re.compile(r'©|all rights reserved|reproduced (with|by) (kind )?permission|courtesy of|used under licen[cs]e from', re.I)
@@ -239,7 +239,7 @@ def make_story(item, src_id, chain, publisher_titles, get=requests.get):
         return None, 'primary text too short'
     msg = [{'role': 'system', 'content': CLAIMS.format(who=who)},
            {'role': 'user', 'content': f'<source>\nTitle: {item["title"]}\n{source}\n</source>'}]
-    r = chain.chat(msg, max_tokens=2500, temperature=0.1)
+    r = chain.chat(msg, max_tokens=1600, temperature=0.1)
     data = _json(r.get('text') or '')
     if not data:
         return None, 'fact step failed: ' + '; '.join(r.get('tried', []))
@@ -251,9 +251,15 @@ def make_story(item, src_id, chain, publisher_titles, get=requests.get):
     listed = '\n'.join(f'{i + 1}. {f["fact"]}' for i, f in enumerate(facts))
     msg = [{'role': 'system', 'content': WRITE.format(sections=json.dumps(SECTIONS))},
            {'role': 'user', 'content': f'Source: {who}, published {time.strftime("%d %B %Y", time.gmtime(item["ts"]))}\nFacts:\n{listed}'}]
-    w = chain.chat(msg, max_tokens=2500, temperature=0.5)
+    w = chain.chat(msg, max_tokens=1600, temperature=0.5)
     st = _json(w.get('text') or '')
     why_not = check_story(st, facts, source, publisher_titles)
+    if why_not and why_not in ('copies source wording', 'length out of range', 'headline too close to a publisher headline', 'writer returned incomplete JSON'):
+        msg.append({'role': 'user', 'content': f'Your answer was rejected ({why_not}). Write it again in fresh words of your own, '
+                                               'following every rule. Return only the JSON.'})
+        w = chain.chat(msg, max_tokens=1600, temperature=0.7)
+        st = _json(w.get('text') or '')
+        why_not = check_story(st, facts, source, publisher_titles)
     if why_not:
         return None, why_not
     sec = st.get('section') if st.get('section') in SECTIONS else 'enterprise'
@@ -309,7 +315,7 @@ def run(chain=None, get=requests.get, budget=None, hn=True):
         if sid == 'arxiv_ai' and (arxiv_used or score < 4):
             continue
         st, why_not = make_story(it, sid, chain, titles, get)
-        time.sleep(float(os.environ.get('BRIEFS_PAUSE', 8)))  # stays inside the free AI plan's per-minute limit
+        time.sleep(float(os.environ.get('BRIEFS_PAUSE', 20)))  # stays inside the free AI plan's per-minute limit
         if not st:
             log.append({'url': it['url'], 'source': sid, 'skipped': why_not})
             continue
