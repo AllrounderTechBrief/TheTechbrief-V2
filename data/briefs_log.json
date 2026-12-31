@@ -1,7 +1,7 @@
 {
- "at": 1798717814,
- "made": 1,
- "candidates": 15,
+ "at": 1798718073,
+ "made": 0,
+ "candidates": 14,
  "feeds": {
   "9to5Mac": 30,
   "9to5Google": 30,
@@ -34,12 +34,12 @@
   {
    "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
    "source": "samsung",
-   "skipped": "fact step failed: "
+   "skipped": "only 1 verified facts"
   },
   {
    "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
    "source": "samsung",
-   "skipped": "fact step failed: "
+   "skipped": "fact step failed: groq: empty reply"
   }
  ]
 }
