@@ -1,7 +1,7 @@
 {
- "at": 1798716966,
- "made": 1,
- "candidates": 16,
+ "at": 1798718073,
+ "made": 0,
+ "candidates": 14,
  "feeds": {
   "9to5Mac": 30,
   "9to5Google": 30,
@@ -10,7 +10,7 @@
   "Ars Technica": 15,
   "Electrek": 30,
   "BleepingComputer": 15,
-  "The Register": 21,
+  "The Register": 20,
   "Android Authority": 30,
   "TechCrunch": 20,
   "MIT Technology Review": 6,
@@ -34,17 +34,12 @@
   {
    "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
    "source": "samsung",
-   "skipped": "only 2 verified facts"
-  },
-  {
-   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-   "source": "github",
-   "skipped": "copies source wording"
+   "skipped": "only 1 verified facts"
   },
   {
    "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
    "source": "samsung",
-   "skipped": "fact step failed: groq: HTTP 429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkpe0jshfr3bgav1hh13k1cx` service tier `on_demand` on tokens per"
+   "skipped": "fact step failed: groq: empty reply"
   }
  ]
 }
