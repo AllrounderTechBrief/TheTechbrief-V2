@@ -110,6 +110,93 @@
 "created": 1798717772,
 "also": [],
 "score": 3.17
+},
+{
+"id": "34aeecb987c4",
+"slug": "2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor",
+"headline": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
+"brief": "Samsung announced the Odyssey OLED G9, a 49‑inch gaming monitor that combines Dual QHD resolution with a 360 Hz refresh rate, marking the first such device on the market. The company says the new lineup includes six Odyssey models, all of which will support AMD FreeSync Premium Pro. Five of the models, including the OLED G9, will also be NVIDIA G‑SYNC Compatible, according to Samsung. The monitors are slated for release later this year, expanding Samsung’s high‑performance gaming portfolio.",
+"why": "The specs push display performance for competitive gamers, while broad compatibility with AMD and NVIDIA technologies ensures wider adoption across PC gaming setups.",
+"section": "gaming",
+"ts": 1798617600,
+"facts": [
+{
+"fact": "The 49‑inch Odyssey OLED G9 is the world’s first 49‑inch gaming monitor with Dual QHD resolution and a 360 Hz refresh rate.",
+"evidence": "The 49‑inch Odyssey OLED G9 (49G95SJ model) is the world’s first 49‑inch gaming monitor to combine Dual QHD (5,120 × 1,440) resolution with a 360 Hz refresh rate."
+},
+{
+"fact": "All six new Odyssey models will support AMD FreeSync Premium Pro.",
+"evidence": "All six models will support AMD FreeSync Premium Pro..."
+},
+{
+"fact": "The five OLED models will also support NVIDIA G‑SYNC Compatible.",
+"evidence": "...the five OLED models will also support NVIDIA G‑SYNC Compatible for smooth gameplay..."
+}
+],
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"model": "openai/gpt-oss-120b",
+"provider": "groq",
+"created": 1798720190,
+"also": [
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
+}
+],
+"score": 7.81
+},
+{
+"id": "c8531c0ff457",
+"slug": "2026-12-29-samsung-to-showcase-ai-health-and-robotics-startups-at-ces-2027",
+"headline": "Samsung to showcase AI, health and robotics startups at CES 2027",
+"brief": "Samsung Electronics will host a C‑Lab exhibition at CES 2027 in Las Vegas, featuring ten startups from its C‑Lab Outside program. Among the demos, NanoForge AI will present an AI‑driven platform for automated materials design and synthesis, while Lansik will unveil a new GLP‑1 companion feature for its Glucofit service. Rebodis will also bring its wearable robotic knee‑assist device, ReboStep, to the show. Samsung originally introduced C‑Lab Inside projects at CES back in 2016, and the upcoming exhibit continues that tradition.",
+"why": "The showcase highlights Samsung's role in accelerating emerging technologies, from AI‑guided material creation to health‑focused wearables, signaling broader industry trends toward integrated, smart solutions.",
+"section": "business",
+"ts": 1798531200,
+"facts": [
+{
+"fact": "Samsung Electronics will operate a C‑Lab exhibition at CES 2027 in Las Vegas.",
+"evidence": "Samsung Electronics today announced that it will operate a C-Lab exhibition at CES® 2027, taking place Jan. 6–9 in Las Vegas"
+},
+{
+"fact": "Ten of the showcased startups are from Samsung’s C‑Lab Outside program.",
+"evidence": "They include 10 startups nurtured directly through Samsung’s C-Lab Outside program"
+},
+{
+"fact": "NanoForge AI will demonstrate an AI‑powered system for automated materials design and synthesis at CES.",
+"evidence": "At CES, it plans to showcase its AI-powered system for automated materials design and synthesis"
+},
+{
+"fact": "Lansik’s Glucofit service includes a new GLP‑1 companion feature that will be introduced at CES.",
+"evidence": "At CES, we will introduce Glucofit’s GLP-1 companion feature to the global market for the first time"
+},
+{
+"fact": "Rebodis will display ReboStep, a wearable robotic knee‑assist device, at the C‑Lab exhibition.",
+"evidence": "Rebodis will showcase ReboStep, a wearable robotic knee-assist device designed to be worn under clothing"
+},
+{
+"fact": "Samsung first presented C‑Lab Inside projects at CES in 2016.",
+"evidence": "Samsung first presented projects from C-Lab Inside, its in-house venture incubation program, at CES in 2016"
+}
+],
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"model": "openai/gpt-oss-120b",
+"provider": "groq",
+"created": 1798720212,
+"also": [],
+"score": 2.81
 }
 ]
 }

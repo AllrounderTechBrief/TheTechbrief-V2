@@ -1,6 +1,6 @@
 {
- "at": 1798718073,
- "made": 0,
+ "at": 1798720232,
+ "made": 2,
  "candidates": 14,
  "feeds": {
   "9to5Mac": 30,
@@ -10,12 +10,12 @@
   "Ars Technica": 15,
   "Electrek": 30,
   "BleepingComputer": 15,
-  "The Register": 20,
+  "The Register": 0,
   "Android Authority": 30,
   "TechCrunch": 20,
   "MIT Technology Review": 6,
-  "WIRED": 28,
-  "UK Department for Science, Innovation and Technology": 0,
+  "WIRED": 27,
+  "UK Department for Science, Innovation and Technology": 1,
   "UK AI Security Institute": 0,
   "UK Space Agency": 1,
   "European Commission, Digital Strategy": 0,
@@ -30,16 +30,5 @@
   "GitHub": 3,
   "Cloudflare": 0
  },
- "skipped": [
-  {
-   "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
-   "source": "samsung",
-   "skipped": "only 1 verified facts"
-  },
-  {
-   "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
-   "source": "samsung",
-   "skipped": "fact step failed: groq: empty reply"
-  }
- ]
+ "skipped": []
 }

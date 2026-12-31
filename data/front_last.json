@@ -28,6 +28,31 @@
 ],
 "top": [
 {
+"title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
+"url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
+"ts": 1798617600,
+"section": "gaming",
+"site": "news.samsung.com",
+"name": "The Tech Brief",
+"summary": "Samsung announced the Odyssey OLED G9, a 49‑inch gaming monitor that combines Dual QHD resolution with a 360 Hz refresh rate, marking the first such device on the market. The company says the new lineup includes six Odyssey models, all of which will support AMD FreeSync Premium Pro. Five of the models, including the OLED G9, will also be NVIDIA G‑SYNC Compatible, according to Samsung. The monitors are slated for release later this year, expanding Samsung’s high‑performance gaming portfolio.",
+"why": "The specs push display performance for competitive gamers, while broad compatibility with AMD and NVIDIA technologies ensures wider adoption across PC gaming setups.",
+"ours": true,
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
+}
+],
+"score": 107.81
+},
+{
 "title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
 "url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
 "ts": 1798560000,
@@ -57,17 +82,6 @@
 "score": 4.488888888888889,
 "name": "nist.gov",
 "summary": null
-},
-{
-"title": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
-"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
-"ts": 1797867010,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
 }
 ],
 "ai": [
@@ -80,6 +94,17 @@
 "also": [],
 "score": 1.822222222222222,
 "name": "nist.gov",
+"summary": null
+},
+{
+"title": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
+"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
+"ts": 1797867010,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
 "summary": null
 },
 {
@@ -114,17 +139,6 @@
 "score": 1,
 "name": "ftc.gov",
 "summary": null
-},
-{
-"title": "Joshua Kutryk will head outside the International Space Station for a third time",
-"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
-"ts": 1798034952,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
 }
 ],
 "gadgets": [],
@@ -155,7 +169,28 @@
 ],
 "cars": [],
 "gaming": [],
-"business": [],
+"business": [
+{
+"title": "Samsung to showcase AI, health and robotics startups at CES 2027",
+"url": "news/2026-12-29-samsung-to-showcase-ai-health-and-robotics-startups-at-ces-2027.html",
+"ts": 1798531200,
+"section": "business",
+"site": "news.samsung.com",
+"name": "The Tech Brief",
+"summary": "Samsung Electronics will host a C‑Lab exhibition at CES 2027 in Las Vegas, featuring ten startups from its C‑Lab Outside program. Among the demos, NanoForge AI will present an AI‑driven platform for automated materials design and synthesis, while Lansik will unveil a new GLP‑1 companion feature for its Glucofit service. Rebodis will also bring its wearable robotic knee‑assist device, ReboStep, to the show. Samsung originally introduced C‑Lab Inside projects at CES back in 2016, and the upcoming exhibit continues that tradition.",
+"why": "The showcase highlights Samsung's role in accelerating emerging technologies, from AI‑guided material creation to health‑focused wearables, signaling broader industry trends toward integrated, smart solutions.",
+"ours": true,
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [],
+"score": 102.81
+}
+],
 "enterprise": [],
 "stream": [
 {
@@ -192,6 +227,26 @@
 "summary": null
 },
 {
+"title": "Samsung to showcase AI, health and robotics startups at CES 2027",
+"url": "news/2026-12-29-samsung-to-showcase-ai-health-and-robotics-startups-at-ces-2027.html",
+"ts": 1798531200,
+"section": "business",
+"site": "news.samsung.com",
+"name": "The Tech Brief",
+"summary": "Samsung Electronics will host a C‑Lab exhibition at CES 2027 in Las Vegas, featuring ten startups from its C‑Lab Outside program. Among the demos, NanoForge AI will present an AI‑driven platform for automated materials design and synthesis, while Lansik will unveil a new GLP‑1 companion feature for its Glucofit service. Rebodis will also bring its wearable robotic knee‑assist device, ReboStep, to the show. Samsung originally introduced C‑Lab Inside projects at CES back in 2016, and the upcoming exhibit continues that tradition.",
+"why": "The showcase highlights Samsung's role in accelerating emerging technologies, from AI‑guided material creation to health‑focused wearables, signaling broader industry trends toward integrated, smart solutions.",
+"ours": true,
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [],
+"score": 102.81
+},
+{
 "title": "Webb Telescope Brings Hidden Stars to Light",
 "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
 "ts": 1798471980,
@@ -219,18 +274,7 @@
 "site": "canada.ca",
 "also": [],
 "score": 1,
-"name": "canada.ca",
-"summary": null
-},
-{
-"title": "Space Out in the Large Magellanic Cloud",
-"url": "https://www.nasa.gov/image-detail/lmc-bar/",
-"ts": 1797955020,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA"
+"name": "canada.ca"
 }
 ],
 "by_section": {
@@ -265,8 +309,7 @@
 "site": "canada.ca",
 "also": [],
 "score": 1,
-"name": "canada.ca",
-"summary": null
+"name": "canada.ca"
 },
 {
 "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
@@ -361,9 +404,56 @@
 }
 ],
 "gadgets": [],
-"gaming": [],
+"gaming": [
+{
+"title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
+"url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
+"ts": 1798617600,
+"section": "gaming",
+"site": "news.samsung.com",
+"name": "The Tech Brief",
+"summary": "Samsung announced the Odyssey OLED G9, a 49‑inch gaming monitor that combines Dual QHD resolution with a 360 Hz refresh rate, marking the first such device on the market. The company says the new lineup includes six Odyssey models, all of which will support AMD FreeSync Premium Pro. Five of the models, including the OLED G9, will also be NVIDIA G‑SYNC Compatible, according to Samsung. The monitors are slated for release later this year, expanding Samsung’s high‑performance gaming portfolio.",
+"why": "The specs push display performance for competitive gamers, while broad compatibility with AMD and NVIDIA technologies ensures wider adoption across PC gaming setups.",
+"ours": true,
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
+}
+],
+"score": 107.81
+}
+],
 "cars": [],
-"business": [],
+"business": [
+{
+"title": "Samsung to showcase AI, health and robotics startups at CES 2027",
+"url": "news/2026-12-29-samsung-to-showcase-ai-health-and-robotics-startups-at-ces-2027.html",
+"ts": 1798531200,
+"section": "business",
+"site": "news.samsung.com",
+"name": "The Tech Brief",
+"summary": "Samsung Electronics will host a C‑Lab exhibition at CES 2027 in Las Vegas, featuring ten startups from its C‑Lab Outside program. Among the demos, NanoForge AI will present an AI‑driven platform for automated materials design and synthesis, while Lansik will unveil a new GLP‑1 companion feature for its Glucofit service. Rebodis will also bring its wearable robotic knee‑assist device, ReboStep, to the show. Samsung originally introduced C‑Lab Inside projects at CES back in 2016, and the upcoming exhibit continues that tradition.",
+"why": "The showcase highlights Samsung's role in accelerating emerging technologies, from AI‑guided material creation to health‑focused wearables, signaling broader industry trends toward integrated, smart solutions.",
+"ours": true,
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [],
+"score": 102.81
+}
+],
 "enterprise": [],
 "broadcast": [],
 "space": [
