@@ -1,3 +1,60 @@
 {
-"stories": []
+"stories": [
+{
+"id": "a4896682ee90",
+"slug": "2026-12-30-nist-warns-quantum-ready-shift-as-new-math-threatens-classic-encryptio",
+"headline": "NIST warns quantum‑ready shift as new math threatens classic encryption",
+"brief": "NIST says recent mathematical discoveries by U.S. frontier SI labs threaten the security of traditional public‑key cryptography. The agency released a joint statement on December 2, 2026, urging an accelerated move to its post‑quantum cryptography (PQC) standards. President Trump signed Executive Order 14412 in June 2026, reinforcing the push for faster migration. National‑security system owners are instructed to adopt CNSA 2.0, or fall back to CNSA 1.0 until the newer version is available. The guidance, issued jointly by NIST, the NSA and other U.S. agencies, stresses an increased sense of urgency for the transition.",
+"why": "Accelerating PQC adoption reduces the risk that emerging mathematical attacks could compromise critical infrastructure, keeping government and commercial systems secure.",
+"section": "security",
+"ts": 1798632000,
+"facts": [
+{
+"fact": "NIST says mathematical discoveries by US frontier SI labs risk traditional public‑key cryptography.",
+"evidence": "mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography."
+},
+{
+"fact": "The original joint statement was released on December 2, 2026.",
+"evidence": "as a follow up to that December 2, 2026 Joint Statement"
+},
+{
+"fact": "President Trump signed Executive Order 14412 in June 2026.",
+"evidence": "Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”), which President Trump signed in June 2026."
+},
+{
+"fact": "The government urges accelerated migration of listed algorithms to NIST’s PQC standards.",
+"evidence": "we strongly encourage and advocate for accelerated migration from these algorithms to NIST’s PQC standards"
+},
+{
+"fact": "National‑security system owners should move to CNSA 2.0 or CNSA 1.0 until 2.0 is available.",
+"evidence": "National security systems owners should migrate to Commercial National Security Algorithm (CNSA) 2.0, or CNSA 1.0 until the 2.0 algorithm implementations are possible"
+},
+{
+"fact": "The guidance is issued jointly by multiple U.S. agencies, including NIST and the NSA.",
+"evidence": "Office of the Director of National Intelligence Office of the National Cyber Director National Security Agency Cybersecurity and Infrastructure Security Agency National Institute of Standards and Technology"
+},
+{
+"fact": "The statement emphasizes an increased sense of urgency for PQC migration.",
+"evidence": "call for accelerated Post Quantum Cryptographic (PQC) migration should be treated with an increased sense of urgency"
+}
+],
+"primary": {
+"name": "NIST",
+"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+"basis": "licence",
+"licence": "NIST public information",
+"licence_url": "https://www.nist.gov/oism/copyrights"
+},
+"model": "openai/gpt-oss-120b",
+"provider": "groq",
+"created": 1798716928,
+"also": [
+{
+"name": "Hacker News",
+"url": "https://news.ycombinator.com/item?id=51125217"
+}
+],
+"score": 8.02
+}
+]
 }

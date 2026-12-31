@@ -1,6 +1,33 @@
 {
 "lead": [
 {
+"title": "NIST warns quantum‑ready shift as new math threatens classic encryption",
+"url": "news/2026-12-30-nist-warns-quantum-ready-shift-as-new-math-threatens-classic-encryptio.html",
+"ts": 1798632000,
+"section": "security",
+"site": "nist.gov",
+"name": "The Tech Brief",
+"summary": "NIST says recent mathematical discoveries by U.S. frontier SI labs threaten the security of traditional public‑key cryptography. The agency released a joint statement on December 2, 2026, urging an accelerated move to its post‑quantum cryptography (PQC) standards. President Trump signed Executive Order 14412 in June 2026, reinforcing the push for faster migration. National‑security system owners are instructed to adopt CNSA 2.0, or fall back to CNSA 1.0 until the newer version is available. The guidance, issued jointly by NIST, the NSA and other U.S. agencies, stresses an increased sense of urgency for the transition.",
+"why": "Accelerating PQC adoption reduces the risk that emerging mathematical attacks could compromise critical infrastructure, keeping government and commercial systems secure.",
+"ours": true,
+"primary": {
+"name": "NIST",
+"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+"basis": "licence",
+"licence": "NIST public information",
+"licence_url": "https://www.nist.gov/oism/copyrights"
+},
+"also": [
+{
+"name": "Hacker News",
+"url": "https://news.ycombinator.com/item?id=51125217"
+}
+],
+"score": 108.02
+}
+],
+"top": [
+{
 "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
 "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
 "ts": 1798632000,
@@ -8,19 +35,6 @@
 "site": "nist.gov",
 "also": [],
 "score": 4.488888888888889,
-"name": "nist.gov",
-"summary": null
-}
-],
-"top": [
-{
-"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
-"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
-"ts": 1798545600,
-"section": "ai",
-"site": "nist.gov",
-"also": [],
-"score": 1.822222222222222,
 "name": "nist.gov",
 "summary": null
 },
@@ -48,6 +62,17 @@
 }
 ],
 "ai": [
+{
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
+"section": "ai",
+"site": "nist.gov",
+"also": [],
+"score": 1.822222222222222,
+"name": "nist.gov",
+"summary": null
+},
 {
 "title": "Minister Joly announces appointment of new Chief Statistician of Canada and reappointments to Canadian Statistics Advisory Council",
 "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html",
@@ -136,6 +161,17 @@
 "summary": null
 },
 {
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
+"section": "ai",
+"site": "nist.gov",
+"also": [],
+"score": 1.822222222222222,
+"name": "nist.gov",
+"summary": null
+},
+{
 "title": "Webb Telescope Brings Hidden Stars to Light",
 "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
 "ts": 1798471980,
@@ -170,16 +206,6 @@
 "title": "Space Out in the Large Magellanic Cloud",
 "url": "https://www.nasa.gov/image-detail/lmc-bar/",
 "ts": 1797955020,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA"
-},
-{
-"title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-"url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-"ts": 1797883020,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
@@ -267,7 +293,33 @@
 "summary": null
 }
 ],
-"security": [],
+"security": [
+{
+"title": "NIST warns quantum‑ready shift as new math threatens classic encryption",
+"url": "news/2026-12-30-nist-warns-quantum-ready-shift-as-new-math-threatens-classic-encryptio.html",
+"ts": 1798632000,
+"section": "security",
+"site": "nist.gov",
+"name": "The Tech Brief",
+"summary": "NIST says recent mathematical discoveries by U.S. frontier SI labs threaten the security of traditional public‑key cryptography. The agency released a joint statement on December 2, 2026, urging an accelerated move to its post‑quantum cryptography (PQC) standards. President Trump signed Executive Order 14412 in June 2026, reinforcing the push for faster migration. National‑security system owners are instructed to adopt CNSA 2.0, or fall back to CNSA 1.0 until the newer version is available. The guidance, issued jointly by NIST, the NSA and other U.S. agencies, stresses an increased sense of urgency for the transition.",
+"why": "Accelerating PQC adoption reduces the risk that emerging mathematical attacks could compromise critical infrastructure, keeping government and commercial systems secure.",
+"ours": true,
+"primary": {
+"name": "NIST",
+"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+"basis": "licence",
+"licence": "NIST public information",
+"licence_url": "https://www.nist.gov/oism/copyrights"
+},
+"also": [
+{
+"name": "Hacker News",
+"url": "https://news.ycombinator.com/item?id=51125217"
+}
+],
+"score": 108.02
+}
+],
 "gadgets": [],
 "gaming": [],
 "cars": [],
