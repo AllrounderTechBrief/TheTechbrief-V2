@@ -4,6 +4,7 @@ Content Generator Module: 1 Groq API call per article, intelligence-grade output
 """
 
 import os
+import groq_model  # picks a Groq model that is still offered
 import re
 import json
 import time
@@ -26,7 +27,7 @@ logger = logging.getLogger("techbrief.generator")
 # ── Config ─────────────────────────────────────────────────────────────────
 GROQ_API_KEY  = os.environ.get("GROQ_API_KEY", "")
 GROQ_URL      = "https://api.groq.com/openai/v1/chat/completions"
-MODEL         = "llama3-70b-8192"
+MODEL         = "see groq_model.py"
 DAILY_API_CAP = int(os.environ.get("GROQ_DAILY_CAP", "50"))
 MIN_SCORE     = 60  # Only retry if score < this (hard fail threshold)
 
@@ -43,12 +44,12 @@ def _groq_call(system: str, user: str, max_tokens: int = 2000) -> tuple[str, dic
         raise EnvironmentError("GROQ_API_KEY not set")
 
     payload = {
-        "model": MODEL,
+        "model": groq_model.model(),
         "messages": [
             {"role": "system", "content": system},
             {"role": "user",   "content": user},
         ],
-        "max_tokens": max_tokens,
+        **groq_model.tokens(max_tokens),
         "temperature": 0.75,
         "top_p": 0.95,
     }

@@ -34,7 +34,7 @@ def test_order_and_fallback():
     f = Fake({'groq': (429, 'limit'), 'cloudflare': ok('hello')})
     r = llm.Chain(ENV, f).chat([{'role': 'user', 'content': 'x'}])
     assert r['provider'] == 'cloudflare' and r['text'] == 'hello'
-    assert 'groq: HTTP 429' in r['tried']
+    assert any(x.startswith('groq: HTTP 429') for x in r['tried'])
 
 
 def test_down_provider_skipped_for_rest_of_run():

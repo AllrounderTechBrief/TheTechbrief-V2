@@ -17,6 +17,7 @@ GitHub Actions: secret is injected automatically via ${{ secrets.GROQ_API_KEY }}
 """
 
 import os
+import groq_model  # picks a Groq model that is still offered
 import re
 import sys
 import json
@@ -38,7 +39,7 @@ ARTICLES_JSON = DATA_DIR / "generated_articles.json"
 # ─── Config ───────────────────────────────────────────────────────────────────
 GROQ_API_KEY  = os.environ.get("GROQ_API_KEY", "")
 GROQ_URL      = "https://api.groq.com/openai/v1/chat/completions"
-MODEL         = "llama3-70b-8192"
+MODEL         = "see groq_model.py"
 SITE_URL      = "https://www.thetechbrief.net"
 GA_TAG        = "G-YCJEGDPW7G"
 AUTHOR        = "The Tech Brief Editorial Team"
@@ -330,12 +331,12 @@ def call_groq(user_prompt: str, retries: int = 3) -> str | None:
                     "Content-Type":  "application/json",
                 },
                 json={
-                    "model":       MODEL,
+                    "model": groq_model.model(),
                     "messages":    [
                         {"role": "system", "content": SYSTEM_PROMPT},
                         {"role": "user",   "content": user_prompt},
                     ],
-                    "max_tokens":  1800,
+                    **groq_model.tokens(1800),
                     "temperature": 0.72,
                     "top_p":       0.9,
                 },

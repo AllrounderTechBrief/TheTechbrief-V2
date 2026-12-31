@@ -11,6 +11,7 @@ The trending-loader.js reads this file and renders full expandable articles.
 """
 
 import os, sys, json, re, time, random, hashlib, requests
+import groq_model  # picks a Groq model that is still offered
 import feedparser
 from datetime import datetime, timezone
 from pathlib import Path
@@ -21,7 +22,7 @@ CACHE_FILE   = ROOT / "data" / "trending_cache.json"
 
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 GROQ_URL     = "https://api.groq.com/openai/v1/chat/completions"
-MODEL        = "llama3-70b-8192"
+MODEL        = "see groq_model.py"
 SITE_URL     = "https://www.thetechbrief.net"
 
 # Top RSS feeds per category — diverse mix for trending
@@ -174,12 +175,12 @@ Rules:
                 GROQ_URL,
                 headers={"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"},
                 json={
-                    "model": MODEL,
+                    "model": groq_model.model(),
                     "messages": [
                         {"role": "system", "content": system},
                         {"role": "user",   "content": user},
                     ],
-                    "max_tokens": 1200,
+                    **groq_model.tokens(1200),
                     "temperature": 0.72,
                 },
                 timeout=45,

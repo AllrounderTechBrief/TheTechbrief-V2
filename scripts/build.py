@@ -38,6 +38,7 @@ GROQ OPTIMISATION RULES (from editorial brief):
 """
 
 import os, json, re, time, hashlib, requests
+import groq_model  # picks a Groq model that is still offered
 import feedparser
 from bs4 import BeautifulSoup
 from slugify import slugify as _slugify
@@ -233,7 +234,7 @@ def _groq_post(system: str, user: str, max_tokens: int = 500) -> str | None:
             resp = requests.post(
                 GROQ_URL,
                 headers={'Authorization': f'Bearer {GROQ_API_KEY}', 'Content-Type': 'application/json'},
-                json={'model': MODEL, 'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}], 'max_tokens': max_tokens, 'temperature': 0.72},
+                json={'model': groq_model.model(), 'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}], **groq_model.tokens(max_tokens), 'temperature': 0.72},
                 timeout=45,
             )
             resp.raise_for_status()

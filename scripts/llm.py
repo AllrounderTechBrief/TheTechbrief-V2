@@ -11,8 +11,6 @@ import os
 import pathlib
 import re
 import sys
-import urllib.error
-import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 USAGE = ROOT / 'data' / 'newsroom' / 'llm_usage.json'
@@ -48,12 +46,10 @@ def providers(env=None):
 
 
 def _http(url, headers, body, timeout):
-    req = urllib.request.Request(url, data=body, headers=headers, method='POST')
+    import requests  # urllib's default User-Agent is refused (HTTP 403) by some AI hosts
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status, r.read().decode('utf-8', 'replace')
-    except urllib.error.HTTPError as e:
-        return e.code, e.read().decode('utf-8', 'replace')[:300]
+        r = requests.post(url, data=body, headers={'User-Agent': 'TheTechBrief/1.0 (+https://www.thetechbrief.net)', **headers}, timeout=timeout)
+        return r.status_code, r.text if r.status_code == 200 else r.text[:300]
     except Exception as e:
         return 0, str(e)[:300]
 
@@ -103,7 +99,8 @@ class Chain:
             usage['counts'][n] = usage['counts'].get(n, 0) + 1
             _save_usage(usage)
             if status != 200:
-                tried.append(f'{n}: HTTP {status}')
+                why = re.sub(r'\s+', ' ', re.sub(r'(gsk|sk|key)[-_][A-Za-z0-9_-]{8,}', '[key]', text or ''))[:160]
+                tried.append(f'{n}: HTTP {status} {why}'.strip())
                 if status in (0, 401, 403, 404, 429) or status >= 500:
                     self.down.add(n)
                 continue
@@ -124,7 +121,9 @@ class Chain:
                     continue
                 return {'data': data, 'text': content, 'provider': n, 'model': p['model'], 'tried': tried}
             return {'text': content, 'provider': n, 'model': p['model'], 'tried': tried}
-        return {'text': None, 'provider': None, 'model': None, 'tried': tried or ['no AI provider configured']}
+        if not tried:
+            tried = ['all AI providers already failed in this run'] if self.list else ['no AI provider configured']
+        return {'text': None, 'provider': None, 'model': None, 'tried': tried}
 
 
 def check(env=None, transport=None):
