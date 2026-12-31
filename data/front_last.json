@@ -1,84 +1,27 @@
 {
 "lead": [
 {
-"title": "G Hines v RSC Norfolk Ltd: 6001249/2026",
-"url": "https://www.gov.uk/employment-tribunal-decisions/g-hines-v-rsc-norfolk-ltd-6001249-slash-2026",
-"ts": 1798710740,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 5.0,
-"name": "gov.uk",
-"summary": null
-}
-],
-"top": [
-{
-"title": "Transparency data: SLC Board meeting minutes 2026",
-"url": "https://www.gov.uk/government/publications/slc-board-meeting-minutes-2026",
-"ts": 1798710492,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.992345679012345,
-"name": "gov.uk",
-"summary": null
-},
-{
 "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
 "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
 "ts": 1798632000,
 "section": "ai",
 "site": "nist.gov",
 "also": [],
-"score": 2.569753086419753,
+"score": 4.488888888888889,
 "name": "nist.gov",
-"summary": null
-},
-{
-"title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
-"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
-"ts": 1797854400,
-"section": "ai",
-"site": "ftc.gov",
-"also": [],
-"score": 1,
-"name": "ftc.gov",
 "summary": null
 }
 ],
-"ai": [
+"top": [
 {
-"title": "M Kwesie v Willowbrook Healthcare Ltd: 6015000/2025",
-"url": "https://www.gov.uk/employment-tribunal-decisions/m-kwesie-v-willowbrook-healthcare-ltd-6015000-slash-2025",
-"ts": 1798709829,
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
 "section": "ai",
-"site": "gov.uk",
+"site": "nist.gov",
 "also": [],
-"score": 4.971882716049382,
-"name": "gov.uk",
-"summary": null
-},
-{
-"title": "Unclaimed estates list",
-"url": "https://www.gov.uk/government/statistical-data-sets/unclaimed-estates-list",
-"ts": 1798709747,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.969351851851852,
-"name": "gov.uk",
-"summary": null
-},
-{
-"title": "Mr N Aslam v Home Office: 6015293/2024",
-"url": "https://www.gov.uk/employment-tribunal-decisions/mr-n-aslam-v-home-office-6015293-slash-2024",
-"ts": 1798709732,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.968888888888889,
-"name": "gov.uk",
+"score": 1.822222222222222,
+"name": "nist.gov",
 "summary": null
 },
 {
@@ -92,6 +35,19 @@
 "name": "canada.ca",
 "summary": null
 },
+{
+"title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+"ts": 1797940800,
+"section": "ai",
+"site": "ftc.gov",
+"also": [],
+"score": 1,
+"name": "ftc.gov",
+"summary": null
+}
+],
+"ai": [
 {
 "title": "Minister Joly announces appointment of new Chief Statistician of Canada and reappointments to Canadian Statistics Advisory Council",
 "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html",
@@ -115,25 +71,14 @@
 "summary": null
 },
 {
-"title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
-"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
-"ts": 1797940800,
+"title": "Joshua Kutryk will head outside the International Space Station for a third time",
+"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
+"ts": 1798034952,
 "section": "ai",
-"site": "ftc.gov",
+"site": "canada.ca",
 "also": [],
 "score": 1,
-"name": "ftc.gov",
-"summary": null
-},
-{
-"title": "Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products",
-"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
-"ts": 1797940800,
-"section": "ai",
-"site": "ftc.gov",
-"also": [],
-"score": 1,
-"name": "ftc.gov",
+"name": "canada.ca",
 "summary": null
 }
 ],
@@ -147,18 +92,18 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 2.080864197530864,
+"score": 4.0,
 "name": "NASA",
 "summary": null
 },
 {
-"title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-"url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-"ts": 1797883020,
+"title": "Dramatic, Colorful Scene in Orion A",
+"url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
+"ts": 1798557900,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 0,
+"score": 1.2018518518518517,
 "name": "NASA",
 "summary": null
 }
@@ -169,216 +114,81 @@
 "enterprise": [],
 "stream": [
 {
-"title": "M Kwesie v Willowbrook Healthcare Ltd: 6015000/2025",
-"url": "https://www.gov.uk/employment-tribunal-decisions/m-kwesie-v-willowbrook-healthcare-ltd-6015000-slash-2025",
-"ts": 1798709829,
-"section": "ai",
-"site": "gov.uk",
+"title": "Snowy Chicago",
+"url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+"ts": 1798648560,
+"section": "space",
+"site": "nasa.gov",
 "also": [],
-"score": 4.971882716049382,
-"name": "gov.uk",
+"score": 4.0,
+"name": "NASA",
 "summary": null
 },
 {
-"title": "Unclaimed estates list",
-"url": "https://www.gov.uk/government/statistical-data-sets/unclaimed-estates-list",
-"ts": 1798709747,
-"section": "ai",
-"site": "gov.uk",
+"title": "Dramatic, Colorful Scene in Orion A",
+"url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
+"ts": 1798557900,
+"section": "space",
+"site": "nasa.gov",
 "also": [],
-"score": 4.969351851851852,
-"name": "gov.uk",
+"score": 1.2018518518518517,
+"name": "NASA",
 "summary": null
 },
 {
-"title": "Mr N Aslam v Home Office: 6015293/2024",
-"url": "https://www.gov.uk/employment-tribunal-decisions/mr-n-aslam-v-home-office-6015293-slash-2024",
-"ts": 1798709732,
-"section": "ai",
-"site": "gov.uk",
+"title": "Webb Telescope Brings Hidden Stars to Light",
+"url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+"ts": 1798471980,
+"section": "space",
+"site": "nasa.gov",
 "also": [],
-"score": 4.968888888888889,
-"name": "gov.uk",
+"score": 0,
+"name": "NASA"
+},
+{
+"title": "Christmas in Low Earth Orbit",
+"url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+"ts": 1798041300,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 0,
+"name": "NASA"
+},
+{
+"title": "Joshua Kutryk will head outside the International Space Station for a third time",
+"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
+"ts": 1798034952,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
 "summary": null
 },
 {
-"title": "Correspondence: Edition 10: Making Tax Digital for Income Tax — software developer newsletter",
-"url": "https://www.gov.uk/government/publications/edition-10-making-tax-digital-for-income-tax-software-developer-newsletter",
-"ts": 1798709719,
-"section": "ai",
-"site": "gov.uk",
+"title": "Space Out in the Large Magellanic Cloud",
+"url": "https://www.nasa.gov/image-detail/lmc-bar/",
+"ts": 1797955020,
+"section": "space",
+"site": "nasa.gov",
 "also": [],
-"score": 4.968487654320988,
-"name": "gov.uk"
+"score": 0,
+"name": "NASA"
 },
 {
-"title": "Mr N Gohel v Advanced Plastic Technology Ltd: 6013136/2025",
-"url": "https://www.gov.uk/employment-tribunal-decisions/mr-n-gohel-v-advanced-plastic-technology-ltd-6013136-slash-2025",
-"ts": 1798709578,
-"section": "ai",
-"site": "gov.uk",
+"title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+"url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+"ts": 1797883020,
+"section": "space",
+"site": "nasa.gov",
 "also": [],
-"score": 4.964135802469135,
-"name": "gov.uk"
-},
-{
-"title": "Guidance: Register of licensed sponsors: students",
-"url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-"ts": 1798709439,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.9598456790123455,
-"name": "gov.uk"
-},
-{
-"title": "Notice: Kier Integrated Services Limited (NPS/WR/048404): application made to abstract water",
-"url": "https://www.gov.uk/government/publications/kier-integrated-services-limited-npswr048404-application-made-to-abstract-water",
-"ts": 1798709403,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.958734567901235,
-"name": "gov.uk"
+"score": 0,
+"name": "NASA"
 }
 ],
 "by_section": {
 "ai": [
-{
-"title": "G Hines v RSC Norfolk Ltd: 6001249/2026",
-"url": "https://www.gov.uk/employment-tribunal-decisions/g-hines-v-rsc-norfolk-ltd-6001249-slash-2026",
-"ts": 1798710740,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 5.0,
-"name": "gov.uk",
-"summary": null
-},
-{
-"title": "Transparency data: SLC Board meeting minutes 2026",
-"url": "https://www.gov.uk/government/publications/slc-board-meeting-minutes-2026",
-"ts": 1798710492,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.992345679012345,
-"name": "gov.uk",
-"summary": null
-},
-{
-"title": "M Kwesie v Willowbrook Healthcare Ltd: 6015000/2025",
-"url": "https://www.gov.uk/employment-tribunal-decisions/m-kwesie-v-willowbrook-healthcare-ltd-6015000-slash-2025",
-"ts": 1798709829,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.971882716049382,
-"name": "gov.uk",
-"summary": null
-},
-{
-"title": "Unclaimed estates list",
-"url": "https://www.gov.uk/government/statistical-data-sets/unclaimed-estates-list",
-"ts": 1798709747,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.969351851851852,
-"name": "gov.uk",
-"summary": null
-},
-{
-"title": "Mr N Aslam v Home Office: 6015293/2024",
-"url": "https://www.gov.uk/employment-tribunal-decisions/mr-n-aslam-v-home-office-6015293-slash-2024",
-"ts": 1798709732,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.968888888888889,
-"name": "gov.uk",
-"summary": null
-},
-{
-"title": "Correspondence: Edition 10: Making Tax Digital for Income Tax — software developer newsletter",
-"url": "https://www.gov.uk/government/publications/edition-10-making-tax-digital-for-income-tax-software-developer-newsletter",
-"ts": 1798709719,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.968487654320988,
-"name": "gov.uk"
-},
-{
-"title": "Mr N Gohel v Advanced Plastic Technology Ltd: 6013136/2025",
-"url": "https://www.gov.uk/employment-tribunal-decisions/mr-n-gohel-v-advanced-plastic-technology-ltd-6013136-slash-2025",
-"ts": 1798709578,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.964135802469135,
-"name": "gov.uk"
-},
-{
-"title": "Guidance: Register of licensed sponsors: students",
-"url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-"ts": 1798709439,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.9598456790123455,
-"name": "gov.uk"
-},
-{
-"title": "Notice: Kier Integrated Services Limited (NPS/WR/048404): application made to abstract water",
-"url": "https://www.gov.uk/government/publications/kier-integrated-services-limited-npswr048404-application-made-to-abstract-water",
-"ts": 1798709403,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.958734567901235,
-"name": "gov.uk"
-},
-{
-"title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
-"url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
-"ts": 1798709403,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.958734567901235,
-"name": "gov.uk"
-},
-{
-"title": "High consequence infectious disease: country specific risk",
-"url": "https://www.gov.uk/guidance/high-consequence-infectious-disease-country-specific-risk",
-"ts": 1798709403,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.958734567901235,
-"name": "gov.uk"
-},
-{
-"title": "Research: Outbreaks under monitoring in 2026",
-"url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
-"ts": 1798709403,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.958734567901235,
-"name": "gov.uk"
-},
-{
-"title": "G Leonard v MWS Solids Ltd (dissolved): 6000717/2025",
-"url": "https://www.gov.uk/employment-tribunal-decisions/g-leonard-v-mws-solids-ltd-dissolved-6000717-slash-2025",
-"ts": 1798709386,
-"section": "ai",
-"site": "gov.uk",
-"also": [],
-"score": 4.95820987654321,
-"name": "gov.uk"
-},
 {
 "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
 "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
@@ -386,8 +196,74 @@
 "section": "ai",
 "site": "nist.gov",
 "also": [],
-"score": 2.569753086419753,
+"score": 4.488888888888889,
 "name": "nist.gov",
+"summary": null
+},
+{
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
+"section": "ai",
+"site": "nist.gov",
+"also": [],
+"score": 1.822222222222222,
+"name": "nist.gov",
+"summary": null
+},
+{
+"title": "Joshua Kutryk will head outside the International Space Station for a third time",
+"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
+"ts": 1798034952,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
+"summary": null
+},
+{
+"title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+"ts": 1797940800,
+"section": "ai",
+"site": "ftc.gov",
+"also": [],
+"score": 1,
+"name": "ftc.gov",
+"summary": null
+},
+{
+"title": "Government of Canada appoints Isabelle T. Jacques as Commissioner of Competition",
+"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-appoints-isabelle-t-jacques-as-commissioner-of-competition.html",
+"ts": 1797880436,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
+"summary": null
+},
+{
+"title": "Minister Joly announces appointment of new Chief Statistician of Canada and reappointments to Canadian Statistics Advisory Council",
+"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html",
+"ts": 1797880326,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
+"summary": null
+},
+{
+"title": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
+"url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
+"ts": 1797867010,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
 "summary": null
 }
 ],
@@ -406,7 +282,7 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 2.080864197530864,
+"score": 4.0,
 "name": "NASA",
 "summary": null
 },
@@ -417,8 +293,9 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 0,
-"name": "NASA"
+"score": 1.2018518518518517,
+"name": "NASA",
+"summary": null
 },
 {
 "title": "Webb Telescope Brings Hidden Stars to Light",
@@ -458,8 +335,7 @@
 "site": "nasa.gov",
 "also": [],
 "score": 0,
-"name": "NASA",
-"summary": null
+"name": "NASA"
 }
 ]
 }

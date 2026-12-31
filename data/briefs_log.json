@@ -1,0 +1,55 @@
+{
+ "at": 1798715564,
+ "made": 0,
+ "candidates": 16,
+ "feeds": {
+  "9to5Mac": 30,
+  "9to5Google": 30,
+  "The Verge": 10,
+  "Engadget": 20,
+  "Ars Technica": 15,
+  "Electrek": 30,
+  "BleepingComputer": 15,
+  "The Register": 20,
+  "Android Authority": 30,
+  "TechCrunch": 20,
+  "MIT Technology Review": 6,
+  "WIRED": 26,
+  "UK Department for Science, Innovation and Technology": 0,
+  "UK AI Security Institute": 0,
+  "UK Space Agency": 1,
+  "European Commission, Digital Strategy": 0,
+  "NIST": 1,
+  "arXiv (cs.AI)": 30,
+  "OpenAI": 0,
+  "Apple Newsroom": 0,
+  "Google": 4,
+  "Microsoft": 0,
+  "NVIDIA": 0,
+  "Samsung Newsroom": 2,
+  "GitHub": 3,
+  "Cloudflare": 0
+ },
+ "skipped": [
+  {
+   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "source": "nist_news",
+   "skipped": "fact step failed: groq: HTTP 403"
+  },
+  {
+   "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+   "source": "samsung",
+   "skipped": "fact step failed: no AI provider configured"
+  },
+  {
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "source": "github",
+   "skipped": "fact step failed: no AI provider configured"
+  },
+  {
+   "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+   "source": "samsung",
+   "skipped": "fact step failed: no AI provider configured"
+  }
+ ]
+}
