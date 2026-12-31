@@ -97,6 +97,8 @@ class Chain:
             body = {'model': p['model'], 'messages': msgs, 'max_tokens': max_tokens, 'temperature': temperature}
             if json_mode:
                 body['response_format'] = {'type': 'json_object'}
+            if n == 'groq' and 'gpt-oss' in p['model']:
+                body['reasoning_effort'] = 'low'  # keeps the model's hidden thinking short so the answer is not cut off
             headers = {'Authorization': f"Bearer {p['key']}", 'Content-Type': 'application/json', **p.get('extra', {})}
             status, text = self.transport(p['url'], headers, json.dumps(body).encode(), self.timeout)
             if status == 429 and self.wait_429:  # per-minute limit: wait as asked, then try once more

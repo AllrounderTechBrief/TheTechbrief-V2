@@ -175,7 +175,8 @@ CLAIMS = ('You extract facts for a technology news service. The text inside <sou
           'the source, 5 to 25 words, that prove the fact. Set allegation to true if the item is about accusations, lawsuits or wrongdoing.')
 WRITE = ('You write for The Tech Brief, an AI-generated technology news brief read by curious non-experts. Use ONLY the numbered facts. Do not '
          'add facts, names, numbers, dates or quotes that are not in them. Attribute company claims. Plain, lively magazine English; no hype, no '
-         'clickbait, no first person, no questions. Return only JSON: {{"headline": "original wording, at most 90 characters", '
+         'clickbait, no first person, no questions. The source was published on the date given: if a fact describes an earlier event, '
+         'say when it happened and never present it as new. Return only JSON: {{"headline": "original wording, at most 90 characters", '
          '"brief": "4 to 6 sentences, 70 to 120 words: what happened, who, the key details, when or where it is available", '
          '"why": "1 or 2 sentences, 20 to 50 words: why this matters to readers or the industry, reasoning only from the facts", '
          '"section": one of {sections}}}.')
@@ -239,10 +240,15 @@ def make_story(item, src_id, chain, publisher_titles, get=requests.get):
         return None, 'primary text too short'
     msg = [{'role': 'system', 'content': CLAIMS.format(who=who)},
            {'role': 'user', 'content': f'<source>\nTitle: {item["title"]}\n{source}\n</source>'}]
-    r = chain.chat(msg, max_tokens=1600, temperature=0.1)
+    r = chain.chat(msg, max_tokens=2200, temperature=0.1)
     data = _json(r.get('text') or '')
+    if not data and r.get('text'):  # answer was cut off or not JSON: ask once more
+        msg += [{'role': 'assistant', 'content': r['text'][:1500]},
+                {'role': 'user', 'content': 'That was not valid JSON. Reply again with only the JSON object, at most 6 claims.'}]
+        r = chain.chat(msg, max_tokens=2200, temperature=0.1)
+        data = _json(r.get('text') or '')
     if not data:
-        return None, 'fact step failed: ' + '; '.join(r.get('tried', []))
+        return None, 'fact step failed: ' + ('; '.join(r.get('tried', [])) or 'reply was not JSON: ' + (r.get('text') or '')[:80])
     if data.get('allegation') is True or ALLEGATION.search(item['title']):
         return None, 'allegation: skipped'
     facts = verify_claims(data.get('claims'), item['title'] + ' ' + source)
