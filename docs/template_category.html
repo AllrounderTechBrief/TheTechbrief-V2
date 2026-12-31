@@ -171,7 +171,7 @@
     <div class="intel-grid">
       {% for art in editorial_articles %}
       <article class="intel-card" data-cat="{{ page_slug | replace('-updates','') | replace('-tech','') | replace('-gadgets','') | replace('mobile-','mobile') }}">
-        <span class="intel-badge">Editorial</span>
+        <span class="intel-badge">AI explainer</span>
         <h3><a href="{{ art.url }}">{{ art.title }}</a></h3>
         <p>{{ art.summary[:120] }}{% if art.summary|length > 120 %}…{% endif %}</p>
         <div class="intel-footer">
