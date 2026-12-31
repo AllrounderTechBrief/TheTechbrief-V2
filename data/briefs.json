@@ -55,6 +55,61 @@
 }
 ],
 "score": 8.02
+},
+{
+"id": "a2a1b4eb5669",
+"slug": "2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw",
+"headline": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
+"brief": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
+"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
+"section": "security",
+"ts": 1798560000,
+"facts": [
+{
+"fact": "Anthropic announced in April 2026 that its Mythos model found a serious vulnerability in OpenBSD.",
+"evidence": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD"
+},
+{
+"fact": "Niels Provos committed TCP selective and forward acknowledgements to OpenBSD in November 1998.",
+"evidence": "from November 1998, was his own commit adding TCP selective and forward acknowledgements."
+},
+{
+"fact": "The vulnerability remained undiscovered for 27 years.",
+"evidence": "The bug sat undiscovered for 27 years"
+},
+{
+"fact": "Niels Provos co‑created the bcrypt password‑hashing algorithm.",
+"evidence": "He co-created bcrypt, helped build Google Safe Browsing"
+},
+{
+"fact": "He later led security at Stripe.",
+"evidence": "and later led security at Stripe."
+},
+{
+"fact": "While at the University of Michigan, Provos designed bcrypt with David Mazières.",
+"evidence": "While at Michigan, Niels designed bcrypt with David Mazières."
+},
+{
+"fact": "bcrypt is still used almost everywhere today.",
+"evidence": "bcrypt is still in use “almost everywhere.”"
+},
+{
+"fact": "OpenBSD developers held an in‑person get‑together in Calgary in 1999 at Theo de Raadt’s home.",
+"evidence": "including one in Calgary in 1999 , hosted at the home of OpenBSD founder Theo de Raadt."
+}
+],
+"primary": {
+"name": "GitHub",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"model": "openai/gpt-oss-120b",
+"provider": "groq",
+"created": 1798717772,
+"also": [],
+"score": 3.17
 }
 ]
 }

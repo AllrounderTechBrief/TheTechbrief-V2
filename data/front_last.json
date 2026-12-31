@@ -28,6 +28,26 @@
 ],
 "top": [
 {
+"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
+"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
+"ts": 1798560000,
+"section": "security",
+"site": "blog.github.com",
+"name": "The Tech Brief",
+"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
+"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
+"ours": true,
+"primary": {
+"name": "GitHub",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [],
+"score": 103.17
+},
+{
 "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
 "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
 "ts": 1798632000,
@@ -47,17 +67,6 @@
 "also": [],
 "score": 1,
 "name": "canada.ca",
-"summary": null
-},
-{
-"title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
-"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
-"ts": 1797940800,
-"section": "ai",
-"site": "ftc.gov",
-"also": [],
-"score": 1,
-"name": "ftc.gov",
 "summary": null
 }
 ],
@@ -93,6 +102,17 @@
 "also": [],
 "score": 1,
 "name": "canada.ca",
+"summary": null
+},
+{
+"title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+"ts": 1797940800,
+"section": "ai",
+"site": "ftc.gov",
+"also": [],
+"score": 1,
+"name": "ftc.gov",
 "summary": null
 },
 {
@@ -318,6 +338,26 @@
 }
 ],
 "score": 108.02
+},
+{
+"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
+"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
+"ts": 1798560000,
+"section": "security",
+"site": "blog.github.com",
+"name": "The Tech Brief",
+"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
+"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
+"ours": true,
+"primary": {
+"name": "GitHub",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [],
+"score": 103.17
 }
 ],
 "gadgets": [],
