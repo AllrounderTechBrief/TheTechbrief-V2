@@ -1,8 +1,8 @@
 {
- "run_at": "2026-12-31T13:00:49.663914Z",
+ "run_at": "2026-12-31T19:00:51.064138Z",
  "sources": 23,
  "new": 0,
- "skipped": 20,
+ "skipped": 1,
  "errors": [
   {
    "source": "jpl_news",
@@ -16,204 +16,14 @@
  "stories": [
   {
    "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/dsit-workforce-management-information-november-2026",
-   "title": "Transparency data: DSIT: workforce management information, November 2026",
-   "source_published": "2026-12-31T12:00:17Z",
+   "url": "https://www.gov.uk/government/publications/life-sciences-healthcare-goals",
+   "title": "Notice: Life Sciences Healthcare Goals",
+   "source_published": "2026-12-31T15:43:28Z",
    "licence": "OGL-3.0",
    "handling": "article_candidate",
    "status": "skipped",
    "skip_reason": "not technology",
-   "score": 0.3333333333333333
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/cyber-resilience-pledge-list-of-signatories",
-   "title": "Guidance: Cyber Resilience Pledge - list of signatories",
-   "source_published": "2026-12-21T12:12:08Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/guidance/telecommunications-modernisation-connectivity-timeline",
-   "title": "Telecommunications Modernisation: Connectivity Timeline",
-   "source_published": "2026-12-21T09:00:41Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
-   "title": "Data Use and Access Act 2025: plans for commencement",
-   "source_published": "2026-12-18T17:15:17Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/premises-contracted-and-built-project-gigabit-contracts",
-   "title": "Transparency data: Premises contracted and built, Project Gigabit contracts",
-   "source_published": "2026-12-18T16:30:02Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/dsit-senior-officials-business-expenses-and-hospitality-july-to-september-2026",
-   "title": "Transparency data: DSIT: senior officials’ business expenses and hospitality: July to September 2026",
-   "source_published": "2026-12-17T12:04:13Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
-   "title": "Research: ​​Evaluation of the 5G Testbeds and Trials programme​",
-   "source_published": "2026-12-17T11:32:56Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
-   "title": "Transparency data: DSIT: business appointment rules advice 2026",
-   "source_published": "2026-12-15T16:00:12Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/dsit-spending-over-25000-in-2026",
-   "title": "Transparency data: DSIT spending over £25,000 in 2026",
-   "source_published": "2026-12-15T16:00:09Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/guidance/preparing-for-the-2g-switch-off-mobile-phones-and-smart-devices",
-   "title": "Preparing for the 2G switch-off: mobile phones and smart devices",
-   "source_published": "2026-12-10T16:32:39Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/guidance/commercial-innovation-hub",
-   "title": "Commercial Innovation Hub",
-   "source_published": "2026-12-10T15:26:43Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/estimate-of-data-centre-capacity-great-britain-2024",
-   "title": "Research: Estimate of Data Centre Capacity: Great Britain 2024",
-   "source_published": "2026-12-09T11:34:22Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries",
-   "title": "Transparency data: GDS Responsible AI Advisory Panel: meeting summaries",
-   "source_published": "2026-12-04T09:30:01Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/digital-inclusion-for-connection-digital-inclusion-for-disabled-adults",
-   "title": "Research: Digital inclusion for connection: digital inclusion for disabled adults",
-   "source_published": "2026-12-02T12:25:59Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-regional-gross-value-added-2010-to-2024",
-   "title": "Accredited official statistics: Economic Estimates: Digital Sector Regional Gross Value Added (2010 to 2024)",
-   "source_published": "2026-11-26T09:30:18Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/dsit-workforce-management-information-october-2026",
-   "title": "Transparency data: DSIT: workforce management information, October 2026",
-   "source_published": "2026-11-25T13:58:14Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/statistical-data-sets/cyber-essentials-management-information",
-   "title": "Cyber Essentials management information",
-   "source_published": "2026-11-25T10:00:03Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/consultations/legislative-proposals-to-address-broadband-rollout-in-leasehold-flats",
-   "title": "Legislative proposals to address broadband rollout in leasehold flats",
-   "source_published": "2026-11-24T11:54:25Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/digital-inclusion-innovation-fund-evaluation-report",
-   "title": "Policy paper: Digital Inclusion Innovation Fund: evaluation report",
-   "source_published": "2026-11-24T00:01:02Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
-  },
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/uk-software-market-analysis",
-   "title": "Research: UK software market analysis",
-   "source_published": "2026-11-18T16:25:41Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "older than 3 days"
+   "score": 0.0
   }
  ],
  "publish": "none (Part 2: discovery only)"
