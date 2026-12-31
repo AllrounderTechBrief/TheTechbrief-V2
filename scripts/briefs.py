@@ -360,7 +360,7 @@ PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <script type="application/ld+json">{{ ld|safe }}</script></head><body>
 <header class="mast"><div class="wrap"><a class="brand" href="../">The Tech Brief</a></div></header>
 <main class="wrap story" style="max-width:760px;padding:28px 20px 60px">
-<p class="ai-note">AI-generated news brief · facts from {{ s.primary.name }} · not reviewed by a human editor</p>
+<p class="ai-note">AI-generated news brief · Source: {{ s.primary.name }} · not reviewed by a human editor</p>
 <h1 style="font-size:clamp(30px,4vw,48px);line-height:1.05;letter-spacing:-.03em;margin:10px 0 14px">{{ s.headline }}</h1>
 <p class="meta"><time datetime="{{ iso }}">{{ when }}</time></p>
 <p class="sum" style="font-size:19px">{{ s.brief }}</p>

@@ -1038,14 +1038,10 @@ def build_home(editorial_articles: list, all_category_cards: dict):
 # SITEMAP
 # ══════════════════════════════════════════════════════════════════════════════
 
-def build_sitemap(editorial_articles: list, rss_slugs: list):
+def build_sitemap(editorial_articles: list, rss_slugs: list, desk_urls: list = ()):
     today = today_str()
     static = [
-        ('','hourly','1.0'), ('ai-news.html','hourly','0.9'),
-        ('broadcast-tech.html','hourly','0.9'), ('enterprise-tech.html','hourly','0.9'),
-        ('cybersecurity-updates.html','hourly','0.9'), ('mobile-gadgets.html','hourly','0.9'),
-        ('consumer-tech.html','hourly','0.9'), ('gaming.html','hourly','0.9'),
-        ('evs-automotive.html','hourly','0.9'), ('startups-business.html','hourly','0.9'),
+        ('','hourly','1.0'),
         ('how-to.html','monthly','0.9'), ('about.html','monthly','0.8'),
         ('contact.html','monthly','0.7'), ('legal/privacy.html','yearly','0.5'),
         ('legal/terms.html','yearly','0.5'), ('legal/disclaimer.html','yearly','0.4'),
@@ -1068,6 +1064,8 @@ def build_sitemap(editorial_articles: list, rss_slugs: list):
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', '']
     for path, freq, pri in static:
         lines.append(u(f'{SITE_URL}/{path}' if path else f'{SITE_URL}/', today, freq, pri))
+    for path, lastmod in desk_urls:
+        lines.append(u(f'{SITE_URL}/{path}', lastmod, 'daily' if path.endswith('.html') and '/' not in path else 'monthly', '0.9' if '/' not in path else '0.8'))
     lines.append('')
     for path, lastmod in fixed:
         lines.append(u(f'{SITE_URL}/{path}', lastmod, 'monthly', '0.8'))
@@ -1123,12 +1121,9 @@ def main():
         print('Building trending section…')
         build_trending()
 
-    print(f'Building {len(FEEDS)} category pages…')
-    all_category_cards = {}
-    for cat, urls in FEEDS.items():
-        print(f'  [{cat}]')
-        cards = build_category(cat, urls, editorial_articles, cache, rewrites_done)
-        all_category_cards[cat] = cards
+    print('Building the 7 desks…')
+    import desks
+    DESK_ITEMS = desks.build(editorial_articles)
 
     rss_slugs = [
         os.path.splitext(f)[0]
@@ -1137,10 +1132,10 @@ def main():
     ] if os.path.isdir(RSS_ARTICLES_OUT) else []
 
     print('Building homepage…')
-    front_page.render_home(FRONT, editorial_articles)
+    front_page.render_home(FRONT, editorial_articles, desk_items=DESK_ITEMS)
 
     print('Building sitemap…')
-    build_sitemap(editorial_articles, rss_slugs)
+    build_sitemap(editorial_articles, rss_slugs, desks.sitemap_urls(DESK_ITEMS))
 
     front_page.privacy_pass(SITE_OUT)
 
@@ -1152,7 +1147,7 @@ def main():
     print(f'   Cache entries         : {len(cache)}')
     print(f'   Article pages         : {len(rss_slugs)}')
     print(f'   Editorial articles    : {len(editorial_articles)}')
-    print(f'   Category pages        : {len(FEEDS)}')
+    print(f'   Desk pages            : 7')
 
 
 if __name__ == '__main__':

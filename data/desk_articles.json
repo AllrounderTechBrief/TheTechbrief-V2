@@ -1,0 +1,280 @@
+{
+ "note": "Desk stories. Facts only from the primary source linked in each item. Written by AI, not reviewed by a human editor.",
+ "stories": [
+  {
+   "slug": "claude-opus-5-6-sonnet-5-6-released",
+   "desk": "ai",
+   "date": "2026-12-21",
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+   "dek": "The new models target long coding jobs and everyday professional work; Sonnet 5.6 also reaches the Free plan.",
+   "body": [
+    "Anthropic made two new models generally available on 21 December 2026: Claude Opus 5.6 and Claude Sonnet 5.6. According to the company's changelog, both are in the Claude apps and Claude Code on paid plans, and Sonnet 5.6 is also offered on the Free plan.",
+    "Anthropic describes Opus 5.6 as able to work for hours with little steering on complex jobs, giving examples such as auditing a large codebase or tracing an outage. It says the model is also better at reading charts, diagrams and 3D designs. Sonnet 5.6 is aimed at everyday coding and office work such as bug fixes, reports and forms.",
+    "Developers can call the models as claude-opus-5-6 and claude-sonnet-5-6. Token prices stay the same as for Opus 5.5 and Sonnet 5.5, and the models are also listed on AWS, Google Cloud and Microsoft Foundry. For Enterprise organisations the models start switched off until an owner enables them.",
+    "The changelog also lists behaviour changes developers should check: structured outputs no longer guarantee a schema match, thinking summaries no longer stream, and thinking is always on in Sonnet 5.6."
+   ],
+   "why": "Teams already on Claude get stronger models without a price change, but the listed API behaviour changes mean existing integrations should be re-tested before switching.",
+   "source": {
+    "name": "Claude changelog (Anthropic)",
+    "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+   },
+   "keywords": [
+    "Claude Opus 5.6",
+    "Anthropic AI model",
+    "Claude Sonnet 5.6",
+    "AI model release",
+    "Claude API"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "Claude"
+  },
+  {
+   "slug": "openai-gpt-6-3-astra-launch",
+   "desk": "ai",
+   "date": "2026-12-11",
+   "title": "OpenAI launches GPT-6.3 Astra with a persistent mode and native audio and video",
+   "dek": "The flagship model rolls out in ChatGPT and Codex for paid plans, with API prices kept at GPT-6.2 Astra levels.",
+   "body": [
+    "OpenAI has introduced GPT-6.3 Astra, the newest model in its Astra flagship line. The company's announcement says it is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and is available in the API as gpt-6.3-astra. OpenAI's release listings date the launch to 11 December 2026.",
+    "A new persistent mode in Codex and the Responses API lets the model keep working on one request for hours, in some cases more than a day. OpenAI reports that in its own evaluations, allowing up to 24 hours per problem lifted scores on open maths research problems from 67.3% to 78.5%.",
+    "OpenAI says the model now handles sound directly rather than only through transcripts, and can perceive motion in video. It is also raising GPT-6.3 Astra usage for ChatGPT Plus, Pro and Business to three times the GPT-6.2 Astra allowance, and says API serving is 25% faster.",
+    "API pricing is unchanged at $8 per million input tokens and $40 per million output tokens. OpenAI rates the model at the \"Critical\" level for cybersecurity under its Preparedness Framework and acknowledges its safeguards may sometimes block legitimate security work."
+   ],
+   "why": "Long-running \"persistent\" work and direct audio and video input change what an AI model can be handed in one go, while unchanged prices make it easier for teams to test the upgrade.",
+   "source": {
+    "name": "OpenAI announcement",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   "keywords": [
+    "GPT-6.3 Astra",
+    "OpenAI new model",
+    "AI model update",
+    "ChatGPT update",
+    "persistent mode Codex"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "OpenAI"
+  },
+  {
+   "slug": "cisa-adds-22-exploited-vulnerabilities-december-16",
+   "desk": "security",
+   "date": "2026-12-16",
+   "title": "CISA adds 22 actively exploited flaws to its KEV catalog, from Cisco to Windows",
+   "dek": "The 16 December batch spans firewalls, backup consoles, web frameworks and Windows; all carry evidence of active exploitation.",
+   "body": [
+    "The US Cybersecurity and Infrastructure Security Agency (CISA) added 22 vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on 16 December 2026. CISA adds a flaw to the catalog when it has evidence that attackers are using it.",
+    "The list includes CVE-2026-131524, a heap-based buffer overflow in Cisco Secure Firewall ASA and FTD software; CVE-2026-120017 in SAP NetWeaver AS ABAP; CVE-2026-142383, a path traversal in Fortinet FortiWeb; two Veeam Service Provider Console flaws (CVE-2026-58072 and CVE-2026-58073); CVE-2026-41225 in F5 BIG-IP; and CVE-2026-145705, an out-of-bounds read in Microsoft Windows.",
+    "Older bugs also appear, including CVE-2025-29927 in Vercel Next.js, CVE-2024-38474 in Apache HTTP Server, CVE-2024-3157 in Google Chromium and CVE-2022-0342 in Zyxel firewalls.",
+    "CISA's bulletin points to Binding Operational Directive 26-04, which requires US federal civilian agencies to prioritise fixes for the highest-risk KEV entries on internet-facing systems. CISA encourages all organisations to use similar risk-based prioritisation."
+   ],
+   "why": "A KEV listing means a flaw is being exploited now, so any organisation running these products should treat the vendor patches as urgent rather than routine.",
+   "source": {
+    "name": "CISA bulletin",
+    "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436ab52"
+   },
+   "keywords": [
+    "CISA KEV",
+    "known exploited vulnerabilities",
+    "cybersecurity vulnerabilities",
+    "security updates",
+    "Cisco ASA vulnerability"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "CISA"
+  },
+  {
+   "slug": "cisa-kev-mitel-micollab-acronis-december-18",
+   "desk": "security",
+   "date": "2026-12-18",
+   "title": "Eight Mitel MiCollab flaws and two Acronis Backup bugs join CISA's exploited list",
+   "dek": "CISA's 18 December update adds ten actively exploited vulnerabilities, most of them in Mitel's collaboration software.",
+   "body": [
+    "CISA added ten vulnerabilities to its Known Exploited Vulnerabilities catalog on 18 December 2026, based on evidence of active exploitation.",
+    "Eight of the ten affect Mitel MiCollab, and one of those also affects MiVoice. The weaknesses listed include SQL injection (CVE-2026-146857), several OS command injection flaws (CVE-2026-146859, CVE-2026-146888, CVE-2026-155111 and CVE-2026-155112), hard-coded credentials (CVE-2026-146879), an unrestricted dangerous file upload (CVE-2026-146868) and an input validation flaw that allows privilege escalation (CVE-2026-155117).",
+    "The other two entries are in Acronis Backup: an improper authorisation flaw (CVE-2026-152070) and an OS command injection (CVE-2026-152079)."
+   ],
+   "why": "Collaboration servers and backup systems hold sensitive data and often face the internet, so exploited flaws in them are a common route into company networks.",
+   "source": {
+    "name": "CISA bulletin",
+    "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436f44b"
+   },
+   "keywords": [
+    "Mitel MiCollab vulnerability",
+    "Acronis Backup vulnerability",
+    "CISA KEV",
+    "exploited vulnerabilities",
+    "patch now"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "Mitel"
+  },
+  {
+   "slug": "google-nano-banana-3-gemini-image-editing",
+   "desk": "tools",
+   "date": "2026-12-08",
+   "title": "Google's Nano Banana 3 brings object-level editing and transparent images to Gemini",
+   "dek": "A redesigned image experience in the Gemini app adds style galleries, custom styles and up to 10 images per request for paid tiers.",
+   "body": [
+    "Google released Nano Banana 3 on 8 December 2026, calling it its best image model yet, alongside a redesigned image experience in the Gemini app.",
+    "The update lets people pick out and edit individual objects in a picture and export images with transparent backgrounds, which is useful for stickers and icons. It also adds a template and style gallery, plus custom styles built from reference images, colours and fonts.",
+    "Gemini can now create up to four images at once, or up to ten for Google AI Pro and Ultra subscribers. Google says all Gemini users aged 18 and over can use Nano Banana 3, with limits that depend on the plan. It is available at gemini.google.com/images.",
+    "Every image made with the model carries an invisible SynthID watermark and C2PA Content Credentials, so it can later be checked as AI-generated."
+   ],
+   "why": "Object-level edits and transparent backgrounds move AI image tools closer to everyday design work, and the built-in provenance marks help readers spot AI-made pictures.",
+   "source": {
+    "name": "Google blog",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+   },
+   "keywords": [
+    "Nano Banana 3",
+    "AI image editing tools",
+    "Gemini app",
+    "AI image generator",
+    "SynthID"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "Gemini"
+  },
+  {
+   "slug": "github-copilot-programmatic-tool-calling-preview",
+   "desk": "software",
+   "date": "2026-12-10",
+   "title": "GitHub Copilot can now chain tool calls in one small program, in public preview",
+   "dek": "Programmatic tool calling is off by default and available on all Copilot plans for the CLI, the Copilot app and the SDK.",
+   "body": [
+    "GitHub opened a public preview of programmatic tool calling in Copilot on 10 December 2026. Instead of going back to the model after every tool call, the model can write a short JavaScript program that Copilot runs through a run_program tool, returning only the final result.",
+    "GitHub says this means fewer round trips, less noise in the model's context and lower token use for predictable, multi-step tasks such as looping over items or filtering large outputs.",
+    "The feature works in Copilot CLI 1.0.123 and later, the Copilot app 1.7.0 and later, and the Copilot SDK 2.0.11 and later. It is available on all Copilot plans but is off by default; on Business and Enterprise plans it follows the organisation's existing Copilot policies. In the CLI it is switched on with /settings programmaticToolCalling on.",
+    "Programs run in a restricted JavaScript environment with no direct access to the file system, network or shell beyond Copilot's existing tools, and every call still goes through the usual permission prompts, hooks and sandbox settings."
+   ],
+   "why": "Batching agent steps can make AI coding assistants faster and cheaper to run, while the unchanged permission checks keep developers in control of what the agent does.",
+   "source": {
+    "name": "GitHub changelog",
+    "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+   },
+   "keywords": [
+    "GitHub Copilot",
+    "developer tools",
+    "AI coding tools",
+    "Copilot CLI",
+    "tool calling"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "Copilot"
+  },
+  {
+   "slug": "intel-arc-pro-b65-super-workstation-gpu",
+   "desk": "hardware",
+   "date": "2026-12-03",
+   "title": "Intel launches Arc Pro B65 Super workstation card with 32GB and higher clocks",
+   "dek": "Partner cards raise the graphics clock to 2.75GHz and board power to 260W over the standard Arc Pro B65.",
+   "body": [
+    "Intel announced the Arc Pro B65 Super on 3 December 2026, a workstation graphics card for professional and AI workloads that is sold through Intel's add-in-board partners.",
+    "The card keeps the standard Arc Pro B65's 32GB of GDDR6 memory with up to 608GB/s of bandwidth and 20 Xe2 cores. What changes is headroom: the maximum graphics clock rises from 2.4GHz to 2.75GHz, and total board power from 200W to 260W.",
+    "Intel says the card reaches up to 91% of the AI inference performance of its higher-end Arc Pro B70, based on its own tests on a set of models. Partner cards are available from 3 December; Intel gives no price and says pricing depends on each partner's configuration."
+   ],
+   "why": "A 32GB card aimed at local AI inference gives workstation buyers another option for running models on their own hardware instead of in the cloud.",
+   "source": {
+    "name": "Intel Newsroom",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+   },
+   "keywords": [
+    "Intel Arc Pro B65 Super",
+    "workstation GPU",
+    "GPU news",
+    "AI inference hardware",
+    "computer hardware news"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "Intel"
+  },
+  {
+   "slug": "davinci-resolve-21-1-ai-assistant-integration",
+   "desk": "creative",
+   "date": "2026-09-08",
+   "title": "DaVinci Resolve 21.1 lets editors control projects through AI assistants",
+   "dek": "Blackmagic Design's free update connects Resolve to Claude, Claude Code and ChatGPT Codex, and adds more than 100 tools.",
+   "body": [
+    "Blackmagic Design announced DaVinci Resolve 21.1 on 8 September 2026 at IBC in Amsterdam. The editing and colour-grading software is a free download.",
+    "The headline feature is AI assistant integration. Resolve can now work with Claude, Claude Code and ChatGPT Codex, so users can analyse projects, organise media, adjust settings and batch render by typing plain-language requests.",
+    "The update also adds native import on the Photo page for Fujifilm GFX and X series, Leica SL and Sony camera files, a multi-cam viewer mode with shortcuts for up to 25 angles, more than 25 new Krokodove tools for Fusion, over 100 new editing and colour controls, and 20 new scripting APIs."
+   ],
+   "why": "Letting an AI assistant handle media organisation and batch renders can save editors hours of repetitive work inside one of the most widely used free editing tools.",
+   "source": {
+    "name": "Blackmagic Design press release",
+    "url": "https://www.blackmagicdesign.com/media/partial/release/20260908-03"
+   },
+   "keywords": [
+    "DaVinci Resolve 21.1",
+    "video editing software",
+    "AI video editing",
+    "Blackmagic Design",
+    "creator tools"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "Resolve"
+  },
+  {
+   "slug": "youtube-insider-replaces-official-youtube-blog",
+   "desk": "social",
+   "date": "2026-12-09",
+   "title": "YouTube merges its blog, social updates and Creator Insider into \"YouTube Insider\"",
+   "dek": "One brand now carries product news, strategy deep dives and event coverage for creators and analysts.",
+   "body": [
+    "YouTube has combined three of its own news channels into a single brand called YouTube Insider. In a post dated 9 December 2026, Rene Ritchie, YouTube's Head of Editorial, said the Official YouTube Blog, the Updates from YouTube social accounts and the Creator Insider channel now sit under one name.",
+    "The blog has a new look, and the team says the brand will cover product updates, podcast-style strategy deep dives, event coverage, company news, creator and artist profiles, and culture and trends.",
+    "YouTube names its audience as creators, channel managers, power users, enthusiasts, analysts and media. The brand uses the @YouTubeInsider handle on YouTube, with accounts of the same name on X, Threads and Instagram."
+   ],
+   "why": "Creators who follow YouTube's official announcements now have one place to watch for policy and product changes that affect their channels.",
+   "source": {
+    "name": "YouTube Insider",
+    "url": "https://blog.youtube/inside-youtube/welcome-youtube-insider/"
+   },
+   "keywords": [
+    "YouTube updates",
+    "YouTube Insider",
+    "creator economy",
+    "YouTube creators",
+    "social media news"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "YouTube"
+  },
+  {
+   "slug": "youtube-recap-2026-how-to-find-share",
+   "desk": "social",
+   "date": "2026-12-01",
+   "title": "YouTube Recap 2026 is rolling out: where to find it and how to save it",
+   "dek": "The personal highlight reel sits in the app's profile tab and at youtube.com/recap until the end of the year.",
+   "body": [
+    "YouTube began rolling out its 2026 Recap globally on 1 December. The personal highlight reel shows the channels, topics and moments each viewer spent the most time with during the year.",
+    "On Android or iOS, the Recap is found by tapping the profile picture and then the Recap banner; on a computer it is at youtube.com/recap. YouTube says viewers need the latest app version and must be signed in to the account that holds their personal watch history.",
+    "Top artists and songs appear in the main Recap. People who listened to at least 10 hours of music on YouTube also get a link to a fuller music recap in the YouTube Music app. Each card can be shared or downloaded.",
+    "The Recap stays available until the end of the year. It is not offered on children's or supervised accounts, or to viewers under 13."
+   ],
+   "why": "Year-end recaps are among the most shared items on social platforms, and they show how much YouTube now leans on personal viewing data to drive engagement.",
+   "source": {
+    "name": "YouTube Insider",
+    "url": "https://blog.youtube/news-and-events/how-to-find-share-and-save-your-youtube-recap/"
+   },
+   "keywords": [
+    "YouTube Recap 2026",
+    "YouTube updates",
+    "social platform features",
+    "YouTube Music recap"
+   ],
+   "ai_generated": true,
+   "checked": "2026-12-31",
+   "cover_word": "Recap"
+  }
+ ]
+}

@@ -14,6 +14,7 @@
 <meta property="og:url" content="https://www.thetechbrief.net/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Tech Brief","url":"https://www.thetechbrief.net/","publisher":{"@type":"Organization","name":"The Streamic Publications","email":"feedback@thestreamic.in"}}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/front.css">
 </head>
 <body>
@@ -24,24 +25,11 @@
 {% if s.image %}<figure class="pic"><img src="{{ s.image }}" alt="" loading="lazy"><figcaption><a href="{{ s.credit_url }}" rel="noopener">{{ s.credit }}</a></figcaption></figure>{% else %}<div class="pic">{{ cover(s, wide)|safe }}</div>{% endif %}
 {%- endmacro %}
 {% macro card(s, h='h3', sum=true, pic=true, wide=640) -%}
-<article class="card">{% if pic %}{{ art(s, wide) }}{% endif %}<div class="txt">{{ meta(s) }}<{{ h }}><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></{{ h }}>{% if sum and s.summary %}<p class="sum">{{ s.summary }}</p>{% if s.why %}<p class="why"><b>Why it matters:</b> {{ s.why }}</p>{% endif %}{% endif %}{% if s.ours %}<p class="src">Facts from <a href="{{ s.primary.url }}" rel="noopener">{{ s.primary.name }}</a>{% if s.also %}. Also covered by {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p><p class="ai-note">AI-generated brief</p>{% else %}<p class="src">Read it at {{ s.name }}{% if s.also %}. Also at {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p>{% endif %}</div></article>
+<article class="card">{% if pic %}{{ art(s, wide) }}{% endif %}<div class="txt">{{ meta(s) }}<{{ h }}><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></{{ h }}>{% if sum and s.summary %}<p class="sum">{{ s.summary }}</p>{% if s.why %}<p class="why"><b>Why it matters</b>{{ s.why }}</p>{% endif %}{% endif %}{% if s.ours %}<p class="src">Source: <a href="{{ s.primary.url }}" rel="noopener">{{ s.primary.name }}</a>{% if s.also %}</p><p class="src also">Also covered by {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p><p class="ai-note">AI-generated brief</p>{% else %}<p class="src">Read it at {{ s.name }}{% if s.also %}. Also at {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p>{% endif %}</div></article>
 {%- endmacro %}
 <a class="skip" href="#main">Skip to the news</a>
 
-{% set beta = apps|selectattr('id','equalto','vault-studio')|first %}
-<aside class="beta" id="beta" aria-label="Beta testers wanted for Vault Studio, our own app"><div class="wrap">
-  <img src="assets/apps/vault-studio-phone.webp" width="540" height="960" alt="">
-  <p><b>Beta testers wanted: Vault Studio</b><span>Plug in your phone and this Windows app turns your trip videos into a rough cut. Free while in beta. <i>Our own app.</i></span></p>
-  <a class="go" href="{{ beta.url }}" rel="noopener">Join the beta</a>
-  <button type="button" id="beta-x" aria-label="Hide this message">×</button>
-</div></aside>
-
-<header class="mast"><div class="wrap">
-  <a class="brand" href="./">The Tech Brief</a>
-  <p>{{ today }}<br><span>Updated {{ built }} from {{ count }} publishers</span></p>
-</div>
-<nav class="wrap" aria-label="Sections"><a href="ai-news.html" class="dot ai">AI</a><a href="mobile-gadgets.html" class="dot gadgets">Gadgets</a><a href="cybersecurity-updates.html" class="dot security">Security</a><a href="evs-automotive.html" class="dot cars">Cars</a><a href="gaming.html" class="dot gaming">Gaming</a><a href="startups-business.html" class="dot business">Business</a><a href="enterprise-tech.html" class="dot enterprise">Work tech</a><a href="how-to.html">How-to</a><a href="#apps">Our apps</a><a href="subscribe.html">Subscribe</a><a href="about.html">About</a></nav>
-</header>
+{% include '_mast.html' %}
 
 <main id="main">
 <section class="wrap first">
@@ -49,6 +37,11 @@
   <div class="stream"><h2>Just in</h2><ol>{% for s in d.stream %}<li><time datetime="{{ iso(s.ts) }}">{{ ago(s.ts) }}</time><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a><span>{{ s.name }}</span></li>{% endfor %}</ol></div>
 </section>
 {% if d.top %}<section class="wrap three" aria-label="More top stories">{% for s in d.top %}{{ card(s, wide=440) }}{% endfor %}</section>{% endif %}
+
+{% if desk_items %}<section class="wrap desks" aria-label="Our seven desks">
+  <div class="head"><h2>From our desks</h2><p>The latest sourced story from each desk, in our order of priority.</p></div>
+  <ol class="deskrow">{% for dk in desks %}{% set top = desk_items|selectattr('desk','equalto',dk.key)|first %}<li><a class="dname dot {{ dk.key }}" href="{{ dk.slug }}.html">{{ dk.name }}</a>{% if top %}<a class="dstory" href="{{ top.url }}">{{ top.title }}</a><span>Source: {{ top.source.name }}</span>{% else %}<span>New stories soon.</span>{% endif %}</li>{% endfor %}</ol>
+</section>{% endif %}
 
 <section class="aiband"><div class="wrap">
   <div class="head"><h2>AI you can use today</h2><p>Three small ideas, new every day.</p></div>
@@ -89,21 +82,12 @@
 </section>
 </main>
 
-<footer><div class="wrap">
-  <p class="brand">The Tech Brief</p>
-  <p>The Streamic Publications, Dublin - Ireland. <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p>
-  <p class="links"><a href="subscribe.html">Subscribe</a><a href="about.html">About</a><a href="contact.html">Contact and complaints</a><a href="legal/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="legal/copyright.html">Sources and copyright</a><a href="legal/terms.html">Terms</a><a href="legal/disclaimer.html">Disclaimer</a><a href="broadcast-tech.html">Broadcast tech</a><a href="consumer-tech.html">Consumer tech</a></p>
-  <p class="fine">© {{ year }} The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
-</div></footer>
+{% include '_foot.html' %}
 <script>
 {
-  const b=document.getElementById('beta'),day=new Date().toDateString();
-  try{if(localStorage.getItem('beta_x')===day)b.hidden=true}catch(e){}
-  document.getElementById('beta-x').onclick=()=>{b.hidden=true;try{localStorage.setItem('beta_x',day)}catch(e){}};
   for(const a of document.querySelectorAll('.arrows')){const r=document.getElementById(a.dataset.rail);
     for(const[t,d]of[['Previous',-1],['Next',1]]){const k=document.createElement('button');k.type='button';k.textContent=d<0?'←':'→';k.setAttribute('aria-label',t+' stories');k.onclick=()=>r.scrollBy({left:d*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});a.append(k)}}
 }
 </script>
-<script src="/assets/consent.js" defer></script>
 </body>
 </html>

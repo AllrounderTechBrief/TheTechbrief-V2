@@ -1,0 +1,12 @@
+<aside class="promo" id="beta" aria-label="Our own app: My Desktop Hub"><div class="wrap">
+  <img src="{{ root }}assets/apps/my-desktop-hub.webp" width="540" height="304" alt="">
+  <p><i>Our app</i><b>Try our utility: My Desktop Hub</b><span>Mail, calendar, tasks and files on one calm Windows screen. Free.</span></p>
+  <a class="go" href="https://mydesktophub.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=top_banner" rel="noopener">Get it free</a>
+  <button type="button" id="beta-x" aria-label="Hide this message">×</button>
+</div></aside>
+<header class="mast"><div class="wrap">
+  <a class="brand" href="{{ root or './' }}">The Tech Brief</a>
+  <p>{{ today }}{% if built %}<br><span>Updated {{ built }}</span>{% endif %}</p>
+</div>
+<nav class="wrap" aria-label="Sections">{% for d in desks %}<a href="{{ root }}{{ d.slug }}.html" class="dot {{ d.key }}"{% if current == d.key %} aria-current="page"{% endif %}>{{ d.short }}</a>{% endfor %}<a href="{{ root }}how-to.html">How-to</a><a href="{{ root }}#apps">Our apps</a><a href="{{ root }}subscribe.html">Subscribe</a><a href="{{ root }}about.html">About</a></nav>
+</header>

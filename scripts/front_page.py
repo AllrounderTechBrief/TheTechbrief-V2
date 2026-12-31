@@ -324,7 +324,7 @@ def cover(s, wide=640):
                 sx, sy = [(X, Y), (X + 128, Y), (X + 128, Y + 128), (X, Y + 128)][q]
                 e1, e2 = [((X + 128, Y), (X, Y + 128)), ((X + 128, Y + 128), (X, Y)), ((X, Y + 128), (X + 128, Y)), ((X, Y), (X + 128, Y + 128))][q]
                 p.append(f'<path d="M{sx} {sy} L{e1[0]} {e1[1]} A128 128 0 0 1 {e2[0]} {e2[1]}z" fill="{(a, b, a)[(x + y) % 3]}"/>')
-    w = cover_word(s['title'])
+    w = s.get('word') or cover_word(s['title'])
     size = min(190, int(wide * (1.56 if wide > 500 else 1.42) / max(5, len(w)))) if w else 0
     light = s['section'] in ('business',)
     plate = f'<rect y="{400 - size * 1.02:.0f}" width="640" height="{size * 1.1:.0f}" fill="{bg}"/><text x="26" y="{400 - size * .23:.0f}" font-size="{size}" fill="{b if light else "#fff"}">{html.escape(w)}</text>' if w else ''
@@ -378,7 +378,7 @@ def ago(ts):
     return f'{max(1, int(m))} min ago' if m < 60 else f'{int(m // 60)} h ago' if m < 1440 else 'Yesterday' if m < 2880 else datetime.fromtimestamp(ts, timezone.utc).strftime('%d %b').lstrip('0')
 
 
-def render_home(d, editorial):
+def render_home(d, editorial, desk_items=()):
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'site')), autoescape=select_autoescape(['html']))
     now = datetime.now(timezone.utc)
     day = now.toordinal()
@@ -386,6 +386,7 @@ def render_home(d, editorial):
     apps = [a for a in apps if not a.get('hidden')]
     turn = lambda l: l[day % len(l):] + l[:day % len(l)]
     page = env.get_template('template_front.html').render(
+        desks=__import__('desks').DESKS, desk_items=desk_items, desk_art=lambda i, w=440: __import__('desks')._art(i, w), root='', current='',
         d=d, tips=turn(tips)[:3], apps=turn(apps), label=LABEL, cover=cover, ago=ago, editorial=editorial[:6], iso=lambda t: datetime.fromtimestamp(t, timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
         today=now.strftime('%A %d %B %Y').replace(' 0', ' '), built=now.strftime('%H:%M UTC'), year=now.year,
         count=len({s['site'] for v in d['by_section'].values() for s in v}))
