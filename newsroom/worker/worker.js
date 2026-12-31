@@ -94,6 +94,7 @@ async function dashboard(env) {
 <title>Newsroom admin — The Tech Brief</title><style>body{font:15px/1.45 system-ui,sans-serif;color:#0b1f3a;margin:0;background:#f5f8fc}header{background:#0b1f3a;color:#fff;padding:16px 24px}main{padding:20px 24px;max-width:1200px}h2{margin-top:28px}table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #d7e0ec;padding:6px 8px;text-align:left;font-size:13px}label{display:inline-block;margin:6px 14px 6px 0}input,select{display:block;padding:6px}button{padding:6px 10px;cursor:pointer}.kill{background:${s.kill_switch === 'true' ? '#c62828' : '#0e8fa8'};color:#fff;border:0;padding:10px 16px;font-weight:700}.muted{color:#5b6b80}</style>
 <header><b>The Tech Brief</b> — newsroom admin · Dublin time ${esc(dublinNow().date + ' ' + dublinNow().hm)}</header><main>
 <form method="post" action="/admin/settings"><input type="hidden" name="kill_switch" value="${s.kill_switch === 'true' ? 'false' : 'true'}"><button class="kill">${s.kill_switch === 'true' ? 'Kill switch ON — publishing stopped. Click to resume' : 'Emergency stop: turn kill switch on'}</button></form>
+<form method="post" action="/admin/run-now" style="margin-top:10px"><button>Run now (finds stories; results show here in about 15 minutes)</button></form>
 <h2>Settings</h2><form method="post" action="/admin/settings">${sel('publish_mode', ALLOWED.publish_mode)}${sel('newsletter_enabled', ALLOWED.newsletter_enabled)}${txt('slots')}${txt('daily_target')}${txt('model_research')}${txt('model_classify')}${txt('model_safety')}${txt('min_gate_score')}<button>Save</button></form>
 <h2>Scheduler</h2>${table(runs, ['slot', 'status', 'detail', 'finished_at'])}
 <h2>Discovered and skipped stories</h2>${table(stories, ['title', 'status', 'skip_reason', 'discovered_at'])}
@@ -124,6 +125,10 @@ export default {
           await env.DB.prepare("INSERT INTO admin_settings(key,value,updated_at) VALUES (?,?,datetime('now')) ON CONFLICT(key) DO UPDATE SET value=excluded.value,updated_at=excluded.updated_at").bind(k, String(v).slice(0, 200)).run();
           await log(env.DB, 'admin', 'info', `setting ${k} = ${v}`);
         }
+      } else if (url.pathname === '/admin/run-now') {
+        const n = dublinNow();
+        const r = await runSlot(env, `manual ${n.date} ${n.hm}`);
+        await log(env.DB, 'admin', 'info', `run now: ${r}`);
       } else if (url.pathname === '/admin/source') {
         await env.DB.prepare('UPDATE sources SET active=? WHERE id=?').bind(f.get('active') === '1' ? 1 : 0, f.get('id')).run();
         await log(env.DB, 'admin', 'info', `source ${f.get('id')} active=${f.get('active')}`);

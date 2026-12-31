@@ -1065,6 +1065,14 @@ def build_sitemap(editorial_articles: list, rss_slugs: list):
         lines.append('')
         for a in editorial_articles:
             lines.append(u(f'{SITE_URL}/{a["url"]}', a.get("date", today), 'monthly', '0.78'))
+    try:
+        news = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'briefs.json'), encoding='utf-8'))['stories']
+    except Exception:
+        news = []
+    if news:
+        lines.append('')
+        for s in news:
+            lines.append(u(f'{SITE_URL}/news/{s["slug"]}.html', time.strftime('%Y-%m-%d', time.gmtime(s['ts'])), 'weekly', '0.8'))
     if rss_slugs:
         lines.append('')
         for slug in rss_slugs:

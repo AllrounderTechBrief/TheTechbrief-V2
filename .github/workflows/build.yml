@@ -135,6 +135,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
           echo "=== The Tech Brief V3 — Site Builder ==="
+          python scripts/test_briefs.py
           python scripts/build.py
           test -f docs/index.html  || (echo "ERROR: index.html missing"  && exit 1)
           test -f docs/sitemap.xml || (echo "ERROR: sitemap.xml missing" && exit 1)
@@ -143,7 +144,7 @@ jobs:
         run: |
           git config user.name "Tech Brief Bot"
           git config user.email "technodate3@gmail.com"
-          git add docs/ data/article_cache.json data/front_last.json data/front_cache.json 2>/dev/null || git add docs/
+          git add docs/ data/article_cache.json data/front_last.json data/front_cache.json data/briefs.json data/briefs_log.json 2>/dev/null || git add docs/
           if git diff --cached --quiet; then
             echo "No site changes."
           else

@@ -84,11 +84,11 @@
       "officialFeedDirectory": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1"
     },
     "govuk_government": {
-      "title": "GOV.UK — Government feed",
+      "title": "GOV.UK — Department for Science, Innovation and Technology",
       "publisher": "Government Digital Service / GOV.UK",
       "country": "United Kingdom",
       "format": "RSS/Atom (reader-dependent)",
-      "xmlUrl": "https://www.gov.uk/government/feed",
+      "xmlUrl": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
       "htmlUrl": "https://www.gov.uk/",
       "rightsStatus": "OGL_V3_ITEM_CHECK",
       "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",

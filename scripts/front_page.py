@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlparse
 
 import requests
+import briefs
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -112,6 +113,7 @@ def collect(feeds):
     bsites, burls = _takedowns()
     bsites |= BLOCKED
     from feed_policy import allowed
+    reg_hosts = sr.registry_hosts()
     jobs = [(sec, u) for sec, u in jobs if _site(u) not in bsites and allowed(u)]
     for sec, url in jobs:
         try:
@@ -139,6 +141,7 @@ def collect(feeds):
             elif img and lic:
                 who = _text(e.get('author')) or NAMES.get(it['site'], it['site'])
                 it['image_src'], it['credit'], it['credit_url'] = img, f'Image: {who}, {lic[0]}', lic[1]
+            if sec != 'space' and any(_site(link) == h or _site(link).endswith('.' + h) for h in reg_hosts) and not briefs.is_tech(title, desc): continue  # government/registry feeds: strict tech-only filter
             if sec == 'ai' and it['site'] == 'technologyreview.com' and not re.search(r'\bAI\b|chatbot|LLM|model', title): continue
             items.append(it)
         print(f'    {len(items) - n0:>2} of {len(entries):>2} from {url}')
@@ -330,15 +333,23 @@ def cover(s, wide=640):
 
 # ---------- pages ----------
 def build_data(feeds=None, seed=None):
+    ours = []
+    if not seed:  # original AI-written stories from primary sources (see scripts/briefs.py)
+        try:
+            all_ours = briefs.run()
+            briefs.render_pages(all_ours)
+            ours = sorted(briefs.as_cards(all_ours), key=lambda s: -s['score'])
+        except Exception as ex:
+            print(f'  briefs skipped: {ex}')
     items = json.load(open(seed, encoding='utf-8')) if seed else collect(feeds)
-    print(f'  front page: {len(items)} usable headlines')
-    if len(items) < 15 and os.path.exists(LAST):
+    print(f'  front page: {len(items)} usable headlines, {len(ours)} original briefs')
+    if len(items) + len(ours) < 8 and os.path.exists(LAST):
         print('  too few, keeping the last good set (approved publishers only)')
         from feed_policy import allowed
         d = json.load(open(LAST, encoding='utf-8'))
-        ok = lambda l: [x for x in l if allowed(x.get('url', ''))]
+        ok = lambda l: [x for x in l if x.get('ours') or (allowed(x.get('url', '')) and (x.get('section') == 'space' or briefs.is_tech(x.get('title', ''))))]
         return {k: ({kk: ok(vv) for kk, vv in v.items()} if isinstance(v, dict) else ok(v)) for k, v in d.items()}
-    stories = cluster(items)
+    stories = ours + cluster(items)
     used, d = set(), {}
     d['lead'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars'}, 1, used)
     d['top'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars', 'gaming', 'enterprise'}, 3, used, 1)

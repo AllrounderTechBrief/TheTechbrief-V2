@@ -26,7 +26,9 @@ def stories(days):
     for s in d.get('lead', []) + d.get('top', []) + d.get('stream', []):
         if s.get('url') in seen or s.get('ts', 0) < cut or s.get('section') not in fp.INK:
             continue
-        if not allowed(s.get('url', '')):
+        if s.get('ours'):
+            s = {**s, 'url': 'https://www.thetechbrief.net/' + s['url']}
+        elif not allowed(s.get('url', '')):
             continue
         seen.add(s['url'])
         out.append(s)

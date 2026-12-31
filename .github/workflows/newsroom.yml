@@ -27,7 +27,7 @@ jobs:
           PAYLOAD: ${{ toJson(github.event.client_payload) }}
         run: printf '%s' "$PAYLOAD" > /tmp/payload.json
       - name: Tests
-        run: python scripts/test_newsroom.py
+        run: python scripts/test_newsroom.py && python scripts/test_llm.py
       - name: Discover (no publishing in Part 2)
         run: python scripts/newsroom.py discover --payload /tmp/payload.json
       - name: Commit results

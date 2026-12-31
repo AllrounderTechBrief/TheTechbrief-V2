@@ -24,7 +24,7 @@
 {% if s.image %}<figure class="pic"><img src="{{ s.image }}" alt="" loading="lazy"><figcaption><a href="{{ s.credit_url }}" rel="noopener">{{ s.credit }}</a></figcaption></figure>{% else %}<div class="pic">{{ cover(s, wide)|safe }}</div>{% endif %}
 {%- endmacro %}
 {% macro card(s, h='h3', sum=true, pic=true, wide=640) -%}
-<article class="card">{% if pic %}{{ art(s, wide) }}{% endif %}<div class="txt">{{ meta(s) }}<{{ h }}><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></{{ h }}>{% if sum and s.summary %}<p class="sum">{{ s.summary }}</p>{% endif %}<p class="src">Read it at {{ s.name }}{% if s.also %}. Also at {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p></div></article>
+<article class="card">{% if pic %}{{ art(s, wide) }}{% endif %}<div class="txt">{{ meta(s) }}<{{ h }}><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></{{ h }}>{% if sum and s.summary %}<p class="sum">{{ s.summary }}</p>{% if s.why %}<p class="why"><b>Why it matters:</b> {{ s.why }}</p>{% endif %}{% endif %}{% if s.ours %}<p class="src">Facts from <a href="{{ s.primary.url }}" rel="noopener">{{ s.primary.name }}</a>{% if s.also %}. Also covered by {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p><p class="ai-note">AI-generated brief</p>{% else %}<p class="src">Read it at {{ s.name }}{% if s.also %}. Also at {% for a in s.also[:3] %}<a href="{{ a.url }}" rel="noopener">{{ a.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p>{% endif %}</div></article>
 {%- endmacro %}
 <a class="skip" href="#main">Skip to the news</a>
 
