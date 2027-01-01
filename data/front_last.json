@@ -1,19 +1,6 @@
 {
 "lead": [
 {
-"title": "14 most-wanted PS5 games of early 2027",
-"url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
-"ts": 1798819200,
-"section": "gaming",
-"site": "blog.playstation.com",
-"also": [],
-"score": 4.0,
-"name": "blog.playstation.com",
-"summary": null
-}
-],
-"top": [
-{
 "title": "NIST warns quantum‑ready shift as new math threatens classic encryption",
 "url": "news/2026-12-30-nist-warns-quantum-ready-shift-as-new-math-threatens-classic-encryptio.html",
 "ts": 1798632000,
@@ -37,32 +24,9 @@
 }
 ],
 "score": 108.02
-},
-{
-"title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
-"url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
-"ts": 1798617600,
-"section": "gaming",
-"site": "news.samsung.com",
-"name": "The Tech Brief",
-"summary": "Samsung announced the Odyssey OLED G9, a 49‑inch gaming monitor that combines Dual QHD resolution with a 360 Hz refresh rate, marking the first such device on the market. The company says the new lineup includes six Odyssey models, all of which will support AMD FreeSync Premium Pro. Five of the models, including the OLED G9, will also be NVIDIA G‑SYNC Compatible, according to Samsung. The monitors are slated for release later this year, expanding Samsung’s high‑performance gaming portfolio.",
-"why": "The specs push display performance for competitive gamers, while broad compatibility with AMD and NVIDIA technologies ensures wider adoption across PC gaming setups.",
-"ours": true,
-"primary": {
-"name": "Samsung Newsroom",
-"url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
-"basis": "feed",
-"licence": "Company announcement",
-"licence_url": ""
-},
-"also": [
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
 }
 ],
-"score": 107.81
-},
+"top": [
 {
 "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
 "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
@@ -78,6 +42,28 @@
 ],
 "score": 5,
 "name": "cisa.gov",
+"summary": null
+},
+{
+"title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+"url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+"ts": 1798646400,
+"section": "enterprise",
+"site": "blog.github.com",
+"also": [],
+"score": 0,
+"name": "blog.github.com",
+"summary": null
+},
+{
+"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+"ts": 1798632000,
+"section": "security",
+"site": "ncsc.gov.uk",
+"also": [],
+"score": 1,
+"name": "ncsc.gov.uk",
 "summary": null
 }
 ],
@@ -186,17 +172,6 @@
 ],
 "security": [
 {
-"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
-"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
-"ts": 1798632000,
-"section": "security",
-"site": "ncsc.gov.uk",
-"also": [],
-"score": 1,
-"name": "ncsc.gov.uk",
-"summary": null
-},
-{
 "title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
 "url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
 "ts": 1798560000,
@@ -244,6 +219,42 @@
 "cars": [],
 "gaming": [
 {
+"title": "14 most-wanted PS5 games of early 2027",
+"url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+"ts": 1798819200,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 4.0,
+"name": "blog.playstation.com",
+"summary": null
+},
+{
+"title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
+"url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
+"ts": 1798617600,
+"section": "gaming",
+"site": "news.samsung.com",
+"name": "The Tech Brief",
+"summary": "Samsung announced the Odyssey OLED G9, a 49‑inch gaming monitor that combines Dual QHD resolution with a 360 Hz refresh rate, marking the first such device on the market. The company says the new lineup includes six Odyssey models, all of which will support AMD FreeSync Premium Pro. Five of the models, including the OLED G9, will also be NVIDIA G‑SYNC Compatible, according to Samsung. The monitors are slated for release later this year, expanding Samsung’s high‑performance gaming portfolio.",
+"why": "The specs push display performance for competitive gamers, while broad compatibility with AMD and NVIDIA technologies ensures wider adoption across PC gaming setups.",
+"ours": true,
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
+}
+],
+"score": 107.81
+},
+{
 "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
 "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
 "ts": 1798650000,
@@ -263,17 +274,6 @@
 "also": [],
 "score": 0,
 "name": "blog.playstation.com",
-"summary": null
-},
-{
-"title": "Introducing the Lunar New Year Special Edition Controller",
-"url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-"ts": 1798563900,
-"section": "gaming",
-"site": "news.xbox.com",
-"also": [],
-"score": 0,
-"name": "news.xbox.com",
 "summary": null
 }
 ],
@@ -301,17 +301,6 @@
 ],
 "enterprise": [
 {
-"title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-"url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-"ts": 1798646400,
-"section": "enterprise",
-"site": "blog.github.com",
-"also": [],
-"score": 0,
-"name": "blog.github.com",
-"summary": null
-},
-{
 "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
 "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
 "ts": 1798560000,
@@ -324,6 +313,17 @@
 }
 ],
 "stream": [
+{
+"title": "14 most-wanted PS5 games of early 2027",
+"url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+"ts": 1798819200,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 4.0,
+"name": "blog.playstation.com",
+"summary": null
+},
 {
 "title": "Artemis III SLS Short Stack Rolls Out",
 "url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
@@ -369,26 +369,29 @@
 "summary": null
 },
 {
-"title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-"url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-"ts": 1798646400,
-"section": "enterprise",
-"site": "blog.github.com",
-"also": [],
-"score": 0,
-"name": "blog.github.com",
-"summary": null
+"title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
+"url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
+"ts": 1798617600,
+"section": "gaming",
+"site": "news.samsung.com",
+"name": "The Tech Brief",
+"summary": "Samsung announced the Odyssey OLED G9, a 49‑inch gaming monitor that combines Dual QHD resolution with a 360 Hz refresh rate, marking the first such device on the market. The company says the new lineup includes six Odyssey models, all of which will support AMD FreeSync Premium Pro. Five of the models, including the OLED G9, will also be NVIDIA G‑SYNC Compatible, according to Samsung. The monitors are slated for release later this year, expanding Samsung’s high‑performance gaming portfolio.",
+"why": "The specs push display performance for competitive gamers, while broad compatibility with AMD and NVIDIA technologies ensures wider adoption across PC gaming setups.",
+"ours": true,
+"primary": {
+"name": "Samsung Newsroom",
+"url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
 },
+"also": [
 {
-"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
-"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
-"ts": 1798632000,
-"section": "security",
-"site": "ncsc.gov.uk",
-"also": [],
-"score": 1,
-"name": "ncsc.gov.uk",
-"summary": null
+"name": "Engadget",
+"url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
+}
+],
+"score": 107.81
 },
 {
 "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -668,8 +671,7 @@
 "site": "news.xbox.com",
 "also": [],
 "score": 0,
-"name": "news.xbox.com",
-"summary": null
+"name": "news.xbox.com"
 },
 {
 "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
@@ -783,6 +785,8 @@
 "score": 0,
 "name": "NASA"
 }
-]
+],
+"social": [],
+"creative": []
 }
 }
