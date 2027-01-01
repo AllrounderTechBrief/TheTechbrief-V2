@@ -1,6 +1,30 @@
 {
 "lead": [
 {
+"title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+"url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+"ts": 1798739775,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 2.548611111111111,
+"name": "AWS",
+"summary": null
+}
+],
+"top": [
+{
+"title": "14 most-wanted PS5 games of early 2027",
+"url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+"ts": 1798819200,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 4.0,
+"name": "blog.playstation.com",
+"summary": null
+},
+{
 "title": "NIST warns quantum‑ready shift as new math threatens classic encryption",
 "url": "news/2026-12-30-nist-warns-quantum-ready-shift-as-new-math-threatens-classic-encryptio.html",
 "ts": 1798632000,
@@ -24,9 +48,198 @@
 }
 ],
 "score": 108.02
+},
+{
+"title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+"url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+"ts": 1798673418,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
 }
 ],
-"top": [
+"ai": [
+{
+"title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+"ts": 1798658783,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Dropbox transforms product launch process with AWS Quick",
+"url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+"ts": 1798648367,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+"url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+"ts": 1798648252,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"url": "https://huggingface.co/blog/agentic-resource-discovery",
+"ts": 1798588800,
+"section": "ai",
+"site": "huggingface.co",
+"also": [],
+"score": 1,
+"name": "huggingface.co",
+"summary": null
+},
+{
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
+"section": "ai",
+"site": "nist.gov",
+"also": [],
+"score": 1,
+"name": "nist.gov",
+"summary": null
+},
+{
+"title": "60 of our biggest announcements in 2026",
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+"ts": 1798556400,
+"section": "ai",
+"site": "blog.google",
+"also": [],
+"score": -1,
+"name": "Google blog",
+"summary": null
+},
+{
+"title": "The latest AI news we announced in December 2026",
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"ts": 1798556400,
+"section": "ai",
+"site": "blog.google",
+"also": [],
+"score": -1,
+"name": "Google blog",
+"summary": null
+},
+{
+"title": "6 ways to stick to your 2027 resolutions with Search",
+"url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+"ts": 1798473600,
+"section": "ai",
+"site": "blog.google",
+"also": [],
+"score": -1,
+"name": "Google blog",
+"summary": null
+}
+],
+"gadgets": [
+{
+"title": "Samsung To Showcase C-Lab Startups at CES 2027",
+"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"ts": 1798531200,
+"section": "gadgets",
+"site": "news.samsung.com",
+"also": [],
+"score": 1,
+"name": "news.samsung.com",
+"summary": null
+}
+],
+"security": [
+{
+"title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+"url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+"ts": 1798632000,
+"section": "security",
+"site": "cisa.gov",
+"also": [
+{
+"site": "nist.gov",
+"name": "nist.gov",
+"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+}
+],
+"score": 5,
+"name": "cisa.gov",
+"summary": null
+},
+{
+"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+"ts": 1798632000,
+"section": "security",
+"site": "ncsc.gov.uk",
+"also": [],
+"score": 1,
+"name": "ncsc.gov.uk",
+"summary": null
+},
+{
+"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
+"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
+"ts": 1798560000,
+"section": "security",
+"site": "blog.github.com",
+"name": "The Tech Brief",
+"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
+"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
+"ours": true,
+"primary": {
+"name": "GitHub",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"basis": "feed",
+"licence": "Company announcement",
+"licence_url": ""
+},
+"also": [],
+"score": 103.17
+}
+],
+"space": [
+{
+"title": "Artemis III SLS Short Stack Rolls Out",
+"url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+"ts": 1798731480,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 1.2925925925925927,
+"name": "NASA",
+"summary": null
+},
+{
+"title": "Snowy Chicago",
+"url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+"ts": 1798648560,
+"section": "space",
+"site": "nasa.gov",
+"also": [],
+"score": 0,
+"name": "NASA",
+"summary": null
+}
+],
+"cars": [],
+"gaming": [
 {
 "title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
 "url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
@@ -53,182 +266,35 @@
 "score": 107.81
 },
 {
-"title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-"url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
-"ts": 1798632000,
-"section": "security",
-"site": "cisa.gov",
-"also": [
-{
-"site": "nist.gov",
-"name": "nist.gov",
-"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
-}
-],
-"score": 5.92962962962963,
-"name": "cisa.gov",
-"summary": null
-},
-{
-"title": "Dropbox transforms product launch process with AWS Quick",
-"url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
-"ts": 1798648367,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 2.434783950617284,
-"name": "AWS",
-"summary": null
-}
-],
-"ai": [
-{
-"title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-"url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-"ts": 1798563005,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 1,
-"name": "AWS",
-"summary": null
-},
-{
-"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
-"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
-"ts": 1798545600,
-"section": "ai",
-"site": "nist.gov",
-"also": [],
-"score": 1,
-"name": "nist.gov",
-"summary": null
-},
-{
-"title": "The latest AI news we announced in December 2026",
-"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-"ts": 1798556400,
-"section": "ai",
-"site": "blog.google",
-"also": [],
-"score": -1,
-"name": "Google blog",
-"summary": null
-},
-{
-"title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-"url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-"ts": 1798475445,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 1,
-"name": "AWS",
-"summary": null
-},
-{
-"title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-"url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-"ts": 1798076284,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 1,
-"name": "AWS",
-"summary": null
-},
-{
-"title": "Joshua Kutryk will head outside the International Space Station for a third time",
-"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
-"ts": 1798034952,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
-}
-],
-"gadgets": [
-{
-"title": "Samsung To Showcase C-Lab Startups at CES 2027",
-"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
-"ts": 1798531200,
-"section": "gadgets",
-"site": "news.samsung.com",
-"also": [],
-"score": 1,
-"name": "news.samsung.com",
-"summary": null
-}
-],
-"security": [
-{
-"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
-"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
-"ts": 1798560000,
-"section": "security",
-"site": "blog.github.com",
-"name": "The Tech Brief",
-"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
-"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
-"ours": true,
-"primary": {
-"name": "GitHub",
-"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-"basis": "feed",
-"licence": "Company announcement",
-"licence_url": ""
-},
-"also": [],
-"score": 103.17
-},
-{
-"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
-"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
-"ts": 1798632000,
-"section": "security",
-"site": "ncsc.gov.uk",
-"also": [],
-"score": 1.9296296296296296,
-"name": "ncsc.gov.uk",
-"summary": null
-}
-],
-"space": [
-{
-"title": "Artemis III SLS Short Stack Rolls Out",
-"url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
-"ts": 1798731480,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 4.0,
-"name": "NASA",
-"summary": null
-},
-{
-"title": "Snowy Chicago",
-"url": "https://www.nasa.gov/image-detail/iss075e0327335/",
-"ts": 1798648560,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 1.4407407407407407,
-"name": "NASA",
-"summary": null
-}
-],
-"cars": [],
-"gaming": [
-{
 "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
 "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
 "ts": 1798650000,
 "section": "gaming",
 "site": "news.xbox.com",
 "also": [],
-"score": 1.4851851851851854,
+"score": 0,
+"name": "news.xbox.com",
+"summary": null
+},
+{
+"title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+"url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+"ts": 1798648205,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 0,
+"name": "blog.playstation.com",
+"summary": null
+},
+{
+"title": "Introducing the Lunar New Year Special Edition Controller",
+"url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+"ts": 1798563900,
+"section": "gaming",
+"site": "news.xbox.com",
+"also": [],
+"score": 0,
 "name": "news.xbox.com",
 "summary": null
 }
@@ -263,7 +329,7 @@
 "section": "enterprise",
 "site": "blog.github.com",
 "also": [],
-"score": 1.3740740740740742,
+"score": 0,
 "name": "blog.github.com",
 "summary": null
 },
@@ -287,8 +353,19 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 4.0,
+"score": 1.2925925925925927,
 "name": "NASA",
+"summary": null
+},
+{
+"title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+"ts": 1798658783,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
 "summary": null
 },
 {
@@ -298,7 +375,7 @@
 "section": "gaming",
 "site": "news.xbox.com",
 "also": [],
-"score": 1.4851851851851854,
+"score": 0,
 "name": "news.xbox.com",
 "summary": null
 },
@@ -309,66 +386,10 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 1.4407407407407407,
+"score": 0,
 "name": "NASA",
 "summary": null
 },
-{
-"title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-"url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-"ts": 1798646400,
-"section": "enterprise",
-"site": "blog.github.com",
-"also": [],
-"score": 1.3740740740740742,
-"name": "blog.github.com",
-"summary": null
-},
-{
-"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
-"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
-"ts": 1798632000,
-"section": "security",
-"site": "ncsc.gov.uk",
-"also": [],
-"score": 1.9296296296296296,
-"name": "ncsc.gov.uk",
-"summary": null
-},
-{
-"title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-"url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-"ts": 1798563005,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 1,
-"name": "AWS",
-"summary": null
-},
-{
-"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
-"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
-"ts": 1798560000,
-"section": "security",
-"site": "blog.github.com",
-"name": "The Tech Brief",
-"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
-"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
-"ours": true,
-"primary": {
-"name": "GitHub",
-"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-"basis": "feed",
-"licence": "Company announcement",
-"licence_url": ""
-},
-"also": [],
-"score": 103.17
-}
-],
-"by_section": {
-"ai": [
 {
 "title": "Dropbox transforms product launch process with AWS Quick",
 "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
@@ -376,9 +397,110 @@
 "section": "ai",
 "site": "aws.amazon.com",
 "also": [],
-"score": 2.434783950617284,
+"score": 1,
 "name": "AWS",
 "summary": null
+},
+{
+"title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+"url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+"ts": 1798648252,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+"url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+"ts": 1798648205,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 0,
+"name": "blog.playstation.com",
+"summary": null
+}
+],
+"by_section": {
+"ai": [
+{
+"title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+"url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+"ts": 1798739775,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 2.548611111111111,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+"url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+"ts": 1798673418,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+"ts": 1798658783,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Dropbox transforms product launch process with AWS Quick",
+"url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+"ts": 1798648367,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+"url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+"ts": 1798648252,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"url": "https://huggingface.co/blog/agentic-resource-discovery",
+"ts": 1798588800,
+"section": "ai",
+"site": "huggingface.co",
+"also": [],
+"score": 1,
+"name": "huggingface.co",
+"summary": null
+},
+{
+"title": "Reuse Layer: What compounds when AI engineers leave the room",
+"url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+"ts": 1798563124,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS"
 },
 {
 "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
@@ -388,7 +510,17 @@
 "site": "aws.amazon.com",
 "also": [],
 "score": 1,
-"name": "AWS",
+"name": "AWS"
+},
+{
+"title": "60 of our biggest announcements in 2026",
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+"ts": 1798556400,
+"section": "ai",
+"site": "blog.google",
+"also": [],
+"score": -1,
+"name": "Google blog",
 "summary": null
 },
 {
@@ -414,6 +546,16 @@
 "summary": null
 },
 {
+"title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+"url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+"ts": 1798477691,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS"
+},
+{
 "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
 "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
 "ts": 1798475445,
@@ -421,60 +563,18 @@
 "site": "aws.amazon.com",
 "also": [],
 "score": 1,
-"name": "AWS",
-"summary": null
-},
-{
-"title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-"url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-"ts": 1798076284,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 1,
-"name": "AWS",
-"summary": null
-},
-{
-"title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-"url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-"ts": 1798070065,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 1,
 "name": "AWS"
 },
 {
-"title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-"url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-"ts": 1798062739,
+"title": "6 ways to stick to your 2027 resolutions with Search",
+"url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+"ts": 1798473600,
 "section": "ai",
-"site": "aws.amazon.com",
+"site": "blog.google",
 "also": [],
-"score": 1,
-"name": "AWS"
-},
-{
-"title": "Joshua Kutryk will head outside the International Space Station for a third time",
-"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
-"ts": 1798034952,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
+"score": -1,
+"name": "Google blog",
 "summary": null
-},
-{
-"title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-"url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-"ts": 1797981982,
-"section": "ai",
-"site": "aws.amazon.com",
-"also": [],
-"score": 1,
-"name": "AWS"
 }
 ],
 "security": [
@@ -516,7 +616,7 @@
 "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
 }
 ],
-"score": 5.92962962962963,
+"score": 5,
 "name": "cisa.gov",
 "summary": null
 },
@@ -527,7 +627,7 @@
 "section": "security",
 "site": "ncsc.gov.uk",
 "also": [],
-"score": 1.9296296296296296,
+"score": 1,
 "name": "ncsc.gov.uk",
 "summary": null
 },
@@ -567,14 +667,36 @@
 ],
 "gaming": [
 {
+"title": "14 most-wanted PS5 games of early 2027",
+"url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+"ts": 1798819200,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 4.0,
+"name": "blog.playstation.com",
+"summary": null
+},
+{
 "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
 "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
 "ts": 1798650000,
 "section": "gaming",
 "site": "news.xbox.com",
 "also": [],
-"score": 1.4851851851851854,
+"score": 0,
 "name": "news.xbox.com",
+"summary": null
+},
+{
+"title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+"url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+"ts": 1798648205,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 0,
+"name": "blog.playstation.com",
 "summary": null
 },
 {
@@ -601,6 +723,27 @@
 }
 ],
 "score": 107.81
+},
+{
+"title": "Introducing the Lunar New Year Special Edition Controller",
+"url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+"ts": 1798563900,
+"section": "gaming",
+"site": "news.xbox.com",
+"also": [],
+"score": 0,
+"name": "news.xbox.com",
+"summary": null
+},
+{
+"title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+"url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+"ts": 1798560000,
+"section": "gaming",
+"site": "news.xbox.com",
+"also": [],
+"score": 0,
+"name": "news.xbox.com"
 }
 ],
 "cars": [],
@@ -634,7 +777,7 @@
 "section": "enterprise",
 "site": "blog.github.com",
 "also": [],
-"score": 1.3740740740740742,
+"score": 0,
 "name": "blog.github.com",
 "summary": null
 },
@@ -659,7 +802,7 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 4.0,
+"score": 1.2925925925925927,
 "name": "NASA",
 "summary": null
 },
@@ -670,7 +813,7 @@
 "section": "space",
 "site": "nasa.gov",
 "also": [],
-"score": 1.4407407407407407,
+"score": 0,
 "name": "NASA",
 "summary": null
 },
