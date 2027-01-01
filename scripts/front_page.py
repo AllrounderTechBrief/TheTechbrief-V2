@@ -359,12 +359,13 @@ def build_data(feeds=None, seed=None):
     used, d = set(), {}
     fresh = [x for x in stories if now - x['ts'] < 18 * 3600 and x['section'] != 'space']
     HERO = {'ai', 'security', 'enterprise', 'social', 'creative'}  # top of the page: AI, security, IT and infra, social media, creative tech only
-    LEADF = os.path.join(DATA, 'front_lead.json')  # a lead story may stay on top for 12 hours at most
-    prev = json.load(open(LEADF, encoding='utf-8')) if os.path.exists(LEADF) else {}
-    tired = {prev['url']} if prev.get('url') and now - prev.get('since', now) > 12 * 3600 else set()
+    LEADF = os.path.join(DATA, 'front_lead.json')  # each story may be the lead for 12 hours in total, never again after that
+    seen = json.load(open(LEADF, encoding='utf-8')) if os.path.exists(LEADF) else {}
+    seen = {u: t for u, t in seen.items() if isinstance(t, (int, float)) and now - t < 7 * 86400}
+    tired = {u for u, t in seen.items() if now - t > 12 * 3600}
     d['lead'] = pick([x for x in fresh if x['section'] in HERO and x['url'] not in tired] or [x for x in stories if x['url'] not in tired] or stories, HERO, 1, used)
-    if d['lead'] and d['lead'][0]['url'] != prev.get('url'):
-        json.dump({'url': d['lead'][0]['url'], 'since': now}, open(LEADF, 'w', encoding='utf-8'))
+    if d['lead']: seen.setdefault(d['lead'][0]['url'], now)
+    json.dump(seen, open(LEADF, 'w', encoding='utf-8'))
     d['top'] = pick(stories, HERO, 3, used, 1)
     d['ai'] = pick(stories, {'ai'}, 8, used, 3)
     d['gadgets'] = pick(stories, {'gadgets'}, 8, used, 2)
