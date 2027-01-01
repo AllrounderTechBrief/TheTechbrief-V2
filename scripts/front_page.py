@@ -357,7 +357,8 @@ def build_data(feeds=None, seed=None):
         return base - age / 2
     stories = sorted(ours + cluster(items), key=lambda s: -rank(s))
     used, d = set(), {}
-    d['lead'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars'}, 1, used)
+    fresh = [x for x in stories if now - x['ts'] < 18 * 3600 and x['section'] != 'space']
+    d['lead'] = pick(fresh or stories, {'ai', 'gadgets', 'security', 'business', 'cars', 'gaming', 'enterprise'}, 1, used)
     d['top'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars', 'gaming', 'enterprise'}, 3, used, 1)
     d['ai'] = pick(stories, {'ai'}, 8, used, 3)
     d['gadgets'] = pick(stories, {'gadgets'}, 8, used, 2)
