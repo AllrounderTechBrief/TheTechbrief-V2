@@ -384,10 +384,11 @@ def render_home(d, editorial, desk_items=()):
     day = now.toordinal()
     tips, apps = (json.load(open(os.path.join(DATA, f), encoding='utf-8')) for f in ('tips.json', 'apps.json'))
     apps = [a for a in apps if not a.get('hidden')]
+    videos = json.load(open(os.path.join(DATA, 'videos.json'), encoding='utf-8')) if os.path.exists(os.path.join(DATA, 'videos.json')) else []
     turn = lambda l: l[day % len(l):] + l[:day % len(l)]
     page = env.get_template('template_front.html').render(
         desks=__import__('desks').DESKS, desk_items=desk_items, desk_art=lambda i, w=440: __import__('desks')._art(i, w), root='', current='',
-        d=d, tips=turn(tips)[:3], apps=turn(apps), label=LABEL, cover=cover, ago=ago, editorial=editorial[:6], iso=lambda t: datetime.fromtimestamp(t, timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
+        d=d, tips=turn(tips)[:3], apps=turn(apps), videos=videos, label=LABEL, cover=cover, ago=ago, editorial=editorial[:6], iso=lambda t: datetime.fromtimestamp(t, timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
         today=now.strftime('%A %d %B %Y').replace(' 0', ' '), built=now.strftime('%H:%M UTC'), year=now.year,
         count=len({s['site'] for v in d['by_section'].values() for s in v}))
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page)

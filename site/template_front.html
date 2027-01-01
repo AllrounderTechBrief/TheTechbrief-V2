@@ -60,6 +60,14 @@
   <div class="appgrid{{ ' many' if apps|length > 5 }}">{% for a in apps %}<a class="app" href="{{ a.url }}" rel="noopener"><img src="assets/apps/{{ a.img }}.webp" alt="" loading="lazy"><span class="tag">{{ a.tag }}</span><strong>{{ a.name }}</strong><span class="line">{{ a.line }}</span><span class="go">{{ a.cta }}</span></a>{% endfor %}</div>
 </div></section>
 
+{% if videos %}<section class="vids" id="videos" aria-label="Video tutorials"><div class="wrap">
+  <div class="head"><h2>Watch and learn</h2><p>Short video guides to our own apps. No sign-up needed to watch.</p></div>
+  <div class="vgrid">{% for v in videos %}<button type="button" class="vcard" data-v="{{ v.id }}" data-tall="{{ 1 if v.tall else 0 }}" data-link="{{ v.link }}" data-cta="{{ v.cta }}" data-title="{{ v.title }}" aria-label="Play video: {{ v.title }} ({{ v.dur // 60 }}:{{ '%02d' % (v.dur % 60) }})"><img src="assets/video/{{ v.id }}.jpg" alt="{{ v.app }} video tutorial: {{ v.title }}" loading="lazy"><span class="vdur">{{ v.dur // 60 }}:{{ '%02d' % (v.dur % 60) }}</span><span class="vplay" aria-hidden="true"></span><span class="vtxt"><i>{{ v.app }}</i><b>{{ v.title }}</b><span>{{ v.desc }}</span></span></button>{% endfor %}</div>
+</div>
+<dialog class="vmodal" id="vmodal" aria-label="Video player"><button type="button" class="vx" aria-label="Close video">&times;</button><video id="vplayer" controls playsinline preload="none"></video><p class="vfoot"><b id="vtitle"></b><a id="vlink" class="go" href="#" rel="noopener"></a></p></dialog>
+<script type="application/ld+json">[{% for v in videos %}{"@context":"https://schema.org","@type":"VideoObject","name":{{ v.title|tojson }},"description":{{ v.desc|tojson }},"thumbnailUrl":"https://www.thetechbrief.net/assets/video/{{ v.id }}.jpg","contentUrl":"https://www.thetechbrief.net/assets/video/{{ v.id }}.mp4","uploadDate":"{{ v.date }}","duration":"PT{{ v.dur // 60 }}M{{ v.dur % 60 }}S","publisher":{"@type":"Organization","name":"The Streamic Publications"}}{{ ',' if not loop.last }}{% endfor %}]</script>
+</section>{% endif %}
+
 {% if d.security %}<section class="wrap sec">
   <div class="head"><h2>Stay safe</h2><p>Security news worth knowing about.</p></div>
   <ol>{% for s in d.security %}<li>{{ card(s, pic=false) }}</li>{% endfor %}</ol>
@@ -87,6 +95,9 @@
 {
   for(const a of document.querySelectorAll('.arrows')){const r=document.getElementById(a.dataset.rail);
     for(const[t,d]of[['Previous',-1],['Next',1]]){const k=document.createElement('button');k.type='button';k.textContent=d<0?'←':'→';k.setAttribute('aria-label',t+' stories');k.onclick=()=>r.scrollBy({left:d*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});a.append(k)}}
+  const vm=document.getElementById('vmodal');if(vm){const pl=document.getElementById('vplayer');
+    for(const c of document.querySelectorAll('.vcard'))c.onclick=()=>{pl.src='assets/video/'+c.dataset.v+'.mp4';pl.poster='assets/video/'+c.dataset.v+'.jpg';vm.classList.toggle('tall',c.dataset.tall==='1');document.getElementById('vtitle').textContent=c.dataset.title;const l=document.getElementById('vlink');l.href=c.dataset.link;l.textContent=c.dataset.cta;vm.showModal();pl.play().catch(()=>{})};
+    vm.querySelector('.vx').onclick=()=>vm.close();vm.addEventListener('click',e=>{if(e.target===vm)vm.close()});vm.addEventListener('close',()=>{pl.pause();pl.removeAttribute('src');pl.load()})}
 }
 </script>
 </body>
