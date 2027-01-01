@@ -442,6 +442,8 @@ def privacy_pass(folder):
             t = re.sub(r'<!--[^>]*(?:AdSense|adsbygoogle|AD SLOT)(?:(?!-->).)*-->\s*', '', t, flags=re.S | re.I)
             if 'consent.js' not in t:
                 t = t.replace('</head>', '  <link rel="stylesheet" href="/assets/fonts/fonts.css">\n  <script src="/assets/consent.js" defer></script>\n</head>', 1)
+            if 'count.js' not in t and f != 'stats.html':
+                t = t.replace('</head>', '  <script src="/assets/count.js" defer></script>\n</head>', 1)
             if t != s:
                 open(p, 'w', encoding='utf-8').write(t); n += 1
     print(f'  ✓ privacy pass: {n} pages')

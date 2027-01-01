@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Site stats · The Tech Brief</title>
+<style>
+:root{--ink:#111318;--sub:#565b68;--line:#e4e6ec;--a:#1d5cff}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#f6f7f9}
+main{max-width:760px;margin:auto;padding:20px 16px 48px}h1{font-size:28px;margin:0 0 2px;letter-spacing:-.02em}.sub{color:var(--sub);margin:0 0 18px;font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.k{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.k b{display:block;font-size:28px;letter-spacing:-.02em}.k span{font-size:13px;color:var(--sub)}.k small{display:block;font-size:12px;color:var(--sub);margin-top:2px}
+h2{font-size:18px;margin:26px 0 10px}.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:140px}.bars div{flex:1;background:var(--a);border-radius:3px 3px 0 0;min-height:2px;position:relative}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);margin-top:6px}
+ol{margin:0;padding:0;list-style:none}li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}li:last-child{border:0}
+li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}li b{flex:none}.empty{color:var(--sub);font-size:14px}
+a{color:var(--a)}
+</style></head><body><main>
+<h1>Site stats</h1><p class="sub" id="note">Loading…</p>
+<div class="kpis">
+ <div class="k"><span>Today</span><b id="t-view">–</b><small id="t-more"></small></div>
+ <div class="k"><span>Last 7 days</span><b id="w-view">–</b><small id="w-more"></small></div>
+ <div class="k"><span>Last 30 days</span><b id="m-view">–</b><small id="m-more"></small></div>
+</div>
+<h2>Page views per day</h2><div class="box"><div class="bars" id="bars"></div><div class="axis"><span id="a0"></span><span id="a1"></span></div></div>
+<h2>Most read pages (30 days)</h2><div class="box"><ol id="pages"></ol></div>
+<h2>Clicks to other sites (30 days)</h2><div class="box"><ol id="clicks"></ol></div>
+<h2>Where visitors came from (30 days)</h2><div class="box"><ol id="from"></ol></div>
+<p class="sub" style="margin-top:22px">Views = pages opened. Visits = arrivals from outside the site. Clicks = taps on links to other websites, including our apps. No cookies, no personal data; bots are left out. <a href="/">Back to the front page</a></p>
+</main>
+<script>
+const $=id=>document.getElementById(id),f=n=>Number(n||0).toLocaleString('en-IE');
+fetch('https://tb-stats.itabmum.workers.dev/stats').then(r=>r.json()).then(d=>{
+  const days=[],now=new Date();for(let i=29;i>=0;i--)days.push(new Date(now-i*864e5).toISOString().slice(0,10));
+  const by={};for(const r of d.daily)(by[r.day]??={})[r.kind]=r.n;
+  const sum=(k,n)=>days.slice(-n).reduce((a,x)=>a+((by[x]||{})[k]||0),0);
+  for(const[id,n]of[['t',1],['w',7],['m',30]]){$(id+'-view').textContent=f(sum('view',n))+' views';$(id+'-more').textContent=f(sum('visit',n))+' visits · '+f(sum('click',n))+' clicks'}
+  const mx=Math.max(1,...days.map(x=>(by[x]||{}).view||0));
+  $('bars').innerHTML=days.map(x=>{const v=(by[x]||{}).view||0;return`<div style="height:${v/mx*100}%" title="${x}: ${v} views"></div>`}).join('');
+  $('a0').textContent=days[0].slice(5);$('a1').textContent='Today';
+  const list=(id,rows)=>{$(id).innerHTML=rows.length?rows.map(r=>`<li><span>${r.k.replace(/[<>&]/g,'')}</span><b>${f(r.n)}</b></li>`).join(''):'<li class="empty">Nothing yet</li>'};
+  list('pages',d.pages);list('clicks',d.clicks);list('from',d.from);
+  const all=Object.fromEntries(d.total.map(r=>[r.kind,r.n]));
+  $('note').textContent='Counting since 1 Jan 2027 · all-time '+f(all.view)+' views. Updates live.';
+}).catch(()=>{$('note').textContent='Could not load the numbers right now. Try again in a minute.'});
+</script>
+</body></html>

@@ -9,7 +9,7 @@
   <p>The Streamic Publications, Dublin - Ireland. <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p>
   <p class="links">{% for d in desks %}<a href="{{ root }}{{ d.slug }}.html">{{ d.name }}</a>{% endfor %}</p>
   <p class="links"><a href="{{ root }}subscribe.html">Subscribe</a><a href="{{ root }}about.html">About</a><a href="{{ root }}contact.html">Contact and complaints</a><a href="{{ root }}legal/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="{{ root }}legal/copyright.html">Sources and copyright</a><a href="{{ root }}legal/terms.html">Terms</a><a href="{{ root }}legal/disclaimer.html">Disclaimer</a></p>
-  <p class="fine">© {{ year }} The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
+  <p class="fine"><a href="{{ root }}stats.html" class="qs" rel="nofollow">©</a> {{ year }} The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
 </div></footer>
 <script>{const b=document.getElementById('beta'),day=new Date().toDateString();let x=false;try{x=localStorage.getItem('beta_x')===day}catch(e){}
 if(b&&!x){const f=()=>{if(scrollY>innerHeight*1.2){b.classList.add('show');b.inert=false;removeEventListener('scroll',f)}};addEventListener('scroll',f,{passive:true})}

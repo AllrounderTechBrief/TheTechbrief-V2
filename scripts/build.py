@@ -605,7 +605,7 @@ def sync_static_assets():
         if os.path.isdir(src):
             if os.path.exists(dst): shutil.rmtree(dst)
             shutil.copytree(src, dst)
-    for fname in ['about.html', 'contact.html', 'how-to.html', 'subscribe.html', 'robots.txt',
+    for fname in ['about.html', 'contact.html', 'how-to.html', 'subscribe.html', 'stats.html', 'robots.txt',
                   'sitemap.xml', 'template_category.html', 'template_home.html']:
         src = os.path.join(SITE_SRC, fname)
         if os.path.isfile(src):
@@ -1054,8 +1054,6 @@ def build_sitemap(editorial_articles: list, rss_slugs: list, desk_urls: list = (
         ('articles/how-to-factory-reset-android.html','2025-03-01'),
         ('articles/how-to-factory-reset-iphone.html','2025-03-01'),
         ('articles/how-to-upgrade-windows.html','2025-03-01'),
-        ('articles/how-to-remove-photo-background.html','2026-10-01'),
-        ('articles/how-to-upscale-photo.html','2026-10-01'),
     ]
 
     def u(loc, lastmod, freq, pri):
