@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google Consent Mode v2 (default denied – required for GDPR/EU) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCJEGDPW7G"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-YCJEGDPW7G');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IBM&#x27;s Programmatic Inference adds self‑checking to LLM outputs | The Tech Brief</title>
+  <meta name="description" content="IBM Research introduces Programmatic Inference, a two‑stage system that generates Python checks for LLM requests, improving accuracy and traceability while keeping models unchanged.">
+  <meta name="robots" content="index, follow">
+  <meta name="tb-category" content="ai-news">
+  <link rel="canonical" href="https://www.thetechbrief.net/articles/ibm-s-programmatic-inference-adds-self-checking-to-llm-outputs.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="The Tech Brief">
+  <meta property="og:title" content="IBM&#x27;s Programmatic Inference adds self‑checking to LLM outputs">
+  <meta property="og:description" content="IBM Research introduces Programmatic Inference, a two‑stage system that generates Python checks for LLM requests, improving accuracy and traceability while keeping models unchanged.">
+  <meta property="og:url" content="https://www.thetechbrief.net/articles/ibm-s-programmatic-inference-adds-self-checking-to-llm-outputs.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "IBM's Programmatic Inference adds self\u2011checking to LLM outputs", "description": "IBM Research introduces Programmatic Inference, a two\u2011stage system that generates Python checks for LLM requests, improving accuracy and traceability while keeping models unchanged.", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Prerak Mehta", "url": "https://www.thetechbrief.net/about.html"}, "publisher": {"@type": "Organization", "name": "The Tech Brief", "url": "https://www.thetechbrief.net/"}, "mainEntityOfPage": "https://www.thetechbrief.net/articles/ibm-s-programmatic-inference-adds-self-checking-to-llm-outputs.html", "isBasedOn": "https://huggingface.co/blog/ibm-research/programmatic-inference"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does ProgInf require retraining the entire language model?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only the Program Generator is trained, using a lightweight LoRA adapter; the Executor runs the unchanged Granite base model."}}, {"@type": "Question", "name": "Can ProgInf be used with models other than Granite?", "acceptedAnswer": {"@type": "Answer", "text": "The paper describes ProgInf as a training and inference recipe applicable to different models, although the demonstration uses Granite 4.1."}}, {"@type": "Question", "name": "What kind of checks can be expressed in the generated program?", "acceptedAnswer": {"@type": "Answer", "text": "Both deterministic Python validators (e.g., column headings, row counts, word\u2011count limits) and model\u2011judged requirements (e.g., semantic relevance) can be encoded as Requirement objects in Mellea."}}]}</script>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header" role="banner">
+  <a href="../index.html" class="header-brand"><div class="brand-icon">TB</div><span class="brand-name">Tech Brief</span></a>
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="site-nav" aria-expanded="false">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <nav id="site-nav" class="site-nav">
+    <a href="../index.html">Home</a><a href="../ai-news.html">AI News</a><a href="../broadcast-tech.html">Broadcast Tech</a><a href="../enterprise-tech.html">Enterprise Tech</a><a href="../cybersecurity-updates.html">Cybersecurity</a><a href="../mobile-gadgets.html">Mobile &amp; Gadgets</a><a href="../about.html" class="nav-cta">About</a>
+  </nav>
+</header>
+
+<main id="main-content">
+  <article class="page-wrap" style="max-width:740px;">
+    <div style="margin-bottom:12px;"><a href="../ai-news.html" style="font-size:13px;color:var(--accent);font-weight:700;">← AI News</a></div>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(28px,4vw,42px);line-height:1.18;margin-bottom:12px;">IBM&#x27;s Programmatic Inference adds self‑checking to LLM outputs</h1>
+    <div style="display:flex;gap:16px;align-items:center;margin-bottom:32px;padding-bottom:20px;border-bottom:2px solid var(--border);flex-wrap:wrap;">
+      <span style="font-size:13px;color:var(--ink-3);">By <a href="../about.html"><strong style="color:var(--ink);">Prerak Mehta</strong></a></span>
+      <span style="font-size:13px;color:var(--ink-3);">Published: December 15, 2026</span>
+      <span style="font-size:13px;color:var(--ink-3);">~3 min read</span>
+    </div>
+        <div class="info-box"><p><strong>The quick answer:</strong> Programmatic Inference (ProgInf) lets a language model generate a small Python program that embeds checks and repair logic for each request. The program runs on the same Granite base model, retrying calls that fail validation, which lifts benchmark scores and gives developers a verifiable answer trace.</p></div>
+    <h2>Why it matters</h2>
+    <p>IBM Research has released Programmatic Inference, or ProgInf, a framework that splits a request into two stages. A Program Generator writes a request‑specific Python script using the open‑source Mellea library, while an Executor runs the script and answers any model calls embedded in it. The generator is the only component that is trained, using a lightweight LoRA adapter on the Granite 4.1 model; the Executor uses the unmodified Granite base model.</p>
+    <p>The generated script combines ordinary Python computation with calls back to the language model for language‑oriented tasks. Each call is accompanied by checks – either deterministic Python validators or model‑judged requirements – and a repair strategy that can retry the call up to a fixed attempt budget. The whole process runs in a resource‑limited sandbox and returns the final answer, the program code, and an execution trace.</p>
+    <h2>What you need to know</h2>
+    <p>Current LLM deployments often rely on the application layer to spot errors such as missing table rows, word‑count violations, or ordering problems. ProgInf moves those checks inside the inference step, allowing the model to self‑verify and automatically retry failing calls. This reduces the need for external post‑processing and makes the output more trustworthy for downstream systems.</p>
+    <p>Benchmark results show the impact: across seven instruction‑following tests, ProgInf lifts average scores by 4.7 points for the 3‑billion‑parameter (3B) Granite model and by 5.3 points for the 8‑billion‑parameter (8B) version. Moreover, a 3B model equipped with ProgInf matches the direct performance of an 8B model (average score 42.1 versus 41.0). The three advertised benefits – in‑inference requirement checking, automatic repair, and an inspectable answer trace – directly address reliability concerns that many AI developers face.</p>
+    <h2>Our assessment</h2>
+    <p>ProgInf is model‑agnostic; the paper demonstrates it with Granite 4.1 at two scales (3B and 8B) but the same recipe can be applied to other models. The system relies on a vLLM‑hosted Granite base model that serves both the generator (via the LoRA adapter) and the executor (without any adapter). The generated Python runs in a sandbox that limits resources, and Mellea supplies helper functions such as Requirement objects and simple validation utilities.</p>
+    <p>A concrete example from the FollowBench suite asks for a three‑row table with a 20‑word limit per explanation. The Program Generator creates two requirements: a Python validator that checks headings, row count, column count and word count, and a model judgment that each explanation actually addresses why the Moon is visible during the day. The first attempt returns only a header, both requirements fail, and Mellea automatically retries the call up to three times, eventually producing a compliant table.</p>
+    <h2>What you should do</h2>
+    <p>ProgInf demonstrates that a modest amount of training – only the generator with a LoRA adapter – can yield substantial gains in correctness without altering the underlying LLM. By embedding deterministic checks alongside model judgments, it offers a clear path for developers who need verifiable outputs, especially in regulated or safety‑critical domains. The approach also aligns with earlier research such as PAL, Program of Thoughts, DSPy, LMQL, SGLang, TICK, neuro‑symbolic verification and VeriMAP, but it uniquely integrates generation, checking and repair in a single runtime program.</p>
+    <p>The reported score improvements (4.7 and 5.3 points) are modest in absolute terms but meaningful when the baseline models already perform well. More importantly, the ability to produce an execution trace gives developers insight into which checks passed or failed, a transparency feature that is rarely available in standard LLM APIs. The sandboxed execution model does add overhead, and the fixed attempt budget means that some complex failures may still surface, but the trade‑off appears favourable for many application scenarios.</p>
+    <h2>What you should do</h2>
+    <p>If you are building AI‑augmented agents, chat‑bots or data‑extraction pipelines, consider adopting ProgInf or a similar self‑checking pattern. Start by integrating the Mellea library and defining clear, deterministic requirements for the parts of the output you can validate (for example, table structure, numeric limits, or format). Pair those with model‑judged requirements for more subjective criteria, and configure a reasonable retry budget based on latency constraints.</p>
+    <p>When using Granite models, apply the lightweight LoRA adapter to the generator component and keep the executor on the base model to avoid extra training costs. Test the end‑to‑end flow on a representative benchmark or your own workload to confirm that the added checks improve the success rate without exceeding resource limits. Finally, retain the generated program and execution trace as part of your logging strategy; they provide valuable auditability for compliance or debugging purposes.</p>
+    <h2>Questions readers ask</h2>
+    <h3>Does ProgInf require retraining the entire language model?</h3><p>No. Only the Program Generator is trained, using a lightweight LoRA adapter; the Executor runs the unchanged Granite base model.</p>
+    <h3>Can ProgInf be used with models other than Granite?</h3><p>The paper describes ProgInf as a training and inference recipe applicable to different models, although the demonstration uses Granite 4.1.</p>
+    <h3>What kind of checks can be expressed in the generated program?</h3><p>Both deterministic Python validators (e.g., column headings, row counts, word‑count limits) and model‑judged requirements (e.g., semantic relevance) can be encoded as Requirement objects in Mellea.</p>
+    <h2>Sources</h2><ul><li><a href="https://huggingface.co/blog/ibm-research/programmatic-inference" rel="noopener" target="_blank">Programmatic Inference: Compiling Requests into Self-Verifying Programs</a> (huggingface.co)</li></ul>
+    <div style="margin-top:36px;padding-top:24px;border-top:2px solid var(--border);">
+      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> AI tools helped gather and organise the source material and prepare a first draft. Prerak Mehta checked the facts against the sources above, edited and approved this article. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-about"><span class="brand-name">The Tech Brief</span><p>Independent technology news and analysis. Updated every six hours, 24/7.</p></div>
+    <div class="footer-col"><h4>Categories</h4><a href="../ai-news.html">AI News</a><a href="../broadcast-tech.html">Broadcast Tech</a><a href="../enterprise-tech.html">Enterprise Tech</a><a href="../cybersecurity-updates.html">Cybersecurity</a><a href="../mobile-gadgets.html">Mobile &amp; Gadgets</a></div>
+    <div class="footer-col"><h4>Site Info</h4><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../legal/privacy.html">Privacy Policy</a><a href="../legal/terms.html">Terms of Use</a><a href="../legal/disclaimer.html">Disclaimer</a></div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="footer-year"></span> The Tech Brief — thetechbrief.net. All rights reserved.</span></div>
+</footer>
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>We use cookies. See our <a href="../legal/privacy.html">Privacy Policy</a>.</p><div class="cookie-actions"><button class="btn primary" id="cookieAccept">Accept All</button><button class="btn secondary" id="cookieReject">Reject</button></div></div>
+<script>document.getElementById('footer-year').textContent=new Date().getFullYear();(function(){var c=localStorage.getItem('cookieConsent');if(c){document.getElementById('cookieBanner').remove();return;}document.getElementById('cookieAccept').onclick=function(){localStorage.setItem('cookieConsent','yes');document.getElementById('cookieBanner').remove();};document.getElementById('cookieReject').onclick=function(){localStorage.setItem('cookieConsent','no');document.getElementById('cookieBanner').remove();};})();(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});})();</script>
+  <script src="../assets/cookie-consent.js"></script>
+</body>
+</html>
