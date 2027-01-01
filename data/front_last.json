@@ -1,6 +1,19 @@
 {
 "lead": [
 {
+"title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"url": "https://huggingface.co/blog/agentic-resource-discovery",
+"ts": 1798675200,
+"section": "ai",
+"site": "huggingface.co",
+"also": [],
+"score": 1,
+"name": "huggingface.co",
+"summary": null
+}
+],
+"top": [
+{
 "title": "NIST warns quantum‑ready shift as new math threatens classic encryption",
 "url": "news/2026-12-30-nist-warns-quantum-ready-shift-as-new-math-threatens-classic-encryptio.html",
 "ts": 1798632000,
@@ -24,9 +37,7 @@
 }
 ],
 "score": 108.02
-}
-],
-"top": [
+},
 {
 "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
 "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
@@ -54,31 +65,9 @@
 "score": 0,
 "name": "blog.github.com",
 "summary": null
-},
-{
-"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
-"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
-"ts": 1798632000,
-"section": "security",
-"site": "ncsc.gov.uk",
-"also": [],
-"score": 1,
-"name": "ncsc.gov.uk",
-"summary": null
 }
 ],
 "ai": [
-{
-"title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-"url": "https://huggingface.co/blog/agentic-resource-discovery",
-"ts": 1798588800,
-"section": "ai",
-"site": "huggingface.co",
-"also": [],
-"score": 1,
-"name": "huggingface.co",
-"summary": null
-},
 {
 "title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
 "url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
@@ -155,13 +144,35 @@
 "score": 1,
 "name": "openai.com",
 "summary": null
+},
+{
+"title": "A Sonnet for Another Machine",
+"url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+"ts": 1797984000,
+"section": "ai",
+"site": "openai.com",
+"also": [],
+"score": 1,
+"name": "openai.com",
+"summary": null
 }
 ],
 "gadgets": [
 {
-"title": "Samsung To Showcase C-Lab Startups at CES 2027",
-"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
-"ts": 1798531200,
+"title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+"url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+"ts": 1798444800,
+"section": "gadgets",
+"site": "news.samsung.com",
+"also": [],
+"score": 1,
+"name": "news.samsung.com",
+"summary": null
+},
+{
+"title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+"url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai",
+"ts": 1798444800,
 "section": "gadgets",
 "site": "news.samsung.com",
 "also": [],
@@ -171,6 +182,17 @@
 }
 ],
 "security": [
+{
+"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+"ts": 1798632000,
+"section": "security",
+"site": "ncsc.gov.uk",
+"also": [],
+"score": 1,
+"name": "ncsc.gov.uk",
+"summary": null
+},
 {
 "title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
 "url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
@@ -310,6 +332,17 @@
 "score": 0,
 "name": "blog.github.com",
 "summary": null
+},
+{
+"title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+"url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+"ts": 1798473600,
+"section": "enterprise",
+"site": "blog.github.com",
+"also": [],
+"score": 0,
+"name": "blog.github.com",
+"summary": null
 }
 ],
 "stream": [
@@ -369,6 +402,17 @@
 "summary": null
 },
 {
+"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+"ts": 1798632000,
+"section": "security",
+"site": "ncsc.gov.uk",
+"also": [],
+"score": 1,
+"name": "ncsc.gov.uk",
+"summary": null
+},
+{
 "title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
 "url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
 "ts": 1798617600,
@@ -392,17 +436,6 @@
 }
 ],
 "score": 107.81
-},
-{
-"title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-"url": "https://huggingface.co/blog/agentic-resource-discovery",
-"ts": 1798588800,
-"section": "ai",
-"site": "huggingface.co",
-"also": [],
-"score": 1,
-"name": "huggingface.co",
-"summary": null
 }
 ],
 "by_section": {
@@ -410,7 +443,7 @@
 {
 "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
 "url": "https://huggingface.co/blog/agentic-resource-discovery",
-"ts": 1798588800,
+"ts": 1798675200,
 "section": "ai",
 "site": "huggingface.co",
 "also": [],
@@ -503,7 +536,8 @@
 "site": "openai.com",
 "also": [],
 "score": 1,
-"name": "openai.com"
+"name": "openai.com",
+"summary": null
 },
 {
 "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -593,9 +627,20 @@
 ],
 "gadgets": [
 {
-"title": "Samsung To Showcase C-Lab Startups at CES 2027",
-"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
-"ts": 1798531200,
+"title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+"url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+"ts": 1798444800,
+"section": "gadgets",
+"site": "news.samsung.com",
+"also": [],
+"score": 1,
+"name": "news.samsung.com",
+"summary": null
+},
+{
+"title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+"url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai",
+"ts": 1798444800,
 "section": "gadgets",
 "site": "news.samsung.com",
 "also": [],
@@ -682,6 +727,26 @@
 "also": [],
 "score": 0,
 "name": "news.xbox.com"
+},
+{
+"title": "The Elder Scrolls: A Legacy of Innovation",
+"url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+"ts": 1798477200,
+"section": "gaming",
+"site": "news.xbox.com",
+"also": [],
+"score": 0,
+"name": "news.xbox.com"
+},
+{
+"title": "How modern indie games are channeling the original PlayStation era",
+"url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+"ts": 1798473600,
+"section": "gaming",
+"site": "blog.playstation.com",
+"also": [],
+"score": 0,
+"name": "blog.playstation.com"
 }
 ],
 "cars": [],
@@ -723,6 +788,17 @@
 "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
 "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
 "ts": 1798560000,
+"section": "enterprise",
+"site": "blog.github.com",
+"also": [],
+"score": 0,
+"name": "blog.github.com",
+"summary": null
+},
+{
+"title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+"url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+"ts": 1798473600,
 "section": "enterprise",
 "site": "blog.github.com",
 "also": [],
