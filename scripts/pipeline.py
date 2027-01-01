@@ -106,7 +106,11 @@ Return ONLY valid JSON with keys:
 title (reader-focused headline, max 80 chars), description (meta description, 140-160 chars),
 quick_answer (2-3 sentences), sections (list of 4-6 objects {heading, paragraphs: list of strings}),
 covering: What is happening / Why it matters / What you need to know / Our assessment / What you should do,
-faq (list of 2-3 {q, a}). Total body 900-1300 words."""
+faq (list of 2-3 {q, a}),
+focus_keyword (the single search phrase this article should rank for: pick from SEARCH PHRASES when one truly matches the story, otherwise a 2-5 word phrase a person would type into Google),
+related_keywords (list of 3-6 related phrases from SEARCH PHRASES that the article genuinely covers),
+image_alt (one plain sentence, max 120 chars, describing the article's cover image: a title card about the story; include the focus keyword naturally).
+SEO rules: use the focus keyword naturally in the title (near the start), the description, the first sentence of quick_answer and one section heading. Work related keywords in only where they read naturally. Write FAQ questions the way people search (use SEARCH PHRASES that are questions, if the source answers them). Never stuff keywords or repeat them unnaturally. Total body 900-1300 words."""
 
 
 def pick_model():
@@ -159,8 +163,74 @@ def check(d, src):
     return words, problems
 
 
+STOP = set('a an the and or of to in on for with by from at is are was be as its it this that new how what why will can your you our their into over about after'.split())
+
+
+def suggest(q):
+    """Real searches people type: Google's public autocomplete (free, no account)."""
+    try:
+        r = requests.get('https://suggestqueries.google.com/complete/search',
+                         params={'client': 'firefox', 'hl': 'en', 'gl': 'gb', 'q': q}, timeout=8)
+        return [x for x in r.json()[1] if x.lower() != q.lower()]
+    except Exception:
+        return []
+
+
+def keyword_research(title):
+    words = [w for w in re.findall(r"[A-Za-z0-9][A-Za-z0-9.+-]*", title) if w.lower() not in STOP]
+    seeds = [' '.join(words[:n]) for n in (2, 3) if len(words) >= n] or [title]
+    found = []
+    for sd in seeds:
+        found += suggest(sd)
+        for pre in ('what is', 'how to', 'is'):
+            found += [x for x in suggest(f'{pre} {sd}') if '?' not in x]
+        time.sleep(0.3)
+    out = []
+    for k in found:
+        if k not in out: out.append(k)
+    return out[:25]
+
+
 def slugify(t):
     return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')[:70]
+
+
+CAT_COLOUR = {'ai-news': '#ff5b2e', 'cybersecurity-updates': '#111318', 'mobile-gadgets': '#1d5cff', 'broadcast-tech': '#7a3cff',
+              'software-devops': '#0e8fa8', 'ai-tools': '#7c3aed', 'creative-tech': '#d9468c', 'social-media': '#00a878'}
+
+
+def cover(slug, title, cat):
+    """1200x675 title card, so the article has a real image for Google Search, Discover and social shares."""
+    from PIL import Image, ImageDraw, ImageFont
+    fp = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+    big, small = ImageFont.truetype(fp, 64), ImageFont.truetype(fp, 30)
+    im = Image.new('RGB', (1200, 675), CAT_COLOUR.get(cat, '#111318')); dr = ImageDraw.Draw(im)
+    dr.rectangle([0, 600, 1200, 675], fill='#ffffff')
+    dr.text((60, 618), 'THE TECH BRIEF', font=small, fill='#111318')
+    dr.text((60, 60), CAT_NAME.get(cat, '').upper(), font=small, fill='#ffffff')
+    lines, cur = [], ''
+    for w in title.split():
+        if dr.textlength((cur + ' ' + w).strip(), font=big) > 1080: lines.append(cur); cur = w
+        else: cur = (cur + ' ' + w).strip()
+    lines.append(cur)
+    y = 140
+    for ln in lines[:5]: dr.text((60, y), ln, font=big, fill='#ffffff'); y += 82
+    os.makedirs(os.path.join(ART, 'img'), exist_ok=True)
+    im.save(os.path.join(ART, 'img', f'{slug}.jpg'), quality=86)
+    return f'{SITE}/articles/img/{slug}.jpg'
+
+
+def related(cat, slug):
+    """Up to 3 of our own articles from the same section, for internal links."""
+    out = []
+    for f in sorted(os.listdir(ART), key=lambda f: -os.path.getmtime(os.path.join(ART, f))):
+        if not f.endswith('.html') or f.startswith('rss-') or f == f'{slug}.html': continue
+        t = open(os.path.join(ART, f), encoding='utf-8', errors='ignore').read(6000)
+        if f'name="tb-category" content="{cat}"' not in t: continue
+        m = re.search(r'<title>(.*?)(?: \| The Tech Brief)?</title>', t, re.S)
+        if m: out.append((f, html.unescape(m.group(1).strip())))
+        if len(out) == 3: break
+    return out
 
 
 def render(d, it, words):
@@ -171,15 +241,25 @@ def render(d, it, words):
     e = html.escape
     today = datetime.now(timezone.utc)
     iso, nice = today.strftime('%Y-%m-%d'), today.strftime('%B %d, %Y')
-    slug = slugify(d['title']); url = f'{SITE}/articles/{slug}.html'
+    kw = (d.get('focus_keyword') or '').strip()
+    slug = slugify(kw) if len(kw.split()) >= 3 and not os.path.exists(os.path.join(ART, slugify(kw) + '.html')) else slugify(d['title'])
+    url = f'{SITE}/articles/{slug}.html'
     cat = it['cat']; host = re.sub(r'^www\.', '', requests.utils.urlparse(it['link']).netloc)
     ld = {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': d['title'],
           'description': d['description'], 'datePublished': iso, 'dateModified': iso,
           'author': {'@type': 'Organization', 'name': 'The Streamic Publications', 'url': f'{SITE}/about.html'},
           'publisher': {'@type': 'Organization', 'name': 'The Tech Brief', 'url': SITE + '/'},
-          'mainEntityOfPage': url, 'isBasedOn': it['link']}
+          'mainEntityOfPage': url, 'isBasedOn': it['link'], 'inLanguage': 'en-GB',
+          'articleSection': CAT_NAME.get(cat, cat), 'keywords': ', '.join([kw] + list(d.get('related_keywords') or [])).strip(', ')}
+    img = cover(slug, d['title'], cat); alt = d.get('image_alt') or d['title']
+    ld['image'] = {'@type': 'ImageObject', 'url': img, 'width': 1200, 'height': 675}
+    ld_bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
+        {'@type': 'ListItem', 'position': 2, 'name': CAT_NAME.get(cat, cat), 'item': f'{SITE}/{cat}.html'},
+        {'@type': 'ListItem', 'position': 3, 'name': d['title'], 'item': url}]}
     faq = d.get('faq') or []
-    body = [f'<div class="info-box"><p><strong>The quick answer:</strong> {e(d["quick_answer"])}</p></div>']
+    body = [f'<figure style="margin:0 0 24px;"><img src="img/{slug}.jpg" alt="{e(alt)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;"></figure>',
+            f'<div class="info-box"><p><strong>The quick answer:</strong> {e(d["quick_answer"])}</p></div>']
     for s in d['sections']:
         body.append(f'<h2>{e(s["heading"])}</h2>')
         body += [f'<p>{e(p)}</p>' for p in s['paragraphs']]
@@ -194,12 +274,15 @@ def render(d, it, words):
     attrib = attrib.replace('[title/link]', f"{it['title']} ({it['link']})").replace('[date]', iso)
     if str(it.get('source_id', '')).startswith('eurostat'):
         attrib += ' Eurostat has no responsibility for this adapted text.'
+    rel = related(cat, slug)
+    if rel:
+        body.append('<h2>Related on The Tech Brief</h2><ul>' + ''.join(f'<li><a href="{f}">{e(t)}</a></li>' for f, t in rel) + '</ul>')
     body.append(f'<h2>Sources</h2><ul><li><a href="{e(it["link"])}" rel="noopener" target="_blank">{e(it["title"])}</a> ({e(srcrec.get("publisher") or host)})</li></ul>')
     if attrib:
         body.append(f'<p class="source-attribution"><small>{e(attrib)} Licence: <a href="{e(srcrec.get("licence_url", ""))}" rel="noopener" target="_blank">{e(srcrec.get("licence_url", ""))}</a>. This is our own adapted summary; the original was changed.</small></p>')
     head = f'''<title>{e(d["title"])} | The Tech Brief</title>
   <meta name="description" content="{e(d["description"])}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="tb-category" content="{cat}">
   <link rel="canonical" href="{url}">
   <meta property="og:type" content="article">
@@ -207,6 +290,14 @@ def render(d, it, words):
   <meta property="og:title" content="{e(d["title"])}">
   <meta property="og:description" content="{e(d["description"])}">
   <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{img}">
+  <meta property="og:image:alt" content="{e(alt)}">
+  <meta property="article:published_time" content="{iso}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{e(d["title"])}">
+  <meta name="twitter:description" content="{e(d["description"])}">
+  <meta name="twitter:image" content="{img}">
+  <script type="application/ld+json">{json.dumps(ld_bc)}</script>
   <script type="application/ld+json">{json.dumps(ld)}</script>
   {'<script type="application/ld+json">' + json.dumps(ld_faq) + '</script>' if faq else ''}
   '''
@@ -259,7 +350,8 @@ def main():
         if sr.decide(sr.sources().get(it['source_id']), it['link'])[0] != 'DRAFT_ALLOWED': continue  # hard gate
         src = fetch_text(it['link'])
         if len(src) < 800: print('  source too thin'); continue
-        d = groq(SYSTEM, f"TITLE: {it['title']}\nURL: {it['link']}\nCATEGORY: {CAT_NAME[it['cat']]}\n\nSOURCE TEXT:\n{src}")
+        kws = keyword_research(it['title'])
+        d = groq(SYSTEM, f"TITLE: {it['title']}\nURL: {it['link']}\nCATEGORY: {CAT_NAME[it['cat']]}\nSEARCH PHRASES (real Google searches): {'; '.join(kws) or 'none found'}\n\nSOURCE TEXT:\n{src}")
         seen.add(hashlib.md5(it['link'].encode()).hexdigest())
         if not d or not d.get('sections'): continue
         words, problems = check(d, src)

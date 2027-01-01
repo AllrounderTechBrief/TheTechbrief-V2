@@ -1086,7 +1086,18 @@ def build_sitemap(editorial_articles: list, rss_slugs: list, desk_urls: list = (
     lines += ['', '</urlset>']
     with open(os.path.join(SITE_OUT, 'sitemap.xml'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(lines))
-    robots = f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n"
+    # Google News sitemap: articles from the last 2 days
+    from datetime import datetime as _dt, timedelta as _td
+    cut = (_dt.utcnow() - _td(days=2)).strftime('%Y-%m-%d'); news = []
+    for a in editorial_articles:
+        d = str(a.get('pub_date') or a.get('date') or '')[:10]
+        if d >= cut and a.get('url'):
+            loc = a['url'] if a['url'].startswith('http') else f"{SITE_URL}/{a['url'].lstrip('/')}"
+            t = str(a.get('title', '')).replace('&', '&amp;').replace('<', '&lt;')
+            news.append(f'  <url><loc>{loc}</loc><news:news><news:publication><news:name>The Tech Brief</news:name><news:language>en</news:language></news:publication><news:publication_date>{d}</news:publication_date><news:title>{t}</news:title></news:news></url>')
+    with open(os.path.join(SITE_OUT, 'news-sitemap.xml'), 'w', encoding='utf-8') as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' + '\n'.join(news) + '\n</urlset>\n')
+    robots = f"User-agent: *\nAllow: /\nDisallow: /stats.html\n\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/news-sitemap.xml\n"
     for p in [os.path.join(SITE_OUT, 'robots.txt'), os.path.join(SITE_SRC, 'robots.txt')]:
         with open(p, 'w', encoding='utf-8') as f: f.write(robots)
     print(f'  ✓ sitemap.xml ({len(static)+len(fixed)+len(editorial_articles)+len(rss_slugs)} URLs)')

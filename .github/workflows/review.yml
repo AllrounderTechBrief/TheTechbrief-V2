@@ -32,7 +32,11 @@ jobs:
               gh api -X PUT repos/$REPO/pulls/$PR/merge -f merge_method=squash >/dev/null
               gh api -X DELETE repos/$REPO/git/refs/heads/$BR >/dev/null || true
               gh api -X POST repos/$REPO/actions/workflows/build.yml/dispatches -f ref=main -f 'inputs[skip_generate]=true' >/dev/null
-              say "✅ Approved. The articles will be live on https://www.thetechbrief.net in about 3 minutes." ;;
+              say "✅ Approved. The articles will be live on https://www.thetechbrief.net in about 3 minutes."
+              URLS=$(gh api repos/$REPO/pulls/$PR/files --jq '[.[].filename|select(test("^site/articles/.*\\.html$"))|sub("^site";"https://www.thetechbrief.net")]')
+              sleep 300
+              curl -s -o /dev/null -w "IndexNow %{http_code}\n" -H "Content-Type: application/json" https://api.indexnow.org/indexnow \
+                -d "{\"host\":\"www.thetechbrief.net\",\"key\":\"d7377c7af397a7b24290e91ec8ac0863\",\"keyLocation\":\"https://www.thetechbrief.net/assets/indexnow-d7377c7af397a7b24290e91ec8ac0863.txt\",\"urlList\":$(echo "$URLS" | jq -c '. + ["https://www.thetechbrief.net/"]')}" || true ;;
             reject*|no*|delete*)
               gh api -X PATCH repos/$REPO/pulls/$PR -f state=closed >/dev/null
               say "🗑️ Rejected. Nothing was published." ;;
