@@ -38,6 +38,11 @@
 </section>
 {% if d.top %}<section class="wrap three" aria-label="More top stories">{% for s in d.top %}{{ card(s, wide=440) }}{% endfor %}</section>{% endif %}
 
+<section class="apps" id="apps"><div class="wrap">
+  <div class="head"><h2>Made by us</h2><p>Our own apps, shown in a new order every day.</p></div>
+  <div class="appgrid{{ ' many' if apps|length > 5 }}">{% for a in apps %}<a class="app" href="{{ a.url }}" rel="noopener"><img src="assets/apps/{{ a.img }}.webp" alt="" loading="lazy"><span class="tag">{{ a.tag }}</span><strong>{{ a.name }}</strong><span class="line">{{ a.line }}</span><span class="go">{{ a.cta }}</span></a>{% endfor %}</div>
+</div></section>
+
 {% if desk_items %}<section class="wrap desks" aria-label="Our seven desks">
   <div class="head"><h2>From our desks</h2><p>The latest sourced story from each desk, in our order of priority.</p></div>
   <ol class="deskrow">{% for dk in desks %}{% set top = desk_items|selectattr('desk','equalto',dk.key)|first %}<li><a class="dname dot {{ dk.key }}" href="{{ dk.slug }}.html">{{ dk.name }}</a>{% if top %}<a class="dstory" href="{{ top.url }}">{{ top.title }}</a><span>Source: {{ top.source.name }}</span>{% else %}<span>New stories soon.</span>{% endif %}</li>{% endfor %}</ol>
@@ -54,11 +59,6 @@
   <div class="head"><h2>Gadgets and everyday tech</h2><div class="arrows" data-rail="r-g"></div></div>
   <div class="rail tall" id="r-g" tabindex="0" aria-label="Gadget stories, scroll sideways">{% for s in d.gadgets %}{{ card(s, sum=false, wide=370) }}{% endfor %}</div>
 </section>{% endif %}
-
-<section class="apps" id="apps"><div class="wrap">
-  <div class="head"><h2>Made by us</h2><p>Our own apps, shown in a new order every day.</p></div>
-  <div class="appgrid{{ ' many' if apps|length > 5 }}">{% for a in apps %}<a class="app" href="{{ a.url }}" rel="noopener"><img src="assets/apps/{{ a.img }}.webp" alt="" loading="lazy"><span class="tag">{{ a.tag }}</span><strong>{{ a.name }}</strong><span class="line">{{ a.line }}</span><span class="go">{{ a.cta }}</span></a>{% endfor %}</div>
-</div></section>
 
 {% if videos %}<section class="vids" id="videos" aria-label="Video tutorials"><div class="wrap">
   <div class="head"><h2>Watch and learn</h2><p>Short video guides to our own apps. No sign-up needed to watch.</p></div>

@@ -182,3 +182,11 @@ footer{padding-bottom:96px}
 .vfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px}.vfoot b{font-size:15px}.vfoot .go{background:#fff;color:#111;min-height:40px;font-size:14px;flex:none}
 @media(max-width:1100px){.vgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-right:-18px;padding-bottom:6px;scrollbar-width:none}.vcard{flex:0 0 min(300px,74vw);scroll-snap-align:start}}
 @media(max-width:560px){.vfoot{flex-direction:column;align-items:flex-start}}
+
+/* apps: compact store-style rows on phones */
+@media(max-width:680px){.appgrid,.appgrid.many{display:grid;grid-template-columns:1fr;gap:10px;margin-right:0;overflow:visible}
+.appgrid .app,.appgrid .app:first-child{display:grid;grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:12px;row-gap:2px;padding:10px;border-radius:16px;flex:none;align-items:start}
+.appgrid .app img,.appgrid .app:first-child img{grid-row:1/5;grid-column:1;width:88px;height:88px;min-height:0;margin:0;aspect-ratio:1;object-fit:cover;object-position:0 50%;border-radius:12px;flex:none}
+.appgrid .app .tag{grid-column:2;font-size:11.5px;line-height:1.3}.appgrid .app strong,.appgrid .app:first-child strong{grid-column:2;font-size:17px}
+.appgrid .app .line,.appgrid .app:first-child .line{grid-column:2;font-size:13.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.appgrid .app .go{grid-column:2;grid-row:4;justify-self:start;margin:6px 0 0;min-height:34px;padding:0 14px;font-size:13px}}
