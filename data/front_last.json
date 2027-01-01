@@ -53,6 +53,117 @@
 "score": 107.81
 },
 {
+"title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+"url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+"ts": 1798632000,
+"section": "security",
+"site": "cisa.gov",
+"also": [
+{
+"site": "nist.gov",
+"name": "nist.gov",
+"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+}
+],
+"score": 5.92962962962963,
+"name": "cisa.gov",
+"summary": null
+},
+{
+"title": "Dropbox transforms product launch process with AWS Quick",
+"url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+"ts": 1798648367,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 2.434783950617284,
+"name": "AWS",
+"summary": null
+}
+],
+"ai": [
+{
+"title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+"ts": 1798563005,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+"ts": 1798545600,
+"section": "ai",
+"site": "nist.gov",
+"also": [],
+"score": 1,
+"name": "nist.gov",
+"summary": null
+},
+{
+"title": "The latest AI news we announced in December 2026",
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"ts": 1798556400,
+"section": "ai",
+"site": "blog.google",
+"also": [],
+"score": -1,
+"name": "Google blog",
+"summary": null
+},
+{
+"title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+"url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+"ts": 1798475445,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+"ts": 1798076284,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Joshua Kutryk will head outside the International Space Station for a third time",
+"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
+"ts": 1798034952,
+"section": "ai",
+"site": "canada.ca",
+"also": [],
+"score": 1,
+"name": "canada.ca",
+"summary": null
+}
+],
+"gadgets": [
+{
+"title": "Samsung To Showcase C-Lab Startups at CES 2027",
+"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"ts": 1798531200,
+"section": "gadgets",
+"site": "news.samsung.com",
+"also": [],
+"score": 1,
+"name": "news.samsung.com",
+"summary": null
+}
+],
+"security": [
+{
 "title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
 "url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
 "ts": 1798560000,
@@ -73,43 +184,17 @@
 "score": 103.17
 },
 {
-"title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
 "ts": 1798632000,
-"section": "ai",
-"site": "nist.gov",
+"section": "security",
+"site": "ncsc.gov.uk",
 "also": [],
 "score": 1.9296296296296296,
-"name": "nist.gov",
+"name": "ncsc.gov.uk",
 "summary": null
 }
 ],
-"ai": [
-{
-"title": "Joshua Kutryk will head outside the International Space Station for a third time",
-"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
-"ts": 1798034952,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
-},
-{
-"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
-"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
-"ts": 1798545600,
-"section": "ai",
-"site": "nist.gov",
-"also": [],
-"score": 1,
-"name": "nist.gov",
-"summary": null
-}
-],
-"gadgets": [],
-"security": [],
 "space": [
 {
 "title": "Artemis III SLS Short Stack Rolls Out",
@@ -135,7 +220,19 @@
 }
 ],
 "cars": [],
-"gaming": [],
+"gaming": [
+{
+"title": "Does This Man Have the Strangest Job at an XBOX Studio?",
+"url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+"ts": 1798650000,
+"section": "gaming",
+"site": "news.xbox.com",
+"also": [],
+"score": 1.4851851851851854,
+"name": "news.xbox.com",
+"summary": null
+}
+],
 "business": [
 {
 "title": "Samsung to showcase AI, health and robotics startups at CES 2027",
@@ -158,7 +255,30 @@
 "score": 102.81
 }
 ],
-"enterprise": [],
+"enterprise": [
+{
+"title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+"url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+"ts": 1798646400,
+"section": "enterprise",
+"site": "blog.github.com",
+"also": [],
+"score": 1.3740740740740742,
+"name": "blog.github.com",
+"summary": null
+},
+{
+"title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"ts": 1798560000,
+"section": "enterprise",
+"site": "blog.github.com",
+"also": [],
+"score": 0,
+"name": "blog.github.com",
+"summary": null
+}
+],
 "stream": [
 {
 "title": "Artemis III SLS Short Stack Rolls Out",
@@ -169,6 +289,17 @@
 "also": [],
 "score": 4.0,
 "name": "NASA",
+"summary": null
+},
+{
+"title": "Does This Man Have the Strangest Job at an XBOX Studio?",
+"url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+"ts": 1798650000,
+"section": "gaming",
+"site": "news.xbox.com",
+"also": [],
+"score": 1.4851851851851854,
+"name": "news.xbox.com",
 "summary": null
 },
 {
@@ -183,78 +314,92 @@
 "summary": null
 },
 {
-"title": "Dramatic, Colorful Scene in Orion A",
-"url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
-"ts": 1798557900,
-"section": "space",
-"site": "nasa.gov",
+"title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+"url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+"ts": 1798646400,
+"section": "enterprise",
+"site": "blog.github.com",
 "also": [],
-"score": 0,
-"name": "NASA"
-},
-{
-"title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
-"url": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
-"ts": 1798545600,
-"section": "ai",
-"site": "nist.gov",
-"also": [],
-"score": 1,
-"name": "nist.gov",
+"score": 1.3740740740740742,
+"name": "blog.github.com",
 "summary": null
 },
 {
-"title": "Samsung to showcase AI, health and robotics startups at CES 2027",
-"url": "news/2026-12-29-samsung-to-showcase-ai-health-and-robotics-startups-at-ces-2027.html",
-"ts": 1798531200,
-"section": "business",
-"site": "news.samsung.com",
+"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+"ts": 1798632000,
+"section": "security",
+"site": "ncsc.gov.uk",
+"also": [],
+"score": 1.9296296296296296,
+"name": "ncsc.gov.uk",
+"summary": null
+},
+{
+"title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+"ts": 1798563005,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
+"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
+"ts": 1798560000,
+"section": "security",
+"site": "blog.github.com",
 "name": "The Tech Brief",
-"summary": "Samsung Electronics will host a C‑Lab exhibition at CES 2027 in Las Vegas, featuring ten startups from its C‑Lab Outside program. Among the demos, NanoForge AI will present an AI‑driven platform for automated materials design and synthesis, while Lansik will unveil a new GLP‑1 companion feature for its Glucofit service. Rebodis will also bring its wearable robotic knee‑assist device, ReboStep, to the show. Samsung originally introduced C‑Lab Inside projects at CES back in 2016, and the upcoming exhibit continues that tradition.",
-"why": "The showcase highlights Samsung's role in accelerating emerging technologies, from AI‑guided material creation to health‑focused wearables, signaling broader industry trends toward integrated, smart solutions.",
+"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
+"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
 "ours": true,
 "primary": {
-"name": "Samsung Newsroom",
-"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"name": "GitHub",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
 "basis": "feed",
 "licence": "Company announcement",
 "licence_url": ""
 },
 "also": [],
-"score": 102.81
-},
-{
-"title": "Webb Telescope Brings Hidden Stars to Light",
-"url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
-"ts": 1798471980,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA"
-},
-{
-"title": "Christmas in Low Earth Orbit",
-"url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
-"ts": 1798041300,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA"
+"score": 103.17
 }
 ],
 "by_section": {
 "ai": [
 {
-"title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
-"ts": 1798632000,
+"title": "Dropbox transforms product launch process with AWS Quick",
+"url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+"ts": 1798648367,
 "section": "ai",
-"site": "nist.gov",
+"site": "aws.amazon.com",
 "also": [],
-"score": 1.9296296296296296,
-"name": "nist.gov",
+"score": 2.434783950617284,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+"ts": 1798563005,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "The latest AI news we announced in December 2026",
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"ts": 1798556400,
+"section": "ai",
+"site": "blog.google",
+"also": [],
+"score": -1,
+"name": "Google blog",
 "summary": null
 },
 {
@@ -267,6 +412,48 @@
 "score": 1,
 "name": "nist.gov",
 "summary": null
+},
+{
+"title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+"url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+"ts": 1798475445,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+"ts": 1798076284,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS",
+"summary": null
+},
+{
+"title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+"url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+"ts": 1798070065,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS"
+},
+{
+"title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+"url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+"ts": 1798062739,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS"
 },
 {
 "title": "Joshua Kutryk will head outside the International Space Station for a third time",
@@ -278,6 +465,16 @@
 "score": 1,
 "name": "canada.ca",
 "summary": null
+},
+{
+"title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+"url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+"ts": 1797981982,
+"section": "ai",
+"site": "aws.amazon.com",
+"also": [],
+"score": 1,
+"name": "AWS"
 }
 ],
 "security": [
@@ -307,6 +504,34 @@
 "score": 108.02
 },
 {
+"title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+"url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+"ts": 1798632000,
+"section": "security",
+"site": "cisa.gov",
+"also": [
+{
+"site": "nist.gov",
+"name": "nist.gov",
+"url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+}
+],
+"score": 5.92962962962963,
+"name": "cisa.gov",
+"summary": null
+},
+{
+"title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+"ts": 1798632000,
+"section": "security",
+"site": "ncsc.gov.uk",
+"also": [],
+"score": 1.9296296296296296,
+"name": "ncsc.gov.uk",
+"summary": null
+},
+{
 "title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
 "url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
 "ts": 1798560000,
@@ -327,8 +552,31 @@
 "score": 103.17
 }
 ],
-"gadgets": [],
+"gadgets": [
+{
+"title": "Samsung To Showcase C-Lab Startups at CES 2027",
+"url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+"ts": 1798531200,
+"section": "gadgets",
+"site": "news.samsung.com",
+"also": [],
+"score": 1,
+"name": "news.samsung.com",
+"summary": null
+}
+],
 "gaming": [
+{
+"title": "Does This Man Have the Strangest Job at an XBOX Studio?",
+"url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+"ts": 1798650000,
+"section": "gaming",
+"site": "news.xbox.com",
+"also": [],
+"score": 1.4851851851851854,
+"name": "news.xbox.com",
+"summary": null
+},
 {
 "title": "Samsung launches world’s first 49‑inch Dual QHD gaming monitor",
 "url": "news/2026-12-30-samsung-launches-world-s-first-49-inch-dual-qhd-gaming-monitor.html",
@@ -378,7 +626,30 @@
 "score": 102.81
 }
 ],
-"enterprise": [],
+"enterprise": [
+{
+"title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+"url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+"ts": 1798646400,
+"section": "enterprise",
+"site": "blog.github.com",
+"also": [],
+"score": 1.3740740740740742,
+"name": "blog.github.com",
+"summary": null
+},
+{
+"title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"ts": 1798560000,
+"section": "enterprise",
+"site": "blog.github.com",
+"also": [],
+"score": 0,
+"name": "blog.github.com",
+"summary": null
+}
+],
 "broadcast": [],
 "space": [
 {
@@ -427,16 +698,6 @@
 "title": "Christmas in Low Earth Orbit",
 "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
 "ts": 1798041300,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA"
-},
-{
-"title": "Space Out in the Large Magellanic Cloud",
-"url": "https://www.nasa.gov/image-detail/lmc-bar/",
-"ts": 1797955020,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
