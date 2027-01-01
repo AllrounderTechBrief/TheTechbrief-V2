@@ -114,6 +114,7 @@ def collect(feeds):
     bsites |= BLOCKED
     from feed_policy import allowed
     reg_hosts = sr.registry_hosts()
+    first = {_site(x['feed_url']) for x in sr.sources().values() if x.get('rights_status') == 'DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM' and x.get('feed_url')}
     jobs = [(sec, u) for sec, u in jobs if _site(u) not in bsites and allowed(u)]
     for sec, url in jobs:
         try:
@@ -141,7 +142,7 @@ def collect(feeds):
             elif img and lic:
                 who = _text(e.get('author')) or NAMES.get(it['site'], it['site'])
                 it['image_src'], it['credit'], it['credit_url'] = img, f'Image: {who}, {lic[0]}', lic[1]
-            if sec != 'space' and any(_site(link) == h or _site(link).endswith('.' + h) for h in reg_hosts) and not briefs.is_tech(title, desc): continue  # government/registry feeds: strict tech-only filter
+            if sec != 'space' and _site(link) not in first and _site(url) not in first and any(_site(link) == h or _site(link).endswith('.' + h) for h in reg_hosts) and not briefs.is_tech(title, desc): continue  # government/registry feeds: strict tech-only filter
             if sec == 'ai' and it['site'] == 'technologyreview.com' and not re.search(r'\bAI\b|chatbot|LLM|model', title): continue
             items.append(it)
         print(f'    {len(items) - n0:>2} of {len(entries):>2} from {url}')
@@ -352,8 +353,8 @@ def build_data(feeds=None, seed=None):
     now = time.time()
     def rank(s):  # fresher first: our own briefs get a head start, but it fades with age
         age = max(0, (now - s['ts']) / 3600)
-        base = (s.get('score', 0) - 100 + 6) if s.get('ours') else s.get('score', 0)
-        return base - age / 3
+        base = min(s.get('score', 0) - 100, 8) if s.get('ours') else s.get('score', 0)
+        return base - age / 2
     stories = sorted(ours + cluster(items), key=lambda s: -rank(s))
     used, d = set(), {}
     d['lead'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars'}, 1, used)
