@@ -163,3 +163,4 @@ nav{gap:6px 22px}nav a{font-weight:600;font-size:15px}nav a[aria-current]{border
 footer{padding-bottom:96px}
 @media(max-width:680px){.promo .wrap{grid-template-columns:minmax(0,1fr) auto 36px;gap:8px}.promo .go{grid-row:1;grid-column:2;min-height:38px;padding:0 14px;font-size:14px}.promo button{grid-row:1;grid-column:3;width:36px}.promo span{display:none}.promo b{display:block;font-size:15px;line-height:1.2}.promo i{display:block;font-size:10.5px}}
 @media(prefers-reduced-motion:reduce){.menu,.promo{transition:none}}
+.qs{text-decoration:none;color:inherit}
