@@ -1,3 +1,9 @@
+<aside class="promo" id="beta" inert aria-label="Our own app: My Desktop Hub"><div class="wrap">
+  <img src="{{ root }}assets/apps/my-desktop-hub.webp" width="540" height="304" alt="">
+  <p><i>Our app</i><b>Try our utility: My Desktop Hub</b><span>Mail, calendar, tasks and files on one calm Windows screen. Free.</span></p>
+  <a class="go" href="https://mydesktophub.thestreamic.in/?utm_source=thetechbrief&amp;utm_medium=own_site&amp;utm_campaign=top_banner" rel="noopener">Get it free</a>
+  <button type="button" id="beta-x" aria-label="Hide this message">×</button>
+</div></aside>
 <footer><div class="wrap">
   <p class="brand">The Tech Brief</p>
   <p>The Streamic Publications, Dublin - Ireland. <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p>
@@ -5,5 +11,11 @@
   <p class="links"><a href="{{ root }}subscribe.html">Subscribe</a><a href="{{ root }}about.html">About</a><a href="{{ root }}contact.html">Contact and complaints</a><a href="{{ root }}legal/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="{{ root }}legal/copyright.html">Sources and copyright</a><a href="{{ root }}legal/terms.html">Terms</a><a href="{{ root }}legal/disclaimer.html">Disclaimer</a></p>
   <p class="fine">© {{ year }} The Tech Brief. Names and trademarks belong to their owners and are used only to say what a story is about. We are not connected to or endorsed by them.</p>
 </div></footer>
-<script>{const b=document.getElementById('beta'),day=new Date().toDateString();try{if(localStorage.getItem('beta_x')===day)b.hidden=true}catch(e){}document.getElementById('beta-x').onclick=()=>{b.hidden=true;try{localStorage.setItem('beta_x',day)}catch(e){}}}</script>
+<script>{const b=document.getElementById('beta'),day=new Date().toDateString();let x=false;try{x=localStorage.getItem('beta_x')===day}catch(e){}
+if(b&&!x){const f=()=>{if(scrollY>innerHeight*1.2){b.classList.add('show');b.inert=false;removeEventListener('scroll',f)}};addEventListener('scroll',f,{passive:true})}
+if(b)document.getElementById('beta-x').onclick=()=>{b.classList.remove('show');b.inert=true;try{localStorage.setItem('beta_x',day)}catch(e){}};
+const m=document.getElementById('menu'),o=document.getElementById('menu-open');
+o.onclick=()=>{m.showModal();o.setAttribute('aria-expanded','true')};document.getElementById('menu-close').onclick=()=>m.close();
+m.addEventListener('close',()=>o.setAttribute('aria-expanded','false'));m.addEventListener('click',e=>{if(e.target===m||e.target.closest('a'))m.close()});
+const t=document.getElementById('topbar'),h=document.querySelector('.mast .brand');if(h&&'IntersectionObserver'in window)new IntersectionObserver(([e])=>t.classList.toggle('scrolled',!e.isIntersecting)).observe(h)}</script>
 <script src="/assets/consent.js" defer></script>
