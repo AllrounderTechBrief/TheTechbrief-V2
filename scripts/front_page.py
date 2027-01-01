@@ -28,7 +28,7 @@ SECTIONS = {  # feed category -> section on the front page
 EXTRA = {'space': ['https://www.nasa.gov/feeds/iotd-feed/'], 'ai': ['https://blog.google/technology/ai/rss/', 'https://www.wired.com/feed/tag/ai/latest/rss', 'https://arstechnica.com/ai/feed/', 'https://www.technologyreview.com/feed/', 'https://techcrunch.com/category/artificial-intelligence/feed/'],
          'security': ['https://www.bleepingcomputer.com/feed/', 'https://krebsonsecurity.com/feed/']}
 LABEL = {'ai': 'AI', 'security': 'Security', 'gadgets': 'Gadgets', 'gaming': 'Gaming', 'cars': 'Cars', 'business': 'Business',
-         'enterprise': 'Work tech', 'broadcast': 'Broadcast', 'space': 'Space'}
+         'enterprise': 'IT and infra', 'broadcast': 'Broadcast', 'space': 'Space', 'social': 'Social media', 'creative': 'Creative tech'}
 NAMES = {'techcrunch.com': 'TechCrunch', 'wired.com': 'WIRED', 'technologyreview.com': 'MIT Technology Review', 'venturebeat.com': 'VentureBeat',
          'theverge.com': 'The Verge', 'tvbeurope.com': 'TVBEurope', 'newscaststudio.com': 'NewscastStudio', 'aws.amazon.com': 'AWS', 'zdnet.com': 'ZDNET',
          'infoworld.com': 'InfoWorld', 'theregister.com': 'The Register', 'siliconangle.com': 'SiliconANGLE', 'crn.com': 'CRN', 'csoonline.com': 'CSO',
@@ -104,7 +104,7 @@ def collect(feeds):
     jobs = [(SECTIONS[c], u) for c, us in feeds.items() if c in SECTIONS for u in us] + [(s, u) for s, us in EXTRA.items() for u in us]
     import source_rights as sr  # registry feeds: one job per unique feed URL, discovery only unless cleared
     REG = {'AI': 'ai', 'Gadgets': 'gadgets', 'Security': 'security', 'Cars': 'cars', 'Gaming': 'gaming',
-           'Business': 'business', 'Work tech': 'enterprise', 'How-to': 'enterprise'}
+           'Business': 'business', 'Work tech': 'enterprise', 'How-to': 'enterprise', 'Social': 'social', 'Creative': 'creative'}
     have = {u for _, u in jobs}
     for x in sr.sources().values():
         if x.get('rights_state') == 'HOLD' or not x.get('enabled') or x.get('feed_url') in have: continue
@@ -358,8 +358,9 @@ def build_data(feeds=None, seed=None):
     stories = sorted(ours + cluster(items), key=lambda s: -rank(s))
     used, d = set(), {}
     fresh = [x for x in stories if now - x['ts'] < 18 * 3600 and x['section'] != 'space']
-    d['lead'] = pick(fresh or stories, {'ai', 'gadgets', 'security', 'business', 'cars', 'gaming', 'enterprise'}, 1, used)
-    d['top'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars', 'gaming', 'enterprise'}, 3, used, 1)
+    HERO = {'ai', 'security', 'enterprise', 'social', 'creative'}  # top of the page: AI, security, IT and infra, social media, creative tech only
+    d['lead'] = pick([x for x in fresh if x['section'] in HERO] or stories, HERO, 1, used)
+    d['top'] = pick(stories, HERO, 3, used, 1)
     d['ai'] = pick(stories, {'ai'}, 8, used, 3)
     d['gadgets'] = pick(stories, {'gadgets'}, 8, used, 2)
     d['security'] = pick(stories, {'security'}, 5, used, 2)

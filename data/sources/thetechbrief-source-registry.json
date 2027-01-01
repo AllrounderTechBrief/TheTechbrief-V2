@@ -814,8 +814,7 @@
       "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
       "licenseUrl": "",
       "categories": [
-        "Business",
-        "AI"
+        "Social"
       ],
       "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
       "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
@@ -861,6 +860,141 @@
       "licenseUrl": "",
       "categories": [
         "Work tech"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "adobe_blog": {
+      "title": "Adobe Blog",
+      "publisher": "Adobe",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.adobe.com/feed.xml",
+      "htmlUrl": "https://blog.adobe.com/feed.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Creative"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "adobe_dev_blog": {
+      "title": "Adobe Developers Blog",
+      "publisher": "Adobe",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.developer.adobe.com/rss.xml",
+      "htmlUrl": "https://blog.developer.adobe.com/rss.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Creative"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "canva_newsroom": {
+      "title": "Canva Newsroom",
+      "publisher": "Canva",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://www.canva.com/newsroom/news/rss.xml",
+      "htmlUrl": "https://www.canva.com/newsroom/news/rss.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Creative"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "figma_blog": {
+      "title": "Figma blog",
+      "publisher": "Figma",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://www.figma.com/blog/feed/atom.xml",
+      "htmlUrl": "https://www.figma.com/blog/feed/atom.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Creative"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "youtube_blog": {
+      "title": "YouTube Official Blog",
+      "publisher": "Google",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.youtube/rss/",
+      "htmlUrl": "https://blog.youtube/rss/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Social"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "tiktok_newsroom": {
+      "title": "TikTok Newsroom",
+      "publisher": "TikTok",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://newsroom.tiktok.com/en-us/rss",
+      "htmlUrl": "https://newsroom.tiktok.com/en-us/rss",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Social"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "snap_newsroom": {
+      "title": "Snap Newsroom",
+      "publisher": "Snap Inc.",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://newsroom.snap.com/rss",
+      "htmlUrl": "https://newsroom.snap.com/rss",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Social"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "linkedin_news": {
+      "title": "LinkedIn Pressroom",
+      "publisher": "LinkedIn",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://news.linkedin.com/rss.xml",
+      "htmlUrl": "https://news.linkedin.com/rss.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Social"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "instagram_blog": {
+      "title": "Instagram blog",
+      "publisher": "Meta",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://about.instagram.com/blog/rss",
+      "htmlUrl": "https://about.instagram.com/blog/rss",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Social"
       ],
       "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
       "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
