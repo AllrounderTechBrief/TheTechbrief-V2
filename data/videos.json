@@ -1,7 +1,68 @@
 [
- {"id":"social-studio-tutorial","app":"Social Studio","title":"Post to every social account from one place","desc":"A full walkthrough: connect your accounts, add a video, let AI write the caption and schedule it.","dur":364,"tall":false,"date":"2027-01-01","link":"mailto:feedback@thestreamic.in?subject=Social%20Studio%20early%20access","cta":"Ask for early access"},
- {"id":"lazy-reader-how-to","app":"Lazy Reader","title":"How to make any PDF read aloud","desc":"Choose a voice, paste text or a link, press Play and follow every sentence as it is read.","dur":51,"tall":false,"date":"2026-12-06","link":"https://lazyreader.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos","cta":"Get Lazy Reader"},
- {"id":"vista-image-studio-eraser","app":"Vista Image Studio","title":"Remove any object from a photo, free","desc":"Open it in your browser, upload a photo, mark what you want gone and watch it disappear.","dur":28,"tall":true,"date":"2026-11-15","link":"https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos","cta":"Try it free"},
- {"id":"vault-studio-tutorial","app":"Vault Studio","title":"Turn phone trip videos into a vlog in 6 steps","desc":"Plug in your phone, pick the days, copy safely and get a rough cut, titles and thumbnails.","dur":44,"tall":true,"date":"2026-12-24","link":"https://vaultstudio.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos","cta":"Get early access"},
- {"id":"lazy-reader-tour","app":"Lazy Reader","title":"Your PDFs can talk: a quick tour","desc":"PDFs, e-books, Word files and web pages read aloud in natural voices, including Hindi and Gujarati.","dur":73,"tall":false,"date":"2026-12-06","link":"https://lazyreader.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos","cta":"Get Lazy Reader"}
+ {
+  "id": "social-studio-tutorial",
+  "app": "Social Studio",
+  "title": "Post to every social account from one place",
+  "desc": "A full walkthrough: connect your accounts, add a video, let AI write the caption and schedule it.",
+  "dur": 364,
+  "tall": false,
+  "date": "2027-01-01",
+  "link": "mailto:feedback@thestreamic.in?subject=Social%20Studio%20early%20access",
+  "cta": "Ask for early access"
+ },
+ {
+  "id": "lazy-reader-how-to",
+  "app": "Lazy Reader",
+  "title": "How to make any PDF read aloud",
+  "desc": "Choose a voice, paste text or a link, press Play and follow every sentence as it is read.",
+  "dur": 51,
+  "tall": false,
+  "date": "2026-12-06",
+  "link": "https://lazyreader.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "Get Lazy Reader"
+ },
+ {
+  "id": "pc-care-promo",
+  "app": "PC Care",
+  "title": "See which apps talk to trackers, and stop them",
+  "desc": "PC Care names the apps sending data, shows who used your camera and mic, and explains signs of attack.",
+  "dur": 33,
+  "tall": false,
+  "date": "2027-01-01",
+  "link": "https://flowdeck.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "See how it works"
+ },
+ {
+  "id": "vista-image-studio-eraser",
+  "app": "Vista Image Studio",
+  "title": "Remove any object from a photo, free",
+  "desc": "Open it in your browser, upload a photo, mark what you want gone and watch it disappear.",
+  "dur": 28,
+  "tall": true,
+  "date": "2026-11-15",
+  "link": "https://vistaimagestudio.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "Try it free"
+ },
+ {
+  "id": "vault-studio-tutorial",
+  "app": "Vault Studio",
+  "title": "Turn phone trip videos into a vlog in 6 steps",
+  "desc": "Plug in your phone, pick the days, copy safely and get a rough cut, titles and thumbnails.",
+  "dur": 44,
+  "tall": true,
+  "date": "2026-12-24",
+  "link": "https://vaultstudio.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "Get early access"
+ },
+ {
+  "id": "lazy-reader-tour",
+  "app": "Lazy Reader",
+  "title": "Your PDFs can talk: a quick tour",
+  "desc": "PDFs, e-books, Word files and web pages read aloud in natural voices, including Hindi and Gujarati.",
+  "dur": 73,
+  "tall": false,
+  "date": "2026-12-06",
+  "link": "https://lazyreader.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "Get Lazy Reader"
+ }
 ]
