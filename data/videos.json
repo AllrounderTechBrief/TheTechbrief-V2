@@ -1,5 +1,38 @@
 [
  {
+  "id": "my-desktop-hub-promo",
+  "app": "My Desktop Hub",
+  "title": "Your whole day in one calm window",
+  "desc": "Mail, calendars, tasks, notes and a helpful assistant together on your Windows PC. No account needed.",
+  "dur": 58,
+  "tall": false,
+  "date": "2027-01-01",
+  "link": "https://mydesktophub.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "Get it free"
+ },
+ {
+  "id": "my-desktop-hub-tutorial",
+  "app": "My Desktop Hub",
+  "title": "Learn My Desktop Hub in 6 minutes",
+  "desc": "Install, tasks, notes, calendar and meetings, three apps side by side, the Assistant, focus and privacy.",
+  "dur": 339,
+  "tall": false,
+  "date": "2027-01-01",
+  "link": "https://mydesktophub.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "Get it free"
+ },
+ {
+  "id": "mydesktop-ultra-promo",
+  "app": "MyDesktop Ultra",
+  "title": "One video, six jobs done",
+  "desc": "Check a video, make it vertical, even out the sound, tidy folders and read bills, all on your own PC.",
+  "dur": 59,
+  "tall": false,
+  "date": "2027-01-01",
+  "link": "https://mydesktophub.thestreamic.in/?utm_source=thetechbrief&utm_medium=own_site&utm_campaign=videos",
+  "cta": "Join early access"
+ },
+ {
   "id": "social-studio-tutorial",
   "app": "Social Studio",
   "title": "Post to every social account from one place",
