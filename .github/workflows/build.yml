@@ -144,7 +144,7 @@ jobs:
         run: |
           git config user.name "Tech Brief Bot"
           git config user.email "technodate3@gmail.com"
-          git add docs/ data/front_last.json data/front_cache.json data/briefs.json data/briefs_log.json 2>/dev/null || git add docs/
+          git add docs/ data/front_lead.json data/front_last.json data/front_cache.json data/briefs.json data/briefs_log.json 2>/dev/null || git add docs/
           if git diff --cached --quiet; then
             echo "No site changes."
           else

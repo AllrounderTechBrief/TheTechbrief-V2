@@ -131,7 +131,7 @@ def collect(feeds):
             desc = _text(e.get('summary') or e.get('description'))[:700]
             if not title or not link.startswith('http') or not ts or ts > now + 3600: continue
             if link in burls or _site(link) in bsites: continue
-            if now - ts > (10 if sec in ('space', 'broadcast', 'ai') else 4) * 86400: continue
+            if now - ts > (10 if sec in ('space', 'broadcast', 'ai') else 7 if _site(url) in first else 4) * 86400: continue
             if SKIP.search(title) or SENSITIVE.search(title + ' ' + desc[:200]): continue
             if NOISE.search(title) or title.startswith('The Download') or re.search(r'sponsored|in (association|partnership) with|produced by insights', desc or '', re.I) or (_site(link) in GENERAL and not TECH.search(title)): continue
             where = 'gadgets' if _site(link) == 'mashable.com' else sec
@@ -359,7 +359,12 @@ def build_data(feeds=None, seed=None):
     used, d = set(), {}
     fresh = [x for x in stories if now - x['ts'] < 18 * 3600 and x['section'] != 'space']
     HERO = {'ai', 'security', 'enterprise', 'social', 'creative'}  # top of the page: AI, security, IT and infra, social media, creative tech only
-    d['lead'] = pick([x for x in fresh if x['section'] in HERO] or stories, HERO, 1, used)
+    LEADF = os.path.join(DATA, 'front_lead.json')  # a lead story may stay on top for 12 hours at most
+    prev = json.load(open(LEADF, encoding='utf-8')) if os.path.exists(LEADF) else {}
+    tired = {prev['url']} if prev.get('url') and now - prev.get('since', now) > 12 * 3600 else set()
+    d['lead'] = pick([x for x in fresh if x['section'] in HERO and x['url'] not in tired] or [x for x in stories if x['url'] not in tired] or stories, HERO, 1, used)
+    if d['lead'] and d['lead'][0]['url'] != prev.get('url'):
+        json.dump({'url': d['lead'][0]['url'], 'since': now}, open(LEADF, 'w', encoding='utf-8'))
     d['top'] = pick(stories, HERO, 3, used, 1)
     d['ai'] = pick(stories, {'ai'}, 8, used, 3)
     d['gadgets'] = pick(stories, {'gadgets'}, 8, used, 2)
