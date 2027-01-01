@@ -349,7 +349,12 @@ def build_data(feeds=None, seed=None):
         d = json.load(open(LAST, encoding='utf-8'))
         ok = lambda l: [x for x in l if x.get('ours') or (allowed(x.get('url', '')) and (x.get('section') == 'space' or briefs.is_tech(x.get('title', ''))))]
         return {k: ({kk: ok(vv) for kk, vv in v.items()} if isinstance(v, dict) else ok(v)) for k, v in d.items()}
-    stories = ours + cluster(items)
+    now = time.time()
+    def rank(s):  # fresher first: our own briefs get a head start, but it fades with age
+        age = max(0, (now - s['ts']) / 3600)
+        base = (s.get('score', 0) - 100 + 6) if s.get('ours') else s.get('score', 0)
+        return base - age / 3
+    stories = sorted(ours + cluster(items), key=lambda s: -rank(s))
     used, d = set(), {}
     d['lead'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars'}, 1, used)
     d['top'] = pick(stories, {'ai', 'gadgets', 'security', 'business', 'cars', 'gaming', 'enterprise'}, 3, used, 1)

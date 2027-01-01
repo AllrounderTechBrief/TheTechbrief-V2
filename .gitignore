@@ -1,3 +1,7 @@
 marketing/ram-parivar/*.mp4
 out/
 __pycache__/
+
+# big caches and one-off deliveries never go in git
+data/article_cache.json
+deliver/

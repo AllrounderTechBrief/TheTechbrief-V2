@@ -55,7 +55,8 @@
     "DISCOVERY_ONLY_ITEM_RIGHTS_REVIEW": {
       "draftingAllowedAfterItemCheck": false,
       "meaning": "NASA/JPL feed discovery only. Item may include NASA, JPL/Caltech, contractor or third-party rights; no automatic reuse."
-    }
+    },
+    "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM": "Company-owned newsroom or blog feed. Headline, date and link only (discovery); no text reuse."
   },
   "feeds": {
     "pib_press_releases": {
@@ -498,6 +499,371 @@
         "Work tech"
       ],
       "officialFeedDirectory": "https://www.jpl.nasa.gov/rss/"
+    },
+    "openai_news": {
+      "title": "OpenAI News",
+      "publisher": "OpenAI",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://openai.com/news/rss.xml",
+      "htmlUrl": "https://openai.com/news/rss.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "AI"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "google_ai_blog": {
+      "title": "Google: AI",
+      "publisher": "Google",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.google/technology/ai/rss/",
+      "htmlUrl": "https://blog.google/technology/ai/rss/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "AI"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "deepmind_blog": {
+      "title": "Google DeepMind blog",
+      "publisher": "Google DeepMind",
+      "country": "UK",
+      "format": "RSS",
+      "xmlUrl": "https://deepmind.google/blog/rss.xml",
+      "htmlUrl": "https://deepmind.google/blog/rss.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "AI"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "huggingface_blog": {
+      "title": "Hugging Face blog",
+      "publisher": "Hugging Face",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://huggingface.co/blog/feed.xml",
+      "htmlUrl": "https://huggingface.co/blog/feed.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "AI"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "nvidia_blog": {
+      "title": "NVIDIA blog",
+      "publisher": "NVIDIA",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blogs.nvidia.com/feed/",
+      "htmlUrl": "https://blogs.nvidia.com/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "AI",
+        "Gadgets"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "aws_ml_blog": {
+      "title": "AWS Machine Learning blog",
+      "publisher": "Amazon Web Services",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "htmlUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "AI"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "apple_newsroom": {
+      "title": "Apple Newsroom",
+      "publisher": "Apple",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://www.apple.com/newsroom/rss-feed.rss",
+      "htmlUrl": "https://www.apple.com/newsroom/rss-feed.rss",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Gadgets"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "google_android": {
+      "title": "Google: Android",
+      "publisher": "Google",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.google/products/android/rss/",
+      "htmlUrl": "https://blog.google/products/android/rss/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Gadgets"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "google_pixel": {
+      "title": "Google: Pixel",
+      "publisher": "Google",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.google/products/pixel/rss/",
+      "htmlUrl": "https://blog.google/products/pixel/rss/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Gadgets"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "samsung_newsroom": {
+      "title": "Samsung Newsroom",
+      "publisher": "Samsung",
+      "country": "KR",
+      "format": "RSS",
+      "xmlUrl": "https://news.samsung.com/global/feed",
+      "htmlUrl": "https://news.samsung.com/global/feed",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Gadgets"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "google_security": {
+      "title": "Google Security blog",
+      "publisher": "Google",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://security.googleblog.com/feeds/posts/default",
+      "htmlUrl": "https://security.googleblog.com/feeds/posts/default",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Security"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "msrc_blog": {
+      "title": "Microsoft Security Response Center",
+      "publisher": "Microsoft",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://msrc.microsoft.com/blog/feed",
+      "htmlUrl": "https://msrc.microsoft.com/blog/feed",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Security"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "cisa_news": {
+      "title": "CISA news",
+      "publisher": "US Cybersecurity and Infrastructure Security Agency",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://www.cisa.gov/news.xml",
+      "htmlUrl": "https://www.cisa.gov/news.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Security"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "ncsc_uk_news": {
+      "title": "NCSC UK news",
+      "publisher": "UK National Cyber Security Centre",
+      "country": "UK",
+      "format": "RSS",
+      "xmlUrl": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+      "htmlUrl": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Security"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "cloudflare_blog": {
+      "title": "Cloudflare blog",
+      "publisher": "Cloudflare",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.cloudflare.com/rss/",
+      "htmlUrl": "https://blog.cloudflare.com/rss/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Security",
+        "Work tech"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "github_blog": {
+      "title": "GitHub blog",
+      "publisher": "GitHub",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://github.blog/feed/",
+      "htmlUrl": "https://github.blog/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Work tech"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "microsoft_blog": {
+      "title": "Official Microsoft blog",
+      "publisher": "Microsoft",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blogs.microsoft.com/feed/",
+      "htmlUrl": "https://blogs.microsoft.com/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Work tech",
+        "Business"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "windows_blog": {
+      "title": "Windows blog",
+      "publisher": "Microsoft",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blogs.windows.com/feed/",
+      "htmlUrl": "https://blogs.windows.com/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Gadgets",
+        "Work tech"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "aws_news_blog": {
+      "title": "AWS News blog",
+      "publisher": "Amazon Web Services",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://aws.amazon.com/blogs/aws/feed/",
+      "htmlUrl": "https://aws.amazon.com/blogs/aws/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Work tech"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "mozilla_blog": {
+      "title": "Mozilla blog",
+      "publisher": "Mozilla",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.mozilla.org/en/feed/",
+      "htmlUrl": "https://blog.mozilla.org/en/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Work tech"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "meta_newsroom": {
+      "title": "Meta Newsroom",
+      "publisher": "Meta",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://about.fb.com/news/feed/",
+      "htmlUrl": "https://about.fb.com/news/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Business",
+        "AI"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "xbox_wire": {
+      "title": "Xbox Wire",
+      "publisher": "Microsoft",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://news.xbox.com/en-us/feed/",
+      "htmlUrl": "https://news.xbox.com/en-us/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Gaming"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "playstation_blog": {
+      "title": "PlayStation Blog",
+      "publisher": "Sony Interactive Entertainment",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.playstation.com/feed/",
+      "htmlUrl": "https://blog.playstation.com/feed/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Gaming"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
+    },
+    "chrome_blog": {
+      "title": "Google: Chrome",
+      "publisher": "Google",
+      "country": "US",
+      "format": "RSS",
+      "xmlUrl": "https://blog.google/products/chrome/rss/",
+      "htmlUrl": "https://blog.google/products/chrome/rss/",
+      "rightsStatus": "DISCOVERY_ONLY_FIRST_PARTY_NEWSROOM",
+      "licenseUrl": "",
+      "categories": [
+        "Work tech"
+      ],
+      "rightsSummary": "The company's own official newsroom/blog feed, published for wide distribution.",
+      "draftingPolicy": "Discovery only: show the headline, date and a link to the original. Never copy or summarise the text."
     }
   },
   "categories": {

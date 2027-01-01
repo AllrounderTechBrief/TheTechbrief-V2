@@ -2,7 +2,7 @@ name: 🤖 The Tech Brief V3 — Intelligence Build
 
 on:
   schedule:
-    - cron: "17 5,11,17,23 * * *"   # new front page four times a day
+    - cron: "17 2,6,10,14,18,22 * * *"   # new front page every 4 hours
   push:
     branches: [ main ]
     paths-ignore:
@@ -144,7 +144,7 @@ jobs:
         run: |
           git config user.name "Tech Brief Bot"
           git config user.email "technodate3@gmail.com"
-          git add docs/ data/article_cache.json data/front_last.json data/front_cache.json data/briefs.json data/briefs_log.json 2>/dev/null || git add docs/
+          git add docs/ data/front_last.json data/front_cache.json data/briefs.json data/briefs_log.json 2>/dev/null || git add docs/
           if git diff --cached --quiet; then
             echo "No site changes."
           else
