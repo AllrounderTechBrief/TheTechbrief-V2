@@ -1,4 +1,4 @@
-"""The Tech Brief — AI-assisted, human-approved article pipeline.
+"""The Tech Brief — AI-written, automatically checked and published article pipeline.
 
 discover -> score -> research -> draft -> checks -> write draft HTML.
 Drafts land in site/articles/ on a branch; a pull request is the human review gate.
@@ -258,7 +258,8 @@ def render(d, it, words):
         {'@type': 'ListItem', 'position': 2, 'name': CAT_NAME.get(cat, cat), 'item': f'{SITE}/{cat}.html'},
         {'@type': 'ListItem', 'position': 3, 'name': d['title'], 'item': url}]}
     faq = d.get('faq') or []
-    body = [f'<figure style="margin:0 0 24px;"><img src="img/{slug}.jpg" alt="{e(alt)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;"></figure>',
+    body = ['<p style="font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);margin:0 0 12px;">AI-generated article &middot; automatically fact-checked against official sources</p>',
+            f'<figure style="margin:0 0 24px;"><img src="img/{slug}.jpg" alt="{e(alt)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;"></figure>',
             f'<div class="info-box"><p><strong>The quick answer:</strong> {e(d["quick_answer"])}</p></div>']
     for s in d['sections']:
         body.append(f'<h2>{e(s["heading"])}</h2>')
@@ -312,7 +313,7 @@ def render(d, it, words):
     </div>
     {chr(10).join("    " + b for b in body)}
     <div style="margin-top:36px;padding-top:24px;border-top:2px solid var(--border);">
-      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> AI tools helped gather and organise the source material and prepare a first draft. Our editor checked the facts against the sources above, edited and approved this article. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
+      <p style="font-size:13px;color:var(--ink-3);line-height:1.6;"><strong style="color:var(--ink);">How we wrote this:</strong> This article is AI-generated. AI wrote it from the official sources listed above, and automatic checks compared every security ID, figure and percentage with those sources before it was published. It was not reviewed by a human editor before publishing. Spotted an error? <a href="../contact.html">Tell us</a> and we will correct it.</p>
     </div>
   </article>
 '''

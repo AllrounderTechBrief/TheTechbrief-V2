@@ -1,4 +1,4 @@
-name: ✍️ Draft articles for review
+name: ✍️ Write and publish articles (automatic)
 
 on:
   schedule:
@@ -13,6 +13,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write
 
 jobs:
   draft:
@@ -27,17 +28,20 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           DRAFT_COUNT: ${{ github.event.inputs.count || '2' }}
         run: python scripts/pipeline.py
-      - name: Open pull request for review
+      - name: Publish automatically (only drafts that passed every check)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ ! -s data/pipeline_report.md ]; then echo "No drafts passed checks"; exit 0; fi
-          BR="draft/$(date -u +%Y-%m-%d-%H%M)"
           git config user.name "techbrief-bot"; git config user.email "bot@thetechbrief.net"
-          git checkout -b "$BR"
+          NEW=$(git status --porcelain site/articles | awk '{print $2}' | grep '\.html$' || true)
           git add site/articles data/pipeline_seen.json
-          git commit -m "Draft articles for review $(date -u +%F)"
-          git push origin "$BR"
-          sed -i "s#__REPO__#${{ github.repository }}#g; s#__BRANCH__#$BR#g" data/pipeline_report.md
-          BODY=$(printf "## New drafts to review\n\nTap **Read preview** to read each one as it will appear on the site. Nothing goes live until you approve.\n\n%s\n---\n### Reply with one word\n- **approve** - publish all drafts here\n- **reject** - throw them all away\n- **remove 2** - drop draft 2, keep the rest (then reply approve)\n" "$(cat data/pipeline_report.md)")
-          gh api repos/${{ github.repository }}/pulls -f title="Drafts for review — $(date -u +%F)" -f head="$BR" -f base=main -f body="$BODY" || gh api repos/${{ github.repository }}/issues -f title="Drafts ready for review — $(date -u +%F)" -f body="$(printf "Open a pull request to review: https://github.com/${{ github.repository }}/compare/main...$BR\n\n%s" "$BODY")"
+          git commit -m "Publish articles $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done
+          gh workflow run build.yml -f skip_generate=true
+          sleep 360
+          URLS=$(printf '%s\n' $NEW | sed 's#^site#https://www.thetechbrief.net#' | jq -R . | jq -sc '. + ["https://www.thetechbrief.net/"]')
+          curl -s -o /dev/null -w "IndexNow %{http_code}\n" -H "Content-Type: application/json" https://api.indexnow.org/indexnow \
+            -d "{\"host\":\"www.thetechbrief.net\",\"key\":\"d7377c7af397a7b24290e91ec8ac0863\",\"keyLocation\":\"https://www.thetechbrief.net/assets/indexnow-d7377c7af397a7b24290e91ec8ac0863.txt\",\"urlList\":$URLS}" || true
+          LIST=$(printf '%s\n' $NEW | sed 's#^site#- https://www.thetechbrief.net#')
+          gh api repos/${{ github.repository }}/issues -f title="Published today — $(date -u +%F)" -f body="$(printf "These articles passed every automatic check and are now live:\n\n%s\n\nTo take one down, ask Claude." "$LIST")" >/dev/null || true
