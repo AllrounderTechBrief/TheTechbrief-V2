@@ -1,8 +1,8 @@
 {
- "run_at": "2026-12-31T19:00:51.064138Z",
+ "run_at": "2027-01-01T07:01:25.755761Z",
  "sources": 23,
  "new": 0,
- "skipped": 1,
+ "skipped": 0,
  "errors": [
   {
    "source": "jpl_news",
@@ -13,18 +13,6 @@
    "error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
   }
  ],
- "stories": [
-  {
-   "source_id": "govuk_government",
-   "url": "https://www.gov.uk/government/publications/life-sciences-healthcare-goals",
-   "title": "Notice: Life Sciences Healthcare Goals",
-   "source_published": "2026-12-31T15:43:28Z",
-   "licence": "OGL-3.0",
-   "handling": "article_candidate",
-   "status": "skipped",
-   "skip_reason": "not technology",
-   "score": 0.0
-  }
- ],
+ "stories": [],
  "publish": "none (Part 2: discovery only)"
 }
