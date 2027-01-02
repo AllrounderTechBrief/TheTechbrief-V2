@@ -122,17 +122,6 @@
 "score": 1,
 "name": "deepmind.google",
 "summary": null
-},
-{
-"title": "Joshua Kutryk will head outside the International Space Station for a third time",
-"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
-"ts": 1798034952,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
 }
 ],
 "gadgets": [
@@ -170,26 +159,6 @@
 "score": 1,
 "name": "ncsc.gov.uk",
 "summary": null
-},
-{
-"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
-"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
-"ts": 1798560000,
-"section": "security",
-"site": "blog.github.com",
-"name": "The Tech Brief",
-"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
-"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
-"ours": true,
-"primary": {
-"name": "GitHub",
-"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-"basis": "feed",
-"licence": "Company announcement",
-"licence_url": ""
-},
-"also": [],
-"score": 103.17
 }
 ],
 "space": [
@@ -462,17 +431,6 @@
 "score": 1,
 "name": "deepmind.google",
 "summary": null
-},
-{
-"title": "Joshua Kutryk will head outside the International Space Station for a third time",
-"url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
-"ts": 1798034952,
-"section": "ai",
-"site": "canada.ca",
-"also": [],
-"score": 1,
-"name": "canada.ca",
-"summary": null
 }
 ],
 "security": [
@@ -528,26 +486,6 @@
 "score": 1,
 "name": "ncsc.gov.uk",
 "summary": null
-},
-{
-"title": "Anthropic's Mythos AI uncovers 27‑year‑old OpenBSD flaw",
-"url": "news/2026-12-29-anthropic-s-mythos-ai-uncovers-27-year-old-openbsd-flaw.html",
-"ts": 1798560000,
-"section": "security",
-"site": "blog.github.com",
-"name": "The Tech Brief",
-"summary": "Anthropic announced in April 2026 that its Mythos model identified a serious vulnerability in the OpenBSD operating system. The flaw traces back to code contributed by security researcher Niels Provos, who added TCP selective and forward acknowledgements to OpenBSD in November 1998. The vulnerability had gone undetected for 27 years, surviving through an in‑person OpenBSD developer gathering in Calgary in 1999 at Theo de Raadt’s home. Provos, known for co‑creating the bcrypt password‑hashing algorithm and later leading security at Stripe, remains a prominent figure in the security community. The vulnerability is now publicly known after Anthropic’s announcement.",
-"why": "The find demonstrates AI’s ability to expose hidden weaknesses in legacy code, urging faster remediation and highlighting the need for ongoing security scrutiny of long‑standing systems.",
-"ours": true,
-"primary": {
-"name": "GitHub",
-"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-"basis": "feed",
-"licence": "Company announcement",
-"licence_url": ""
-},
-"also": [],
-"score": 103.17
 }
 ],
 "gadgets": [
@@ -749,16 +687,6 @@
 "title": "Webb Telescope Brings Hidden Stars to Light",
 "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
 "ts": 1798471980,
-"section": "space",
-"site": "nasa.gov",
-"also": [],
-"score": 0,
-"name": "NASA"
-},
-{
-"title": "Christmas in Low Earth Orbit",
-"url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
-"ts": 1798041300,
 "section": "space",
 "site": "nasa.gov",
 "also": [],
